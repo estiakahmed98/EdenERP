@@ -1,0 +1,350 @@
+[
+  {
+    "locale": "en",
+    "slug": "sites-lines",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "en",
+    "slug": "licences-supervisors",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "en",
+    "slug": "registrations",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "en",
+    "slug": "approved-sources",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "en",
+    "slug": "quarantine-release",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "en",
+    "slug": "specifications",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "en",
+    "slug": "retained-samples",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "en",
+    "slug": "master-formulas",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "en",
+    "slug": "packaging-instructions",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "en",
+    "slug": "batch-records",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "en",
+    "slug": "equipment-cleaning",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "en",
+    "slug": "distribution-genealogy",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "en",
+    "slug": "recalls",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "en",
+    "slug": "deviations-oos",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "en",
+    "slug": "gmp-capa",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "en",
+    "slug": "change-control",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "en",
+    "slug": "complaints",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "en",
+    "slug": "product-quality-review",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "en",
+    "slug": "stability",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "en",
+    "slug": "environment-calibration",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "en",
+    "slug": "validation-training",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "en",
+    "slug": "narcotics",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "en",
+    "slug": "pharmacovigilance-export",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "en",
+    "slug": "field-force",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "en",
+    "slug": "samples-promotion",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "en",
+    "slug": "tenders-targets",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "en",
+    "slug": "market-incentives",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "en",
+    "slug": "signatures-audit-trail",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "en",
+    "slug": "pharma-settings",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "bn",
+    "slug": "sites-lines",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "bn",
+    "slug": "licences-supervisors",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "bn",
+    "slug": "registrations",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "bn",
+    "slug": "approved-sources",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "bn",
+    "slug": "quarantine-release",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "bn",
+    "slug": "specifications",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "bn",
+    "slug": "retained-samples",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "bn",
+    "slug": "master-formulas",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "bn",
+    "slug": "packaging-instructions",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "bn",
+    "slug": "batch-records",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "bn",
+    "slug": "equipment-cleaning",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "bn",
+    "slug": "distribution-genealogy",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "bn",
+    "slug": "recalls",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "bn",
+    "slug": "deviations-oos",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "bn",
+    "slug": "gmp-capa",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "bn",
+    "slug": "change-control",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "bn",
+    "slug": "complaints",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "bn",
+    "slug": "product-quality-review",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "bn",
+    "slug": "stability",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "bn",
+    "slug": "environment-calibration",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "bn",
+    "slug": "validation-training",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "bn",
+    "slug": "narcotics",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "bn",
+    "slug": "pharmacovigilance-export",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "bn",
+    "slug": "field-force",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "bn",
+    "slug": "samples-promotion",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "bn",
+    "slug": "tenders-targets",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "bn",
+    "slug": "market-incentives",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "bn",
+    "slug": "signatures-audit-trail",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "locale": "bn",
+    "slug": "pharma-settings",
+    "status": 200,
+    "ok": true
+  }
+]

@@ -1,5 +1,6 @@
 import { hospitalPages } from "../components/hospital/registry";
 import { collegePages } from "../components/medical-college/registry";
+import { pharmaPages } from "../components/pharma/registry";
 
 export type MegaMenuLink = {
   groupKey?: string;
@@ -1174,6 +1175,15 @@ export const appsMegaMenu: MegaMenuColumn[] = [
         href: "/apps/university/university-settings",
       },
     ],
+  },
+  {
+    titleKey: "modules.pharma.title",
+    accentClass: "text-blue-600",
+    underlineClass: "bg-blue-200",
+    links: pharmaPages.map((page) => ({
+      labelKey: `modules.pharma.links.${page.slug}`,
+      href: `/apps/pharma/${page.slug}`,
+    })),
   },
   {
     titleKey: "modules.medicalCollege.title",

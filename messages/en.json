@@ -722,6 +722,40 @@
             "governance": "Governance",
             "college-settings": "College Settings"
           }
+        },
+        "pharma": {
+          "title": "Pharma",
+          "links": {
+            "sites-lines": "Sites & Lines",
+            "licences-supervisors": "Licences & Supervisors",
+            "registrations": "Registrations",
+            "approved-sources": "Approved Sources",
+            "quarantine-release": "Quarantine & Release",
+            "specifications": "Specifications",
+            "retained-samples": "Retained Samples",
+            "master-formulas": "Master Formulas",
+            "packaging-instructions": "Packaging Instructions",
+            "batch-records": "Batch Records",
+            "equipment-cleaning": "Equipment & Cleaning",
+            "distribution-genealogy": "Distribution & Genealogy",
+            "recalls": "Recalls",
+            "deviations-oos": "Deviations & OOS",
+            "gmp-capa": "GMP CAPA",
+            "change-control": "Change Control",
+            "complaints": "Complaints",
+            "product-quality-review": "Product Quality Review",
+            "stability": "Stability",
+            "environment-calibration": "Environment & Calibration",
+            "validation-training": "Validation & Training",
+            "narcotics": "Narcotics",
+            "pharmacovigilance-export": "Pharmacovigilance & Export",
+            "field-force": "Field Force",
+            "samples-promotion": "Samples & Promotion",
+            "tenders-targets": "Tenders & Targets",
+            "market-incentives": "Market & Incentives",
+            "signatures-audit-trail": "Signatures & Audit Trail",
+            "pharma-settings": "Pharma Settings"
+          }
         }
       },
       "mobileMenuLabel": "Toggle menu"
@@ -66345,6 +66379,472 @@
         "cta": {
           "title": "Set up your pharmacy counter with us",
           "body": "We will show billing, batches and reorder alerts with a sample of your medicines."
+        }
+      }
+    },
+    "pharmaApp": {
+      "group": {
+        "manufacturing": "Manufacturing & regulatory",
+        "quality": "Quality & compliance",
+        "commercial": "Commercial & field operations",
+        "administration": "Administration & controls"
+      },
+      "role": {
+        "operator": "Demo operator",
+        "reviewer": "Demo reviewer",
+        "observer": "Read-only observer"
+      },
+      "phase": {
+        "draft": "Draft",
+        "review": "Awaiting review",
+        "approved": "Approved",
+        "quarantined": "Quarantined",
+        "released": "Released",
+        "closed": "Closed",
+        "archived": "Archived"
+      },
+      "ui": {
+        "pharma": "Pharma",
+        "navigation": "Breadcrumb",
+        "demoRole": "Session demo role",
+        "print": "Print workspace",
+        "reset": "Reset demo",
+        "preview": "Interactive demo · Fictional DEMO records. Changes stay only while you navigate this session; reloading clears them. Roles are simulated, with no production database or regulatory validation.",
+        "sessionEvents": "{count} session events",
+        "continue": "Next workspace",
+        "exploreRelated": "Explore related modules",
+        "manufacturing": "Manufacturing",
+        "inventory": "Inventory",
+        "integrationNote": "These links open existing product pages; no external data synchronization is connected.",
+        "resetConfirm": "Clear all changes and audit events in this demo session? This does not affect any production records.",
+        "confirmReset": "Clear session and restart",
+        "cancel": "Cancel",
+        "record": "Record ID",
+        "records": "Records",
+        "create": "Create demo record",
+        "edit": "Edit draft",
+        "demoForm": "Use fictional information only. Saving updates this browser session, not a production system.",
+        "name": "Record name",
+        "linkedRecords": "Linked records",
+        "attachment": "Document reference",
+        "metadataOnly": "Attachment metadata only: PDF, PNG, JPG, CSV or XLSX, up to 2 MB each. File contents are not uploaded or stored.",
+        "remove": "Remove reference",
+        "save": "Save in demo session",
+        "reviewReason": "Record a concise reason. This creates a session audit event, not a legally binding electronic signature.",
+        "reason": "Reason / review note",
+        "confirmDemo": "Confirm demo action",
+        "revision": "Revision",
+        "observation": "Measured value",
+        "capture": "Record measurement",
+        "trend": "Measurement trend",
+        "empty": "No records to display.",
+        "details": "Record details",
+        "maker": "Prepared by",
+        "supersedes": "Revises original record",
+        "search": "Search records",
+        "status": "Status",
+        "all": "All",
+        "sort": "Sort by name",
+        "ascending": "A–Z",
+        "descending": "Z–A",
+        "export": "Export CSV",
+        "select": "Select",
+        "previous": "Previous",
+        "next": "Next",
+        "yes": "Yes",
+        "no": "No",
+        "saved": "Saved in this demo session.",
+        "resetDone": "Demo session reset.",
+        "amend": "Create a revision",
+        "submit": "Send for review",
+        "approve": "Approve demo record",
+        "archive": "Archive record",
+        "advance": "Advance workflow",
+        "release": "Release after review",
+        "close": "Close record",
+        "effectiveness": "Verify effectiveness",
+        "available": "Available balance",
+        "units": "demo units",
+        "recallHold": "Recall hold: distribution is blocked.",
+        "openWorkbench": "Open release workspace",
+        "openDossier": "Open dossier",
+        "openCase": "Open case",
+        "openInvestigation": "Create investigation",
+        "viewInvestigation": "View investigation",
+        "createCapa": "Create linked CAPA",
+        "openCapa": "Open CAPA",
+        "complete": "Complete",
+        "loadScenario": "Load scenario",
+        "direction": "Movement type",
+        "receipt": "Receipt",
+        "issue": "Issue",
+        "reference": "Reference",
+        "recordMovement": "Record demo movement",
+        "referenceDate": "Planning reference date",
+        "viewDate": "Review as of",
+        "actor": "Performed by",
+        "action": "Action",
+        "timestamp": "Recorded at",
+        "inspect": "Inspect change",
+        "before": "Before",
+        "after": "After",
+        "checkedOut": "Checked out",
+        "onShelf": "On shelf",
+        "checkoutSample": "Check out sample",
+        "returnSample": "Return sample",
+        "expired": "Expired",
+        "inDate": "Within validity",
+        "reviewSoon": "Review due soon",
+        "loading": "Loading Pharma workspace…",
+        "loadError": "The workspace could not load. Please try again.",
+        "retry": "Try again",
+        "clean": "Cleaning verified",
+        "needsCleaning": "Cleaning review required",
+        "pending": "Pending",
+        "previewShort": "Session demo · Fictional records · Reloading clears changes. View details"
+      },
+      "field": {
+        "quantity": "Quantity",
+        "area": "Area / line code",
+        "date": "Due / validity date",
+        "supervisor": "Supervisor reference",
+        "market": "Market reference",
+        "material": "Material reference",
+        "supplier": "Supplier reference",
+        "lower": "Lower limit",
+        "upper": "Upper limit",
+        "unit": "Measurement unit",
+        "checkedOut": "Sample checked out",
+        "componentA": "Demo component A (%)",
+        "componentB": "Demo component B (%)",
+        "stage": "Workflow stage index",
+        "clean": "Cleaning verified",
+        "customer": "Customer reference",
+        "scope": "Recall scope reference",
+        "note": "Notes / evidence summary",
+        "effective": "Effectiveness verified",
+        "snapshot": "Session review snapshot",
+        "staff": "Staff reference",
+        "territory": "Territory code",
+        "stock": "Demo stock ceiling",
+        "representative": "Representative reference",
+        "value": "Demo value (BDT)",
+        "target": "Target (BDT)",
+        "actual": "Actual (BDT)",
+        "rate": "Incentive rate (%)",
+        "cap": "Incentive ceiling (BDT)"
+      },
+      "check": {
+        "lineClear": "Line clearance recorded",
+        "labels": "Label version checked",
+        "reconciliation": "Packaging reconciliation complete",
+        "cleaning": "Cleaning completed",
+        "inspection": "Inspection recorded",
+        "log": "Equipment log reviewed",
+        "rootCause": "Root cause documented",
+        "implementation": "Implementation recorded",
+        "impact": "Impact assessment complete",
+        "documents": "Supporting documents reviewed",
+        "market": "Market details checked",
+        "identity": "Product identity checked",
+        "protocol": "Protocol reviewed",
+        "evidence": "Training evidence recorded",
+        "competency": "Competency reviewed",
+        "triage": "Safety case triaged",
+        "verification": "Independent verification",
+        "batchQC": "In-process QC reviewed",
+        "effectiveness": "Effectiveness verified"
+      },
+      "error": {
+        "role": "Switch to the appropriate demo role for this action.",
+        "input": "Check the required fields, dates and reference values.",
+        "number": "Enter finite numbers within the permitted demonstration range.",
+        "quantity": "Quantity must be greater than zero.",
+        "limits": "The lower limit must be less than the upper limit.",
+        "formula": "Demo component percentages must total 100%.",
+        "stock": "The requested quantity exceeds the available demo balance.",
+        "missing": "The record could not be found.",
+        "stale": "The record has changed. Reopen it before trying again.",
+        "locked": "This record is protected at its current stage. Create a revision where available.",
+        "workflow": "Complete the required workflow steps before this action.",
+        "file": "Choose a supported document reference, up to 2 MB per file.",
+        "reason": "Enter a reason of at least three characters.",
+        "checks": "Complete the required checks or acknowledgements first.",
+        "review": "This action requires an independent demo reviewer at the correct review stage.",
+        "batch": "Link a released batch that is not under recall.",
+        "expired": "This record has expired as of the planning reference date.",
+        "relation": "Choose the required linked records.",
+        "duplicate": "A measurement is already recorded for this date.",
+        "dependencies": "Required linked records are missing, expired or not approved/released.",
+        "quality": "Quality evidence, review or effectiveness requirements are incomplete.",
+        "referenced": "Other active records refer to this record; it cannot be archived."
+      },
+      "action": {
+        "create": "Record created",
+        "edit": "Draft edited",
+        "submit": "Sent for review",
+        "approve": "Review approved",
+        "amend": "Revision created",
+        "archive": "Record archived",
+        "advance": "Workflow advanced",
+        "release": "Release recorded",
+        "close": "Record closed",
+        "check": "Checklist updated",
+        "observe": "Measurement recorded",
+        "effectiveness": "Effectiveness verified",
+        "custody": "Sample custody updated",
+        "movement": "Movement recorded",
+        "settings": "Settings updated"
+      },
+      "batch": {
+        "stage0": "Preparation",
+        "stage1": "Dispensing",
+        "stage2": "Processing",
+        "stage3": "In-process QC",
+        "stage4": "Packaging",
+        "stage5": "Release review"
+      },
+      "investigation": {
+        "stage0": "Intake",
+        "stage1": "Assessment",
+        "stage2": "Investigation",
+        "stage3": "Resolution review"
+      },
+      "fieldStage": {
+        "stage0": "Planned",
+        "stage1": "Started",
+        "stage2": "Visit recorded",
+        "stage3": "Follow-up"
+      },
+      "tenderStage": {
+        "stage0": "Opportunity",
+        "stage1": "Preparation",
+        "stage2": "Bid review",
+        "stage3": "Decision recorded"
+      },
+      "copy": {
+        "facilityLayout": "Facility & line map",
+        "lineProfile": "Line profile",
+        "plannedCapacity": "Planned demo capacity",
+        "capacityNote": "Illustrative capacity only; this does not measure live utilization.",
+        "reviewCalendar": "Review calendar",
+        "expiryTimeline": "Validity timeline",
+        "expiryNote": "Compare dates against your chosen review date. These are fictional references, not verified licences.",
+        "dossierIndex": "Registration dossier index",
+        "dossierChecklist": "Dossier review checklist",
+        "registrationNote": "Track internal readiness here. No regulator filing or product registration is performed.",
+        "sourcingMatrix": "Supplier qualification matrix",
+        "sourceNote": "Select a supplier to inspect linked qualifications and material receipts.",
+        "sourceReview": "Source review",
+        "downstreamLots": "Linked material lots",
+        "lotQueue": "Quarantine queue",
+        "quarantineNote": "Release requires an approved, in-date source, an approved specification and acceptable recorded measurements.",
+        "releaseBench": "Material release bench",
+        "acceptanceWindow": "Specification limits",
+        "limitsNote": "All limits and units are fictional demonstration values, not pharmaceutical specifications.",
+        "demonstrationRange": "Illustrative acceptance range",
+        "sampleShelf": "Retained sample shelf",
+        "custodyDesk": "Sample custody",
+        "retentionNote": "Log each checkout and return. Retention dates are illustrative planning values, not a statutory schedule.",
+        "sampleHistory": "Custody history",
+        "compositionStudio": "Formula composition",
+        "scaleFormula": "Scale a demo formula",
+        "plannedQuantity": "Planned output quantity",
+        "formulaNote": "Components A and B are inert placeholders. This is not a real medicine recipe or dispensing instruction.",
+        "packLine": "Packaging checkpoints",
+        "packagingNote": "Record line clearance, label review and reconciliation before submitting the instruction for review.",
+        "batchLifecycle": "Batch lifecycle",
+        "batchNote": "The next stage checks linked material, formula and cleaning records. A reviewer must record QC before packaging and final release.",
+        "cleaningTurnaround": "Equipment turnaround",
+        "equipmentLog": "Cleaning & inspection history",
+        "genealogyTree": "Batch genealogy",
+        "materialOrigin": "Material origin",
+        "linkBatch": "Link a production batch to view its genealogy.",
+        "recallScope": "Recall scope",
+        "affectedShipments": "Affected shipments",
+        "acknowledged": "Acknowledged",
+        "recallNote": "Approval blocks further distribution of the linked batch. Closure requires acknowledgement of each approved affected shipment; no external notices are sent.",
+        "contactReconciliation": "Shipment acknowledgements",
+        "investigationBoard": "Investigation board",
+        "investigationDesk": "Investigation workspace",
+        "deviationNote": "Progress the investigation, document the findings and close linked CAPA before closing the deviation.",
+        "causeToAction": "From root cause to action",
+        "effectivenessDesk": "Effectiveness review",
+        "capaNote": "Document the cause and implementation, submit for review, then have the reviewer verify effectiveness before closure.",
+        "impactReview": "Change impact",
+        "controlledChange": "Controlled change workflow",
+        "changeNote": "Assess impact and documents before approval. Record implementation afterwards, then obtain independent verification to close.",
+        "complaintInbox": "Complaint inbox",
+        "resolutionDesk": "Resolution workspace",
+        "complaintNote": "Keep patient-identifiable information out of this public demo. Link an investigation where needed and record the resolution.",
+        "reviewLens": "Product review overview",
+        "pqrNote": "Counts cover only this demo session. An approved snapshot preserves these counts; it is not a complete historical Product Quality Review.",
+        "signalLedger": "Linked quality records",
+        "freezeReview": "Preserved review snapshot",
+        "studySchedule": "Study schedule",
+        "stabilityTrend": "Stability trend",
+        "stabilityNote": "Record one measurement per date. Values outside the illustrative study limits can open a linked investigation.",
+        "outsideLimits": "A recorded value is outside the demonstration limits.",
+        "environmentGrid": "Monitoring points",
+        "monitoringBench": "Environmental readings",
+        "calibrationWindow": "Calibration review date",
+        "calibrationNote": "Readings and dates are entered manually. No sensor, instrument or calibration service is connected.",
+        "competencyMatrix": "Training & competency matrix",
+        "trainingEvidence": "Training evidence",
+        "assessorReview": "Assessor review",
+        "trainingNote": "Review the protocol, evidence and competency checklist. Demo approval is not a professional certification or regulatory validation.",
+        "controlledBalance": "Controlled material balance",
+        "controlledNote": "The opening balance of 100 units is fictional. No narcotics licence, purchase, prescription or legal reporting is represented.",
+        "movementDesk": "Receipt & issue desk",
+        "appendOnlyLedger": "Session movement ledger",
+        "safetyInbox": "Safety case inbox",
+        "pvNote": "Use anonymous fictional case references only. This demo does not submit safety reports or export documents to any authority.",
+        "exportReadiness": "Export readiness review",
+        "territoryPlan": "Territory plan",
+        "plannedCalls": "Planned visits",
+        "visitJourney": "Visit journey",
+        "visitNotes": "Visit notes",
+        "fieldNote": "A manual visit plan with fictional territory codes. No GPS tracking, clinician data or external messaging is connected.",
+        "allocationBalance": "Sample allocation balance",
+        "samplesNote": "Allocations share a fictional pool of 100 demo units. Approval checks the remaining balance; this is not a physical stock issue.",
+        "promotionReview": "Allocation review",
+        "bidPipeline": "Tender pipeline",
+        "targetLens": "Fulfilment against target",
+        "bidReview": "Tender decision review",
+        "tenderNote": "Progress the bid before approval. Fulfilment counts only approved shipments explicitly linked to this tender.",
+        "incentiveSimulator": "Incentive scenario calculator",
+        "incentiveNote": "All values are illustrative. This calculator does not post payroll, commissions or accounting entries.",
+        "incentiveFormula": "Positive performance above target × rate, limited to the chosen ceiling.",
+        "savedScenario": "Saved demo scenarios",
+        "reviewAttestations": "Review attestations & session audit",
+        "auditNote": "Events are append-only within this demo engine. This browser session is not a tamper-proof audit store or an electronic-signature service.",
+        "eventTimeline": "Activity timeline",
+        "revisionDifference": "Before & after change",
+        "planningConfiguration": "Planning configuration",
+        "reviewDays": "Upcoming review window (days)",
+        "retentionDays": "Sample retention planning window (days)",
+        "controlBoundaries": "Demo control boundaries",
+        "settingsNote": "These settings affect only session planning. They do not change regulatory rules, actual retention policies or production configuration.",
+        "permissionsNote": "Demo roles can be freely switched. Real access control requires authenticated server-side authorization.",
+        "validationNote": "Production use requires a separately designed backend, access controls, validation evidence and documented regulatory assessment.",
+        "retentionHorizon": "Planning horizon"
+      },
+      "pages": {
+        "sites-lines": {
+          "title": "Sites & Lines",
+          "description": "Explore facility capacity and review each production line."
+        },
+        "licences-supervisors": {
+          "title": "Licences & Supervisors",
+          "description": "Track validity dates and supervisor references in one review calendar."
+        },
+        "registrations": {
+          "title": "Registrations",
+          "description": "Organize product dossiers and document internal registration readiness."
+        },
+        "approved-sources": {
+          "title": "Approved Sources",
+          "description": "Review supplier qualifications and trace linked material lots."
+        },
+        "quarantine-release": {
+          "title": "Quarantine & Release",
+          "description": "Connect source approval, specifications and test evidence before material release."
+        },
+        "specifications": {
+          "title": "Specifications",
+          "description": "Maintain controlled limits with a clear revision and review workflow."
+        },
+        "retained-samples": {
+          "title": "Retained Samples",
+          "description": "Follow sample custody, retention dates and checkout history."
+        },
+        "master-formulas": {
+          "title": "Master Formulas",
+          "description": "Review formula composition and explore proportional batch scaling."
+        },
+        "packaging-instructions": {
+          "title": "Packaging Instructions",
+          "description": "Bring line clearance, label checks and reconciliation into one review."
+        },
+        "batch-records": {
+          "title": "Batch Records",
+          "description": "Follow a connected production journey from preparation to release."
+        },
+        "equipment-cleaning": {
+          "title": "Equipment & Cleaning",
+          "description": "Check equipment readiness and review cleaning evidence before use."
+        },
+        "distribution-genealogy": {
+          "title": "Distribution & Genealogy",
+          "description": "Trace material origins, production batches and approved shipments."
+        },
+        "recalls": {
+          "title": "Recalls",
+          "description": "Identify affected shipments and reconcile recall acknowledgements."
+        },
+        "deviations-oos": {
+          "title": "Deviations & OOS",
+          "description": "Investigate deviations and out-of-specification results with linked CAPA."
+        },
+        "gmp-capa": {
+          "title": "GMP CAPA",
+          "description": "Connect root cause, corrective actions and effectiveness verification."
+        },
+        "change-control": {
+          "title": "Change Control",
+          "description": "Assess impact, approve changes and independently verify implementation."
+        },
+        "complaints": {
+          "title": "Complaints",
+          "description": "Review product complaints with linked investigation and resolution notes."
+        },
+        "product-quality-review": {
+          "title": "Product Quality Review",
+          "description": "Bring session quality signals together in a preserved review snapshot."
+        },
+        "stability": {
+          "title": "Stability",
+          "description": "Record scheduled readings, examine trends and investigate excursions."
+        },
+        "environment-calibration": {
+          "title": "Environment & Calibration",
+          "description": "Review monitoring readings alongside calibration planning dates."
+        },
+        "validation-training": {
+          "title": "Validation & Training",
+          "description": "Organize protocols, evidence and staff competency reviews."
+        },
+        "narcotics": {
+          "title": "Narcotics",
+          "description": "Explore a controlled-material receipt and issue ledger using fictional units."
+        },
+        "pharmacovigilance-export": {
+          "title": "Pharmacovigilance & Export",
+          "description": "Review anonymous safety cases and internal export readiness."
+        },
+        "field-force": {
+          "title": "Field Force",
+          "description": "Plan territory visits and record follow-up through a clear journey."
+        },
+        "samples-promotion": {
+          "title": "Samples & Promotion",
+          "description": "Review sample allocations against the available demonstration pool."
+        },
+        "tenders-targets": {
+          "title": "Tenders & Targets",
+          "description": "Track bid decisions and linked shipment fulfilment against targets."
+        },
+        "market-incentives": {
+          "title": "Market & Incentives",
+          "description": "Explore transparent target, rate and ceiling scenarios."
+        },
+        "signatures-audit-trail": {
+          "title": "Signatures & Audit Trail",
+          "description": "Inspect session review attestations and before-and-after record changes."
+        },
+        "pharma-settings": {
+          "title": "Pharma Settings",
+          "description": "Set session planning dates and inspect the boundaries of this demo."
         }
       }
     }
