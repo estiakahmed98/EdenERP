@@ -260,7 +260,9 @@
           "healthMedicalCenter": "Tıp Merkezi / Klinik",
           "healthDiagnosticCenter": "Tanı Merkezi",
           "healthMedicalCollege": "Tıp Fakültesi",
-          "healthPharmacy": "Eczane"
+          "healthPharmacy": "Eczane",
+          "pharma": "?la?",
+          "pharmaceutical": "?la? End?strisi"
         },
 
         "community": {
@@ -60624,7 +60626,8 @@
         "realEstate": "Gayrimenkul kayıtlarını, proje işlerini, faturalamayı ve finansal raporları inceleyin.",
         "consulting": "Profesyonel ekipler için müşteri kayıtlarını, hizmet sunumunu, faturalamayı ve raporlamayı inceleyin.",
         "others": "E-ticaret, STK ve yayıncılık işletmelerinin iş akışlarını inceleyin.",
-        "health": "Hastane, klinik ve tıp fakültelerinde hasta sıraları, yatışlar, laboratuvar raporları, öğrenci kayıtları ve eczane stoklarının nasıl yönetildiğini keşfedin."
+        "health": "Hastane, klinik ve tıp fakültelerinde hasta sıraları, yatışlar, laboratuvar raporları, öğrenci kayıtları ve eczane stoklarının nasıl yönetildiğini keşfedin.",
+        "pharma": "?la? operasyonlar?nda ?retim tesislerini, kalite incelemelerini, izlenebilirli?i ve ticari i? ak??lar?n? ke?fedin."
       }
     },
     "medicalCollegeApp": {

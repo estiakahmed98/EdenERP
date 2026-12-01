@@ -11,6 +11,7 @@ const order = [
   "realEstate",
   "health",
   "consulting",
+  "pharma",
   "others",
 ];
 const paths: Record<string, string[]> = {
@@ -63,6 +64,11 @@ const paths: Record<string, string[]> = {
     "/apps/accounting/customers-ar",
     "/apps/accounting/invoices-ar",
     "/apps/accounting/financial-reports",
+  ],
+  pharma: [
+    "/apps/pharma/sites-lines",
+    "/apps/pharma/batch-records",
+    "/apps/pharma/gmp-capa",
   ],
   others: [
     "/apps/inventory/stock-movements",

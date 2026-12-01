@@ -1,4 +1,5 @@
 import type { MegaMenuColumn } from "./apps-menu";
+import { pharmaPages } from "../components/pharma/registry";
 
 export const industriesMegaMenu: MegaMenuColumn[] = [
    {
@@ -188,6 +189,12 @@ export const industriesMegaMenu: MegaMenuColumn[] = [
     ],
   },
  
+  {
+    titleKey: "menu.industries.pharma",
+    accentClass: "text-blue-600",
+    underlineClass: "bg-border",
+    links: [{ labelKey: "menu.industries.pharmaceutical", href: "/industries/pharma" }],
+  },
   {
     titleKey: "menu.industries.education",
     accentClass: "text-emerald-600",

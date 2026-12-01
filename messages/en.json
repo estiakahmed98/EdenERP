@@ -260,7 +260,9 @@
           "healthMedicalCenter": "Medical Center / Clinic",
           "healthDiagnosticCenter": "Diagnostic Center",
           "healthMedicalCollege": "Medical College",
-          "healthPharmacy": "Pharmacy"
+          "healthPharmacy": "Pharmacy",
+          "pharma": "Pharma",
+          "pharmaceutical": "Pharmaceutical"
         },
         "community": {
           "learn": "Learn",
@@ -63885,7 +63887,8 @@
         "realEstate": "Bring property records, project work, billing and financial reporting into view.",
         "consulting": "Explore client records, service delivery, billing and reporting for professional teams.",
         "others": "Explore the workflows behind e-commerce, NGOs and broadcasting.",
-        "health": "Explore patient serials, admissions, lab reports, academic records and pharmacy stock across hospitals, clinics and colleges."
+        "health": "Explore patient serials, admissions, lab reports, academic records and pharmacy stock across hospitals, clinics and colleges.",
+        "pharma": "Explore production sites, quality reviews, traceability and commercial workflows across pharmaceutical operations."
       }
     },
     "medicalCollegeApp": {

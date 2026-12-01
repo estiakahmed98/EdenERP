@@ -260,7 +260,9 @@
           "healthMedicalCenter": "医療センター / クリニック",
           "healthDiagnosticCenter": "検査センター",
           "healthMedicalCollege": "医科大学",
-          "healthPharmacy": "薬局"
+          "healthPharmacy": "薬局",
+          "pharma": "??",
+          "pharmaceutical": "?????"
         },
         "community": {
           "learn": "学ぶ",
@@ -63629,7 +63631,8 @@
         "realEstate": "不動産情報、プロジェクト業務、請求、財務レポートを確認できます。",
         "consulting": "専門サービスチームの顧客情報、サービス提供、請求、レポートを確認できます。",
         "others": "EC、NGO、放送事業に関連する業務を確認できます。",
-        "health": "病院、クリニック、医科大学における受付番号、入院、検査結果、学籍記録、薬局在庫の管理をご覧ください。"
+        "health": "病院、クリニック、医科大学における受付番号、入院、検査結果、学籍記録、薬局在庫の管理をご覧ください。",
+        "pharma": "???????????????????????????????????????"
       }
     },
     "medicalCollegeApp": {

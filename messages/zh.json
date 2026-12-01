@@ -261,7 +261,9 @@
           "healthMedicalCenter": "医疗中心 / 诊所",
           "healthDiagnosticCenter": "诊断中心",
           "healthMedicalCollege": "医学院",
-          "healthPharmacy": "药店"
+          "healthPharmacy": "药店",
+          "pharma": "??",
+          "pharmaceutical": "????"
         },
         "community": {
           "learn": "学习",
@@ -64806,7 +64808,8 @@
     "realEstate": "查看房产档案、项目工作、账单及财务报表。",
     "consulting": "探索专业团队的客户档案、服务交付、账单和报表。",
     "others": "探索电商、NGO与广播电视业务的工作流程。",
-    "health": "了解医院、诊所和医学院如何管理患者排号、住院、检验报告、学籍档案和药店库存。"
+    "health": "了解医院、诊所和医学院如何管理患者排号、住院、检验报告、学籍档案和药店库存。",
+    "pharma": "????????????????????????????"
   }
 },
     "medicalCollegeApp": {

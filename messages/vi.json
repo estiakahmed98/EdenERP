@@ -260,7 +260,9 @@
           "healthMedicalCenter": "Trung tâm y tế / Phòng khám",
           "healthDiagnosticCenter": "Trung tâm chẩn đoán",
           "healthMedicalCollege": "Trường đại học y",
-          "healthPharmacy": "Nhà thuốc"
+          "healthPharmacy": "Nhà thuốc",
+          "pharma": "D??c ph?m",
+          "pharmaceutical": "Ng?nh d??c ph?m"
         },
         "community": {
           "learn": "Tìm hiểu",
@@ -63960,7 +63962,8 @@
         "realEstate": "Xem hồ sơ bất động sản, công việc dự án, lập hóa đơn và báo cáo tài chính.",
         "consulting": "Khám phá hồ sơ khách hàng, cung cấp dịch vụ, lập hóa đơn và báo cáo cho đội ngũ chuyên môn.",
         "others": "Khám phá quy trình của thương mại điện tử, NGO và đơn vị truyền hình.",
-        "health": "Khám phá cách bệnh viện, phòng khám và trường y quản lý số thứ tự khám, nhập viện, kết quả xét nghiệm, hồ sơ học tập và tồn kho nhà thuốc."
+        "health": "Khám phá cách bệnh viện, phòng khám và trường y quản lý số thứ tự khám, nhập viện, kết quả xét nghiệm, hồ sơ học tập và tồn kho nhà thuốc.",
+        "pharma": "Kh?m ph? c? s? s?n xu?t, ??nh gi? ch?t l??ng, truy xu?t ngu?n g?c v? quy tr?nh th??ng m?i trong ng?nh d??c ph?m."
       }
     },
     "medicalCollegeApp": {
