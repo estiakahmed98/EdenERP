@@ -22,6 +22,9 @@
 }
 
 .button > span {
+  /* Keep surrounding page label styles out of the shared CTA. */
+  color: inherit;
+  font: inherit;
   min-width: 0;
   overflow-wrap: anywhere;
   text-wrap: balance;

@@ -715,10 +715,6 @@
   .actions {
     gap: 8px 15px;
   }
-  .actions > button {
-    width: 100%;
-    font-size: 13px;
-  }
   .factoryScene > .art {
     min-height: 180px;
   }
