@@ -1,4 +1,5 @@
 import createNextIntlPlugin from "next-intl/plugin";
+import { getDevAllowedOrigins } from "./lib/dev-origins.mjs";
 
 const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
 
@@ -20,6 +21,8 @@ const securityHeaders = [
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Custom domains and explicitly configured tunnel hosts need HMR access.
+  allowedDevOrigins: getDevAllowedOrigins(),
   env: {
     // Live chat transport: Vercel (serverless) cannot hold WebSockets, so the
     // widget polls /api/chat/poll there. Elsewhere it tries the WebSocket hub
