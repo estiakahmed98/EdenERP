@@ -29,11 +29,18 @@
   color: var(--ph-link);
 }
 .header {
+  scroll-margin-top: 115px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 35px;
   padding: 10px 0 27px;
+}
+.workspaceTitle {
+  font-size: 19px;
+  line-height: 1.5;
+  font-weight: 500;
+  margin: 0;
 }
 .header > div:first-child {
   max-width: 760px;

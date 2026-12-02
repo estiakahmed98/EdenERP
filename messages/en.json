@@ -66850,6 +66850,272 @@
           "title": "Pharma Settings",
           "description": "Set session planning dates and inspect the boundaries of this demo."
         }
+      },
+      "heroes": {
+        "pages": {
+          "sites-lines": {
+            "headline": "Give every line <em>a clear place.</em>",
+            "description": "See how production zones, line references and planned capacity fit into your pharmaceutical operation.",
+            "visual": "Spatial factory floor with selectable line profiles.",
+            "note": "Spatial factory floor with selectable line profiles."
+          },
+          "licences-supervisors": {
+            "headline": "The right authority. <em>The right people.</em>",
+            "description": "Keep validity dates and supervisor responsibilities beside the records they support.",
+            "visual": "Layered licence documents, expiry dates and supervisor references.",
+            "note": "Layered licence documents, expiry dates and supervisor references."
+          },
+          "registrations": {
+            "headline": "A clear path from product <em>to dossier.</em>",
+            "description": "Bring product identity, market details and supporting evidence into a controlled registration review.",
+            "visual": "Product registration journey from identity through evidence to internal review.",
+            "note": "Product registration journey from identity through evidence to internal review."
+          },
+          "approved-sources": {
+            "headline": "Know what comes in. <em>Know where it comes from.</em>",
+            "description": "Connect each material to its supplier qualification before it reaches the release bench.",
+            "visual": "Supplier qualification network connecting approved sources to materials.",
+            "note": "Supplier qualification network connecting approved sources to materials."
+          },
+          "quarantine-release": {
+            "headline": "Release begins <em>with evidence.</em>",
+            "description": "Review the source, specification and measured results together before a quarantined lot moves forward.",
+            "visual": "Laboratory quality gate with lot selection and a central release decision.",
+            "note": "Illustrative quality gate. Only the existing workspace can record a release."
+          },
+          "specifications": {
+            "headline": "Define the limits. <em>Make quality measurable.</em>",
+            "description": "Keep test limits, units and approved revisions together so every result has a reference.",
+            "visual": "Precision analytical scale showing the selected specification limits.",
+            "note": "Precision analytical scale showing the selected specification limits."
+          },
+          "retained-samples": {
+            "headline": "Keep the sample. <em>Keep its story.</em>",
+            "description": "Follow each retained sample from its shelf to review and back, with a clear custody history.",
+            "visual": "Identified sample archive with custody and retention references.",
+            "note": "Identified sample archive with custody and retention references."
+          },
+          "master-formulas": {
+            "headline": "A formulation, <em>precisely connected.</em>",
+            "description": "Review component proportions and batch scaling against one controlled master record.",
+            "visual": "Exploded demonstration formula with component proportions.",
+            "note": "Exploded demonstration formula with component proportions."
+          },
+          "packaging-instructions": {
+            "headline": "The right pack. <em>The right instructions.</em>",
+            "description": "Bring line clearance, labels and reconciliation into the same packaging review.",
+            "visual": "Blister, carton and label checkpoints along a packaging line.",
+            "note": "Blister, carton and label checkpoints along a packaging line."
+          },
+          "batch-records": {
+            "headline": "One batch. <em>A continuous record.</em>",
+            "description": "Carry materials, production stages and review evidence together from preparation to final release.",
+            "visual": "Digital batch traveler with recorded stages and linked evidence.",
+            "note": "Recorded evidence stays attached to its batch reference."
+          },
+          "equipment-cleaning": {
+            "headline": "Ready for the process. <em>Ready for the next batch.</em>",
+            "description": "Review cleaning evidence and equipment validity before production begins.",
+            "visual": "Technical equipment drawing with cleaning and readiness references.",
+            "note": "Technical equipment drawing with cleaning and readiness references."
+          },
+          "distribution-genealogy": {
+            "headline": "Every lot has <em>a connected story.</em>",
+            "description": "Trace materials into production batches and follow those batches into approved shipments.",
+            "visual": "Traceability tree joining material lots, finished batches and shipments.",
+            "note": "Traceability tree joining material lots, finished batches and shipments."
+          },
+          "recalls": {
+            "headline": "Trace the batch. <em>Coordinate the response.</em>",
+            "description": "Bring affected shipments, distribution holds and acknowledgements into one recall view.",
+            "visual": "Recall control room showing affected shipments and acknowledgements.",
+            "note": "Recall control room showing affected shipments and acknowledgements."
+          },
+          "deviations-oos": {
+            "headline": "Turn an exception <em>into a clear investigation.</em>",
+            "description": "Organize findings, evidence and linked actions before the investigation reaches closure.",
+            "visual": "Investigation evidence workbench linked to corrective actions.",
+            "note": "Investigation evidence workbench linked to corrective actions."
+          },
+          "gmp-capa": {
+            "headline": "Close the loop. <em>Verify the improvement.</em>",
+            "description": "Connect root cause, implementation and independent effectiveness review in one CAPA lifecycle.",
+            "visual": "Continuous corrective-action loop with an effectiveness checkpoint.",
+            "note": "Continuous corrective-action loop with an effectiveness checkpoint."
+          },
+          "change-control": {
+            "headline": "Make progress <em>without losing control.</em>",
+            "description": "Assess impact, review the change and verify implementation before it is closed.",
+            "visual": "Before-and-after change comparison with an approval gate.",
+            "note": "Before-and-after change comparison with an approval gate."
+          },
+          "complaints": {
+            "headline": "Listen carefully. <em>Investigate clearly.</em>",
+            "description": "Connect a product complaint to its batch, investigation and documented resolution.",
+            "visual": "Complaint intake linked to batch investigation and resolution.",
+            "note": "Complaint intake linked to batch investigation and resolution."
+          },
+          "product-quality-review": {
+            "headline": "See the signals. <em>Understand the whole picture.</em>",
+            "description": "Bring batch activity, deviations and CAPA into a preserved snapshot of this demo session.",
+            "visual": "Session-based quality intelligence; not an annual historical report.",
+            "note": "Session-based quality intelligence; not an annual historical report."
+          },
+          "stability": {
+            "headline": "Follow quality <em>through time.</em>",
+            "description": "Record scheduled measurements, examine the trend and investigate results outside the study limits.",
+            "visual": "Stability measurements over time with an illustrated laboratory sample.",
+            "note": "Stability measurements over time with an illustrated laboratory sample."
+          },
+          "environment-calibration": {
+            "headline": "A clearer view of <em>the working environment.</em>",
+            "description": "Keep monitoring readings beside calibration review dates, with each point clearly identified.",
+            "visual": "Illustrated cleanroom monitoring plan and calibration references.",
+            "note": "Illustrated cleanroom monitoring plan and calibration references."
+          },
+          "validation-training": {
+            "headline": "Evidence ready. <em>People prepared.</em>",
+            "description": "Review procedures, supporting evidence and staff competency together before approval.",
+            "visual": "Procedure, evidence and competency readiness matrix.",
+            "note": "Procedure, evidence and competency readiness matrix."
+          },
+          "narcotics": {
+            "headline": "Controlled stock. <em>A clear movement record.</em>",
+            "description": "Explore reviewed receipts and issues with a visible demonstration balance and activity history.",
+            "visual": "Fictional controlled-material balance and movement register.",
+            "note": "Fictional controlled-material balance and movement register."
+          },
+          "pharmacovigilance-export": {
+            "headline": "Safety in focus. <em>Readiness across markets.</em>",
+            "description": "Organize anonymous safety cases and internal export checks without losing the product reference.",
+            "visual": "Two-part safety case and export readiness illustration.",
+            "note": "Two-part safety case and export readiness illustration."
+          },
+          "field-force": {
+            "headline": "Give every territory <em>a clear plan.</em>",
+            "description": "Bring visit plans, territory references and follow-up notes into the same field journey.",
+            "visual": "Illustrated territory plan with manual visit references, not live GPS.",
+            "note": "Illustrated territory plan with manual visit references, not live GPS."
+          },
+          "samples-promotion": {
+            "headline": "Thoughtful allocation. <em>Traceable samples.</em>",
+            "description": "Review sample allocations against the shared demo pool and the linked representative.",
+            "visual": "Illustrated sample pack with allocation and representative references.",
+            "note": "Illustrated sample pack with allocation and representative references."
+          },
+          "tenders-targets": {
+            "headline": "From opportunity <em>to a reviewed decision.</em>",
+            "description": "Keep bid preparation, decision stages and linked shipment fulfilment in view.",
+            "visual": "Commercial tender pipeline with fictional values and decision stages.",
+            "note": "Commercial tender pipeline with fictional values and decision stages."
+          },
+          "market-incentives": {
+            "headline": "Clear targets. <em>Transparent incentives.</em>",
+            "description": "Explore how performance, rates and ceilings shape an illustrative incentive calculation.",
+            "visual": "Illustrative incentive calculation linked to its target and ceiling.",
+            "note": "Illustrative incentive calculation linked to its target and ceiling."
+          },
+          "signatures-audit-trail": {
+            "headline": "Every review <em>leaves a record.</em>",
+            "description": "Inspect who reviewed a record and what changed, with its previous and next version side by side.",
+            "visual": "Demo review attestations and before-and-after version evidence.",
+            "note": "Demo review attestations and before-and-after version evidence."
+          },
+          "pharma-settings": {
+            "headline": "Set the framework. <em>Keep the context.</em>",
+            "description": "Configure this demo session’s planning dates and review windows in one organized place.",
+            "visual": "Connected session configuration domains, not production access controls.",
+            "note": "Connected session configuration domains, not production access controls."
+          }
+        },
+        "explore": "Explore the workspace",
+        "illustrative": "Illustrated with fictional records from this demo session.",
+        "capacity": "Selected line capacity",
+        "materialIntake": "Material intake",
+        "reviewEvidence": "Review the test evidence",
+        "releaseDecision": "Release decision",
+        "releaseRule": "Source, specification and measurements must agree before release.",
+        "reviewBeforeRelease": "Evidence first. Release after review.",
+        "digitalTraveler": "Digital batch traveler",
+        "batchIdentity": "Batch identity",
+        "recordedStages": "Recorded production stages",
+        "linkedEvidence": "Evidence travels with the batch",
+        "validUntil": "Valid until",
+        "responsibility": "Supervisor responsibility",
+        "internalReview": "Internal review",
+        "productDossier": "Product dossier",
+        "identity": "Identity",
+        "evidence": "Evidence",
+        "review": "Review",
+        "qualification": "Qualification",
+        "source": "Source",
+        "material": "Material",
+        "testParameters": "Test parameters",
+        "acceptanceRange": "Acceptance range",
+        "sampleArchive": "Sample archive",
+        "custody": "Custody history",
+        "component": "Demo component",
+        "formulation": "Formulation blueprint",
+        "proportions": "Defined proportions",
+        "packaging": "Packaging journey",
+        "labelReview": "Label review",
+        "reconciliation": "Reconciliation",
+        "equipment": "Equipment readiness",
+        "cleaning": "Cleaning verification",
+        "materialLot": "Material lot",
+        "finishedBatch": "Finished batch",
+        "shipment": "Shipment",
+        "traceability": "Traceability",
+        "containment": "Containment",
+        "acknowledgements": "Acknowledgements",
+        "investigation": "Investigation",
+        "findings": "Findings",
+        "rootCause": "Root cause",
+        "action": "Action plan",
+        "effectiveness": "Effectiveness",
+        "followUp": "Follow-up",
+        "before": "Before change",
+        "after": "After verification",
+        "impact": "Impact assessment",
+        "intake": "Complaint intake",
+        "resolution": "Resolution review",
+        "qualitySignals": "Session quality signals",
+        "sessionScope": "Current demo session",
+        "recordedReadings": "Recorded readings",
+        "testTimeline": "Testing timeline",
+        "monitoring": "Monitoring points",
+        "calibration": "Calibration review",
+        "procedure": "Procedure",
+        "competency": "Competency",
+        "readiness": "Operational readiness",
+        "controlledBalance": "Controlled demo balance",
+        "movement": "Movement history",
+        "authorization": "Review authorization",
+        "safety": "Safety case review",
+        "export": "Export readiness",
+        "internalOnly": "Internal tracking only; no regulatory submission.",
+        "territory": "Territory plan",
+        "visits": "Planned visits",
+        "manualPlan": "Illustrated territory; no GPS tracking.",
+        "allocation": "Sample allocation",
+        "available": "Available demo units",
+        "tenderValue": "Demo tender value",
+        "commercialPipeline": "Commercial pipeline",
+        "incentive": "Illustrative incentive",
+        "target": "Target",
+        "actual": "Actual",
+        "ceiling": "Incentive ceiling",
+        "reviewEvidenceLabel": "Review evidence",
+        "versionHistory": "Version history",
+        "sessionAudit": "Session audit events",
+        "configuration": "Configuration domains",
+        "planningDate": "Planning date",
+        "reviewWindow": "Review window",
+        "retentionWindow": "Retention planning",
+        "days": "days",
+        "noSignature": "Demo review record, not a legal electronic signature.",
+        "noMeasurements": "No measurements recorded.",
+        "market": "Market"
       }
     }
   },

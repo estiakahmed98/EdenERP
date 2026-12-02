@@ -23,6 +23,7 @@ import {
 } from "./registry";
 import { usePharma, Button, PharmaDialogContent, css } from "./ui";
 import Workspace from "./workspaces";
+import PharmaHero from "./heroes";
 export default function PharmaExperience({ slug }: { slug: PharmaSlug }) {
   const { t, locale, state, role, setRole, notice, reset, number } =
     usePharma();
@@ -47,14 +48,20 @@ export default function PharmaExperience({ slug }: { slug: PharmaSlug }) {
           <ChevronRight size={12} aria-hidden="true" />
           <span aria-current="page">{t(`pages.${slug}.title`)}</span>
         </nav>
-        <header className={css.header}>
+        <PharmaHero slug={slug} />
+        <div
+          id="pharma-workspace"
+          tabIndex={-1}
+          className={css.header}
+          role="group"
+          aria-label={t("ui.records")}
+        >
           <div>
             <p className={css.eyebrow}>
               <Beaker size={14} aria-hidden="true" />
               {t(`group.${page.group}`)}
             </p>
-            <h1>{t(`pages.${slug}.title`)}</h1>
-            <p className={css.description}>{t(`pages.${slug}.description`)}</p>
+            <h2 className={css.workspaceTitle}>{t(`pages.${slug}.title`)}</h2>
           </div>
           <div className={css.headerControls}>
             <label className={css.field}>
@@ -79,7 +86,7 @@ export default function PharmaExperience({ slug }: { slug: PharmaSlug }) {
               {t("ui.reset")}
             </Button>
           </div>
-        </header>
+        </div>
         <details className={css.preview}>
           <summary>
             <Info size={17} aria-hidden="true" />

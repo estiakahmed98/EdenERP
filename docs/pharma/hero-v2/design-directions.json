@@ -1,0 +1,872 @@
+[
+  {
+    "page": "sites-lines",
+    "route": "/en/apps/pharma/sites-lines",
+    "baseline": {
+      "layout": "Shared text heading with role controls",
+      "weaknesses": "No hero art, no primary demo CTA, repeated composition across all pages",
+      "typography": "42px maximum display, 13px supporting copy",
+      "illustration": "Absent",
+      "repetition": "Identical shared header"
+    },
+    "redesign": {
+      "composition": "Factory command centre",
+      "component": "SitesHero",
+      "source": "components/pharma/heroes/pilot-heroes.tsx",
+      "typography": "Global Rubik / Bengali fallback; naturally wrapping, responsive headings",
+      "illustration": "Custom SVG and semantic HTML; current demo-state values only",
+      "implemented": true
+    },
+    "verification": {
+      "sourceAudit": true,
+      "localizedServerRenders": [
+        "en",
+        "bn"
+      ],
+      "browserReview": false,
+      "browserReviewReason": "User explicitly requested code-only audit; no computer/browser control.",
+      "score": null,
+      "scoreReason": "No visual score or 95/100 claim without a visual review."
+    }
+  },
+  {
+    "page": "licences-supervisors",
+    "route": "/en/apps/pharma/licences-supervisors",
+    "baseline": {
+      "layout": "Shared text heading with role controls",
+      "weaknesses": "No hero art, no primary demo CTA, repeated composition across all pages",
+      "typography": "42px maximum display, 13px supporting copy",
+      "illustration": "Absent",
+      "repetition": "Identical shared header"
+    },
+    "redesign": {
+      "composition": "Floating regulatory documents",
+      "component": "LicencesHero",
+      "source": "components/pharma/heroes/manufacturing-heroes.tsx",
+      "typography": "Global Rubik / Bengali fallback; naturally wrapping, responsive headings",
+      "illustration": "Custom SVG and semantic HTML; current demo-state values only",
+      "implemented": true
+    },
+    "verification": {
+      "sourceAudit": true,
+      "localizedServerRenders": [
+        "en",
+        "bn"
+      ],
+      "browserReview": false,
+      "browserReviewReason": "User explicitly requested code-only audit; no computer/browser control.",
+      "score": null,
+      "scoreReason": "No visual score or 95/100 claim without a visual review."
+    }
+  },
+  {
+    "page": "registrations",
+    "route": "/en/apps/pharma/registrations",
+    "baseline": {
+      "layout": "Shared text heading with role controls",
+      "weaknesses": "No hero art, no primary demo CTA, repeated composition across all pages",
+      "typography": "42px maximum display, 13px supporting copy",
+      "illustration": "Absent",
+      "repetition": "Identical shared header"
+    },
+    "redesign": {
+      "composition": "Layered registration timeline",
+      "component": "RegistrationsHero",
+      "source": "components/pharma/heroes/manufacturing-heroes.tsx",
+      "typography": "Global Rubik / Bengali fallback; naturally wrapping, responsive headings",
+      "illustration": "Custom SVG and semantic HTML; current demo-state values only",
+      "implemented": true
+    },
+    "verification": {
+      "sourceAudit": true,
+      "localizedServerRenders": [
+        "en",
+        "bn"
+      ],
+      "browserReview": false,
+      "browserReviewReason": "User explicitly requested code-only audit; no computer/browser control.",
+      "score": null,
+      "scoreReason": "No visual score or 95/100 claim without a visual review."
+    }
+  },
+  {
+    "page": "approved-sources",
+    "route": "/en/apps/pharma/approved-sources",
+    "baseline": {
+      "layout": "Shared text heading with role controls",
+      "weaknesses": "No hero art, no primary demo CTA, repeated composition across all pages",
+      "typography": "42px maximum display, 13px supporting copy",
+      "illustration": "Absent",
+      "repetition": "Identical shared header"
+    },
+    "redesign": {
+      "composition": "Supplier qualification constellation",
+      "component": "SourcesHero",
+      "source": "components/pharma/heroes/manufacturing-heroes.tsx",
+      "typography": "Global Rubik / Bengali fallback; naturally wrapping, responsive headings",
+      "illustration": "Custom SVG and semantic HTML; current demo-state values only",
+      "implemented": true
+    },
+    "verification": {
+      "sourceAudit": true,
+      "localizedServerRenders": [
+        "en",
+        "bn"
+      ],
+      "browserReview": false,
+      "browserReviewReason": "User explicitly requested code-only audit; no computer/browser control.",
+      "score": null,
+      "scoreReason": "No visual score or 95/100 claim without a visual review."
+    }
+  },
+  {
+    "page": "quarantine-release",
+    "route": "/en/apps/pharma/quarantine-release",
+    "baseline": {
+      "layout": "Shared text heading with role controls",
+      "weaknesses": "No hero art, no primary demo CTA, repeated composition across all pages",
+      "typography": "42px maximum display, 13px supporting copy",
+      "illustration": "Absent",
+      "repetition": "Identical shared header"
+    },
+    "redesign": {
+      "composition": "Laboratory quality gate",
+      "component": "QuarantineHero",
+      "source": "components/pharma/heroes/pilot-heroes.tsx",
+      "typography": "Global Rubik / Bengali fallback; naturally wrapping, responsive headings",
+      "illustration": "Custom SVG and semantic HTML; current demo-state values only",
+      "implemented": true
+    },
+    "verification": {
+      "sourceAudit": true,
+      "localizedServerRenders": [
+        "en",
+        "bn"
+      ],
+      "browserReview": false,
+      "browserReviewReason": "User explicitly requested code-only audit; no computer/browser control.",
+      "score": null,
+      "scoreReason": "No visual score or 95/100 claim without a visual review."
+    }
+  },
+  {
+    "page": "specifications",
+    "route": "/en/apps/pharma/specifications",
+    "baseline": {
+      "layout": "Shared text heading with role controls",
+      "weaknesses": "No hero art, no primary demo CTA, repeated composition across all pages",
+      "typography": "42px maximum display, 13px supporting copy",
+      "illustration": "Absent",
+      "repetition": "Identical shared header"
+    },
+    "redesign": {
+      "composition": "Analytical instrument and ruler",
+      "component": "SpecificationsHero",
+      "source": "components/pharma/heroes/manufacturing-heroes.tsx",
+      "typography": "Global Rubik / Bengali fallback; naturally wrapping, responsive headings",
+      "illustration": "Custom SVG and semantic HTML; current demo-state values only",
+      "implemented": true
+    },
+    "verification": {
+      "sourceAudit": true,
+      "localizedServerRenders": [
+        "en",
+        "bn"
+      ],
+      "browserReview": false,
+      "browserReviewReason": "User explicitly requested code-only audit; no computer/browser control.",
+      "score": null,
+      "scoreReason": "No visual score or 95/100 claim without a visual review."
+    }
+  },
+  {
+    "page": "retained-samples",
+    "route": "/en/apps/pharma/retained-samples",
+    "baseline": {
+      "layout": "Shared text heading with role controls",
+      "weaknesses": "No hero art, no primary demo CTA, repeated composition across all pages",
+      "typography": "42px maximum display, 13px supporting copy",
+      "illustration": "Absent",
+      "repetition": "Identical shared header"
+    },
+    "redesign": {
+      "composition": "Controlled archive cabinet",
+      "component": "RetainedHero",
+      "source": "components/pharma/heroes/manufacturing-heroes.tsx",
+      "typography": "Global Rubik / Bengali fallback; naturally wrapping, responsive headings",
+      "illustration": "Custom SVG and semantic HTML; current demo-state values only",
+      "implemented": true
+    },
+    "verification": {
+      "sourceAudit": true,
+      "localizedServerRenders": [
+        "en",
+        "bn"
+      ],
+      "browserReview": false,
+      "browserReviewReason": "User explicitly requested code-only audit; no computer/browser control.",
+      "score": null,
+      "scoreReason": "No visual score or 95/100 claim without a visual review."
+    }
+  },
+  {
+    "page": "master-formulas",
+    "route": "/en/apps/pharma/master-formulas",
+    "baseline": {
+      "layout": "Shared text heading with role controls",
+      "weaknesses": "No hero art, no primary demo CTA, repeated composition across all pages",
+      "typography": "42px maximum display, 13px supporting copy",
+      "illustration": "Absent",
+      "repetition": "Identical shared header"
+    },
+    "redesign": {
+      "composition": "Exploded formulation blueprint",
+      "component": "FormulasHero",
+      "source": "components/pharma/heroes/manufacturing-heroes.tsx",
+      "typography": "Global Rubik / Bengali fallback; naturally wrapping, responsive headings",
+      "illustration": "Custom SVG and semantic HTML; current demo-state values only",
+      "implemented": true
+    },
+    "verification": {
+      "sourceAudit": true,
+      "localizedServerRenders": [
+        "en",
+        "bn"
+      ],
+      "browserReview": false,
+      "browserReviewReason": "User explicitly requested code-only audit; no computer/browser control.",
+      "score": null,
+      "scoreReason": "No visual score or 95/100 claim without a visual review."
+    }
+  },
+  {
+    "page": "packaging-instructions",
+    "route": "/en/apps/pharma/packaging-instructions",
+    "baseline": {
+      "layout": "Shared text heading with role controls",
+      "weaknesses": "No hero art, no primary demo CTA, repeated composition across all pages",
+      "typography": "42px maximum display, 13px supporting copy",
+      "illustration": "Absent",
+      "repetition": "Identical shared header"
+    },
+    "redesign": {
+      "composition": "Packaging conveyor and folded cartons",
+      "component": "PackagingHero",
+      "source": "components/pharma/heroes/manufacturing-heroes.tsx",
+      "typography": "Global Rubik / Bengali fallback; naturally wrapping, responsive headings",
+      "illustration": "Custom SVG and semantic HTML; current demo-state values only",
+      "implemented": true
+    },
+    "verification": {
+      "sourceAudit": true,
+      "localizedServerRenders": [
+        "en",
+        "bn"
+      ],
+      "browserReview": false,
+      "browserReviewReason": "User explicitly requested code-only audit; no computer/browser control.",
+      "score": null,
+      "scoreReason": "No visual score or 95/100 claim without a visual review."
+    }
+  },
+  {
+    "page": "batch-records",
+    "route": "/en/apps/pharma/batch-records",
+    "baseline": {
+      "layout": "Shared text heading with role controls",
+      "weaknesses": "No hero art, no primary demo CTA, repeated composition across all pages",
+      "typography": "42px maximum display, 13px supporting copy",
+      "illustration": "Absent",
+      "repetition": "Identical shared header"
+    },
+    "redesign": {
+      "composition": "Continuous digital batch traveler",
+      "component": "BatchHero",
+      "source": "components/pharma/heroes/pilot-heroes.tsx",
+      "typography": "Global Rubik / Bengali fallback; naturally wrapping, responsive headings",
+      "illustration": "Custom SVG and semantic HTML; current demo-state values only",
+      "implemented": true
+    },
+    "verification": {
+      "sourceAudit": true,
+      "localizedServerRenders": [
+        "en",
+        "bn"
+      ],
+      "browserReview": false,
+      "browserReviewReason": "User explicitly requested code-only audit; no computer/browser control.",
+      "score": null,
+      "scoreReason": "No visual score or 95/100 claim without a visual review."
+    }
+  },
+  {
+    "page": "equipment-cleaning",
+    "route": "/en/apps/pharma/equipment-cleaning",
+    "baseline": {
+      "layout": "Shared text heading with role controls",
+      "weaknesses": "No hero art, no primary demo CTA, repeated composition across all pages",
+      "typography": "42px maximum display, 13px supporting copy",
+      "illustration": "Absent",
+      "repetition": "Identical shared header"
+    },
+    "redesign": {
+      "composition": "Equipment lifecycle blueprint",
+      "component": "EquipmentHero",
+      "source": "components/pharma/heroes/manufacturing-heroes.tsx",
+      "typography": "Global Rubik / Bengali fallback; naturally wrapping, responsive headings",
+      "illustration": "Custom SVG and semantic HTML; current demo-state values only",
+      "implemented": true
+    },
+    "verification": {
+      "sourceAudit": true,
+      "localizedServerRenders": [
+        "en",
+        "bn"
+      ],
+      "browserReview": false,
+      "browserReviewReason": "User explicitly requested code-only audit; no computer/browser control.",
+      "score": null,
+      "scoreReason": "No visual score or 95/100 claim without a visual review."
+    }
+  },
+  {
+    "page": "distribution-genealogy",
+    "route": "/en/apps/pharma/distribution-genealogy",
+    "baseline": {
+      "layout": "Shared text heading with role controls",
+      "weaknesses": "No hero art, no primary demo CTA, repeated composition across all pages",
+      "typography": "42px maximum display, 13px supporting copy",
+      "illustration": "Absent",
+      "repetition": "Identical shared header"
+    },
+    "redesign": {
+      "composition": "Branching batch genealogy",
+      "component": "GenealogyHero",
+      "source": "components/pharma/heroes/quality-heroes.tsx",
+      "typography": "Global Rubik / Bengali fallback; naturally wrapping, responsive headings",
+      "illustration": "Custom SVG and semantic HTML; current demo-state values only",
+      "implemented": true
+    },
+    "verification": {
+      "sourceAudit": true,
+      "localizedServerRenders": [
+        "en",
+        "bn"
+      ],
+      "browserReview": false,
+      "browserReviewReason": "User explicitly requested code-only audit; no computer/browser control.",
+      "score": null,
+      "scoreReason": "No visual score or 95/100 claim without a visual review."
+    }
+  },
+  {
+    "page": "recalls",
+    "route": "/en/apps/pharma/recalls",
+    "baseline": {
+      "layout": "Shared text heading with role controls",
+      "weaknesses": "No hero art, no primary demo CTA, repeated composition across all pages",
+      "typography": "42px maximum display, 13px supporting copy",
+      "illustration": "Absent",
+      "repetition": "Identical shared header"
+    },
+    "redesign": {
+      "composition": "Recall containment control room",
+      "component": "RecallsHero",
+      "source": "components/pharma/heroes/quality-heroes.tsx",
+      "typography": "Global Rubik / Bengali fallback; naturally wrapping, responsive headings",
+      "illustration": "Custom SVG and semantic HTML; current demo-state values only",
+      "implemented": true
+    },
+    "verification": {
+      "sourceAudit": true,
+      "localizedServerRenders": [
+        "en",
+        "bn"
+      ],
+      "browserReview": false,
+      "browserReviewReason": "User explicitly requested code-only audit; no computer/browser control.",
+      "score": null,
+      "scoreReason": "No visual score or 95/100 claim without a visual review."
+    }
+  },
+  {
+    "page": "deviations-oos",
+    "route": "/en/apps/pharma/deviations-oos",
+    "baseline": {
+      "layout": "Shared text heading with role controls",
+      "weaknesses": "No hero art, no primary demo CTA, repeated composition across all pages",
+      "typography": "42px maximum display, 13px supporting copy",
+      "illustration": "Absent",
+      "repetition": "Identical shared header"
+    },
+    "redesign": {
+      "composition": "Open investigation dossier",
+      "component": "DeviationsHero",
+      "source": "components/pharma/heroes/quality-heroes.tsx",
+      "typography": "Global Rubik / Bengali fallback; naturally wrapping, responsive headings",
+      "illustration": "Custom SVG and semantic HTML; current demo-state values only",
+      "implemented": true
+    },
+    "verification": {
+      "sourceAudit": true,
+      "localizedServerRenders": [
+        "en",
+        "bn"
+      ],
+      "browserReview": false,
+      "browserReviewReason": "User explicitly requested code-only audit; no computer/browser control.",
+      "score": null,
+      "scoreReason": "No visual score or 95/100 claim without a visual review."
+    }
+  },
+  {
+    "page": "gmp-capa",
+    "route": "/en/apps/pharma/gmp-capa",
+    "baseline": {
+      "layout": "Shared text heading with role controls",
+      "weaknesses": "No hero art, no primary demo CTA, repeated composition across all pages",
+      "typography": "42px maximum display, 13px supporting copy",
+      "illustration": "Absent",
+      "repetition": "Identical shared header"
+    },
+    "redesign": {
+      "composition": "Circular improvement loop",
+      "component": "CapaHero",
+      "source": "components/pharma/heroes/quality-heroes.tsx",
+      "typography": "Global Rubik / Bengali fallback; naturally wrapping, responsive headings",
+      "illustration": "Custom SVG and semantic HTML; current demo-state values only",
+      "implemented": true
+    },
+    "verification": {
+      "sourceAudit": true,
+      "localizedServerRenders": [
+        "en",
+        "bn"
+      ],
+      "browserReview": false,
+      "browserReviewReason": "User explicitly requested code-only audit; no computer/browser control.",
+      "score": null,
+      "scoreReason": "No visual score or 95/100 claim without a visual review."
+    }
+  },
+  {
+    "page": "change-control",
+    "route": "/en/apps/pharma/change-control",
+    "baseline": {
+      "layout": "Shared text heading with role controls",
+      "weaknesses": "No hero art, no primary demo CTA, repeated composition across all pages",
+      "typography": "42px maximum display, 13px supporting copy",
+      "illustration": "Absent",
+      "repetition": "Identical shared header"
+    },
+    "redesign": {
+      "composition": "Before-after approval bridge",
+      "component": "ChangeHero",
+      "source": "components/pharma/heroes/quality-heroes.tsx",
+      "typography": "Global Rubik / Bengali fallback; naturally wrapping, responsive headings",
+      "illustration": "Custom SVG and semantic HTML; current demo-state values only",
+      "implemented": true
+    },
+    "verification": {
+      "sourceAudit": true,
+      "localizedServerRenders": [
+        "en",
+        "bn"
+      ],
+      "browserReview": false,
+      "browserReviewReason": "User explicitly requested code-only audit; no computer/browser control.",
+      "score": null,
+      "scoreReason": "No visual score or 95/100 claim without a visual review."
+    }
+  },
+  {
+    "page": "complaints",
+    "route": "/en/apps/pharma/complaints",
+    "baseline": {
+      "layout": "Shared text heading with role controls",
+      "weaknesses": "No hero art, no primary demo CTA, repeated composition across all pages",
+      "typography": "42px maximum display, 13px supporting copy",
+      "illustration": "Absent",
+      "repetition": "Identical shared header"
+    },
+    "redesign": {
+      "composition": "Editorial complaint inbox",
+      "component": "ComplaintsHero",
+      "source": "components/pharma/heroes/quality-heroes.tsx",
+      "typography": "Global Rubik / Bengali fallback; naturally wrapping, responsive headings",
+      "illustration": "Custom SVG and semantic HTML; current demo-state values only",
+      "implemented": true
+    },
+    "verification": {
+      "sourceAudit": true,
+      "localizedServerRenders": [
+        "en",
+        "bn"
+      ],
+      "browserReview": false,
+      "browserReviewReason": "User explicitly requested code-only audit; no computer/browser control.",
+      "score": null,
+      "scoreReason": "No visual score or 95/100 claim without a visual review."
+    }
+  },
+  {
+    "page": "product-quality-review",
+    "route": "/en/apps/pharma/product-quality-review",
+    "baseline": {
+      "layout": "Shared text heading with role controls",
+      "weaknesses": "No hero art, no primary demo CTA, repeated composition across all pages",
+      "typography": "42px maximum display, 13px supporting copy",
+      "illustration": "Absent",
+      "repetition": "Identical shared header"
+    },
+    "redesign": {
+      "composition": "Typographic quality intelligence",
+      "component": "PqrHero",
+      "source": "components/pharma/heroes/quality-heroes.tsx",
+      "typography": "Global Rubik / Bengali fallback; naturally wrapping, responsive headings",
+      "illustration": "Custom SVG and semantic HTML; current demo-state values only",
+      "implemented": true
+    },
+    "verification": {
+      "sourceAudit": true,
+      "localizedServerRenders": [
+        "en",
+        "bn"
+      ],
+      "browserReview": false,
+      "browserReviewReason": "User explicitly requested code-only audit; no computer/browser control.",
+      "score": null,
+      "scoreReason": "No visual score or 95/100 claim without a visual review."
+    }
+  },
+  {
+    "page": "stability",
+    "route": "/en/apps/pharma/stability",
+    "baseline": {
+      "layout": "Shared text heading with role controls",
+      "weaknesses": "No hero art, no primary demo CTA, repeated composition across all pages",
+      "typography": "42px maximum display, 13px supporting copy",
+      "illustration": "Absent",
+      "repetition": "Identical shared header"
+    },
+    "redesign": {
+      "composition": "Laboratory time-series landscape",
+      "component": "StabilityHero",
+      "source": "components/pharma/heroes/quality-heroes.tsx",
+      "typography": "Global Rubik / Bengali fallback; naturally wrapping, responsive headings",
+      "illustration": "Custom SVG and semantic HTML; current demo-state values only",
+      "implemented": true
+    },
+    "verification": {
+      "sourceAudit": true,
+      "localizedServerRenders": [
+        "en",
+        "bn"
+      ],
+      "browserReview": false,
+      "browserReviewReason": "User explicitly requested code-only audit; no computer/browser control.",
+      "score": null,
+      "scoreReason": "No visual score or 95/100 claim without a visual review."
+    }
+  },
+  {
+    "page": "environment-calibration",
+    "route": "/en/apps/pharma/environment-calibration",
+    "baseline": {
+      "layout": "Shared text heading with role controls",
+      "weaknesses": "No hero art, no primary demo CTA, repeated composition across all pages",
+      "typography": "42px maximum display, 13px supporting copy",
+      "illustration": "Absent",
+      "repetition": "Identical shared header"
+    },
+    "redesign": {
+      "composition": "Spatial cleanroom monitoring plan",
+      "component": "EnvironmentHero",
+      "source": "components/pharma/heroes/quality-heroes.tsx",
+      "typography": "Global Rubik / Bengali fallback; naturally wrapping, responsive headings",
+      "illustration": "Custom SVG and semantic HTML; current demo-state values only",
+      "implemented": true
+    },
+    "verification": {
+      "sourceAudit": true,
+      "localizedServerRenders": [
+        "en",
+        "bn"
+      ],
+      "browserReview": false,
+      "browserReviewReason": "User explicitly requested code-only audit; no computer/browser control.",
+      "score": null,
+      "scoreReason": "No visual score or 95/100 claim without a visual review."
+    }
+  },
+  {
+    "page": "validation-training",
+    "route": "/en/apps/pharma/validation-training",
+    "baseline": {
+      "layout": "Shared text heading with role controls",
+      "weaknesses": "No hero art, no primary demo CTA, repeated composition across all pages",
+      "typography": "42px maximum display, 13px supporting copy",
+      "illustration": "Absent",
+      "repetition": "Identical shared header"
+    },
+    "redesign": {
+      "composition": "Layered readiness matrix",
+      "component": "TrainingHero",
+      "source": "components/pharma/heroes/quality-heroes.tsx",
+      "typography": "Global Rubik / Bengali fallback; naturally wrapping, responsive headings",
+      "illustration": "Custom SVG and semantic HTML; current demo-state values only",
+      "implemented": true
+    },
+    "verification": {
+      "sourceAudit": true,
+      "localizedServerRenders": [
+        "en",
+        "bn"
+      ],
+      "browserReview": false,
+      "browserReviewReason": "User explicitly requested code-only audit; no computer/browser control.",
+      "score": null,
+      "scoreReason": "No visual score or 95/100 claim without a visual review."
+    }
+  },
+  {
+    "page": "narcotics",
+    "route": "/en/apps/pharma/narcotics",
+    "baseline": {
+      "layout": "Shared text heading with role controls",
+      "weaknesses": "No hero art, no primary demo CTA, repeated composition across all pages",
+      "typography": "42px maximum display, 13px supporting copy",
+      "illustration": "Absent",
+      "repetition": "Identical shared header"
+    },
+    "redesign": {
+      "composition": "Controlled register and secure cabinet",
+      "component": "NarcoticsHero",
+      "source": "components/pharma/heroes/commercial-heroes.tsx",
+      "typography": "Global Rubik / Bengali fallback; naturally wrapping, responsive headings",
+      "illustration": "Custom SVG and semantic HTML; current demo-state values only",
+      "implemented": true
+    },
+    "verification": {
+      "sourceAudit": true,
+      "localizedServerRenders": [
+        "en",
+        "bn"
+      ],
+      "browserReview": false,
+      "browserReviewReason": "User explicitly requested code-only audit; no computer/browser control.",
+      "score": null,
+      "scoreReason": "No visual score or 95/100 claim without a visual review."
+    }
+  },
+  {
+    "page": "pharmacovigilance-export",
+    "route": "/en/apps/pharma/pharmacovigilance-export",
+    "baseline": {
+      "layout": "Shared text heading with role controls",
+      "weaknesses": "No hero art, no primary demo CTA, repeated composition across all pages",
+      "typography": "42px maximum display, 13px supporting copy",
+      "illustration": "Absent",
+      "repetition": "Identical shared header"
+    },
+    "redesign": {
+      "composition": "Safety case and global readiness diptych",
+      "component": "SafetyHero",
+      "source": "components/pharma/heroes/commercial-heroes.tsx",
+      "typography": "Global Rubik / Bengali fallback; naturally wrapping, responsive headings",
+      "illustration": "Custom SVG and semantic HTML; current demo-state values only",
+      "implemented": true
+    },
+    "verification": {
+      "sourceAudit": true,
+      "localizedServerRenders": [
+        "en",
+        "bn"
+      ],
+      "browserReview": false,
+      "browserReviewReason": "User explicitly requested code-only audit; no computer/browser control.",
+      "score": null,
+      "scoreReason": "No visual score or 95/100 claim without a visual review."
+    }
+  },
+  {
+    "page": "field-force",
+    "route": "/en/apps/pharma/field-force",
+    "baseline": {
+      "layout": "Shared text heading with role controls",
+      "weaknesses": "No hero art, no primary demo CTA, repeated composition across all pages",
+      "typography": "42px maximum display, 13px supporting copy",
+      "illustration": "Absent",
+      "repetition": "Identical shared header"
+    },
+    "redesign": {
+      "composition": "Geographic visit landscape",
+      "component": "FieldHero",
+      "source": "components/pharma/heroes/commercial-heroes.tsx",
+      "typography": "Global Rubik / Bengali fallback; naturally wrapping, responsive headings",
+      "illustration": "Custom SVG and semantic HTML; current demo-state values only",
+      "implemented": true
+    },
+    "verification": {
+      "sourceAudit": true,
+      "localizedServerRenders": [
+        "en",
+        "bn"
+      ],
+      "browserReview": false,
+      "browserReviewReason": "User explicitly requested code-only audit; no computer/browser control.",
+      "score": null,
+      "scoreReason": "No visual score or 95/100 claim without a visual review."
+    }
+  },
+  {
+    "page": "samples-promotion",
+    "route": "/en/apps/pharma/samples-promotion",
+    "baseline": {
+      "layout": "Shared text heading with role controls",
+      "weaknesses": "No hero art, no primary demo CTA, repeated composition across all pages",
+      "typography": "42px maximum display, 13px supporting copy",
+      "illustration": "Absent",
+      "repetition": "Identical shared header"
+    },
+    "redesign": {
+      "composition": "Sample pack and allocation trail",
+      "component": "SamplesHero",
+      "source": "components/pharma/heroes/commercial-heroes.tsx",
+      "typography": "Global Rubik / Bengali fallback; naturally wrapping, responsive headings",
+      "illustration": "Custom SVG and semantic HTML; current demo-state values only",
+      "implemented": true
+    },
+    "verification": {
+      "sourceAudit": true,
+      "localizedServerRenders": [
+        "en",
+        "bn"
+      ],
+      "browserReview": false,
+      "browserReviewReason": "User explicitly requested code-only audit; no computer/browser control.",
+      "score": null,
+      "scoreReason": "No visual score or 95/100 claim without a visual review."
+    }
+  },
+  {
+    "page": "tenders-targets",
+    "route": "/en/apps/pharma/tenders-targets",
+    "baseline": {
+      "layout": "Shared text heading with role controls",
+      "weaknesses": "No hero art, no primary demo CTA, repeated composition across all pages",
+      "typography": "42px maximum display, 13px supporting copy",
+      "illustration": "Absent",
+      "repetition": "Identical shared header"
+    },
+    "redesign": {
+      "composition": "Commercial pipeline ribbon",
+      "component": "TendersHero",
+      "source": "components/pharma/heroes/commercial-heroes.tsx",
+      "typography": "Global Rubik / Bengali fallback; naturally wrapping, responsive headings",
+      "illustration": "Custom SVG and semantic HTML; current demo-state values only",
+      "implemented": true
+    },
+    "verification": {
+      "sourceAudit": true,
+      "localizedServerRenders": [
+        "en",
+        "bn"
+      ],
+      "browserReview": false,
+      "browserReviewReason": "User explicitly requested code-only audit; no computer/browser control.",
+      "score": null,
+      "scoreReason": "No visual score or 95/100 claim without a visual review."
+    }
+  },
+  {
+    "page": "market-incentives",
+    "route": "/en/apps/pharma/market-incentives",
+    "baseline": {
+      "layout": "Shared text heading with role controls",
+      "weaknesses": "No hero art, no primary demo CTA, repeated composition across all pages",
+      "typography": "42px maximum display, 13px supporting copy",
+      "illustration": "Absent",
+      "repetition": "Identical shared header"
+    },
+    "redesign": {
+      "composition": "Editorial incentive equation",
+      "component": "IncentivesHero",
+      "source": "components/pharma/heroes/commercial-heroes.tsx",
+      "typography": "Global Rubik / Bengali fallback; naturally wrapping, responsive headings",
+      "illustration": "Custom SVG and semantic HTML; current demo-state values only",
+      "implemented": true
+    },
+    "verification": {
+      "sourceAudit": true,
+      "localizedServerRenders": [
+        "en",
+        "bn"
+      ],
+      "browserReview": false,
+      "browserReviewReason": "User explicitly requested code-only audit; no computer/browser control.",
+      "score": null,
+      "scoreReason": "No visual score or 95/100 claim without a visual review."
+    }
+  },
+  {
+    "page": "signatures-audit-trail",
+    "route": "/en/apps/pharma/signatures-audit-trail",
+    "baseline": {
+      "layout": "Shared text heading with role controls",
+      "weaknesses": "No hero art, no primary demo CTA, repeated composition across all pages",
+      "typography": "42px maximum display, 13px supporting copy",
+      "illustration": "Absent",
+      "repetition": "Identical shared header"
+    },
+    "redesign": {
+      "composition": "Document and event evidence composition",
+      "component": "AuditHero",
+      "source": "components/pharma/heroes/commercial-heroes.tsx",
+      "typography": "Global Rubik / Bengali fallback; naturally wrapping, responsive headings",
+      "illustration": "Custom SVG and semantic HTML; current demo-state values only",
+      "implemented": true
+    },
+    "verification": {
+      "sourceAudit": true,
+      "localizedServerRenders": [
+        "en",
+        "bn"
+      ],
+      "browserReview": false,
+      "browserReviewReason": "User explicitly requested code-only audit; no computer/browser control.",
+      "score": null,
+      "scoreReason": "No visual score or 95/100 claim without a visual review."
+    }
+  },
+  {
+    "page": "pharma-settings",
+    "route": "/en/apps/pharma/pharma-settings",
+    "baseline": {
+      "layout": "Shared text heading with role controls",
+      "weaknesses": "No hero art, no primary demo CTA, repeated composition across all pages",
+      "typography": "42px maximum display, 13px supporting copy",
+      "illustration": "Absent",
+      "repetition": "Identical shared header"
+    },
+    "redesign": {
+      "composition": "Minimal configuration architecture",
+      "component": "SettingsHero",
+      "source": "components/pharma/heroes/commercial-heroes.tsx",
+      "typography": "Global Rubik / Bengali fallback; naturally wrapping, responsive headings",
+      "illustration": "Custom SVG and semantic HTML; current demo-state values only",
+      "implemented": true
+    },
+    "verification": {
+      "sourceAudit": true,
+      "localizedServerRenders": [
+        "en",
+        "bn"
+      ],
+      "browserReview": false,
+      "browserReviewReason": "User explicitly requested code-only audit; no computer/browser control.",
+      "score": null,
+      "scoreReason": "No visual score or 95/100 claim without a visual review."
+    }
+  }
+]

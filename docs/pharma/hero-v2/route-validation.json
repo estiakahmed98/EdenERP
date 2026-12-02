@@ -1,0 +1,585 @@
+{
+  "kind": "HTTP and server-rendered markup; no browser execution",
+  "results": [
+    {
+      "slug": "sites-lines",
+      "locale": "en",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "licences-supervisors",
+      "locale": "en",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "registrations",
+      "locale": "en",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "approved-sources",
+      "locale": "en",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "quarantine-release",
+      "locale": "en",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "specifications",
+      "locale": "en",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "retained-samples",
+      "locale": "en",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "master-formulas",
+      "locale": "en",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "packaging-instructions",
+      "locale": "en",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "batch-records",
+      "locale": "en",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "equipment-cleaning",
+      "locale": "en",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "distribution-genealogy",
+      "locale": "en",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "recalls",
+      "locale": "en",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "deviations-oos",
+      "locale": "en",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "gmp-capa",
+      "locale": "en",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "change-control",
+      "locale": "en",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "complaints",
+      "locale": "en",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "product-quality-review",
+      "locale": "en",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "stability",
+      "locale": "en",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "environment-calibration",
+      "locale": "en",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "validation-training",
+      "locale": "en",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "narcotics",
+      "locale": "en",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "pharmacovigilance-export",
+      "locale": "en",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "field-force",
+      "locale": "en",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "samples-promotion",
+      "locale": "en",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "tenders-targets",
+      "locale": "en",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "market-incentives",
+      "locale": "en",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "signatures-audit-trail",
+      "locale": "en",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "pharma-settings",
+      "locale": "en",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "sites-lines",
+      "locale": "bn",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "licences-supervisors",
+      "locale": "bn",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "registrations",
+      "locale": "bn",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "approved-sources",
+      "locale": "bn",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "quarantine-release",
+      "locale": "bn",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "specifications",
+      "locale": "bn",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "retained-samples",
+      "locale": "bn",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "master-formulas",
+      "locale": "bn",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "packaging-instructions",
+      "locale": "bn",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "batch-records",
+      "locale": "bn",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "equipment-cleaning",
+      "locale": "bn",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "distribution-genealogy",
+      "locale": "bn",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "recalls",
+      "locale": "bn",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "deviations-oos",
+      "locale": "bn",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "gmp-capa",
+      "locale": "bn",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "change-control",
+      "locale": "bn",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "complaints",
+      "locale": "bn",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "product-quality-review",
+      "locale": "bn",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "stability",
+      "locale": "bn",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "environment-calibration",
+      "locale": "bn",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "validation-training",
+      "locale": "bn",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "narcotics",
+      "locale": "bn",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "pharmacovigilance-export",
+      "locale": "bn",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "field-force",
+      "locale": "bn",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "samples-promotion",
+      "locale": "bn",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "tenders-targets",
+      "locale": "bn",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "market-incentives",
+      "locale": "bn",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "signatures-audit-trail",
+      "locale": "bn",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    },
+    {
+      "slug": "pharma-settings",
+      "locale": "bn",
+      "status": 200,
+      "headings": 1,
+      "sharedDemoCtas": 1,
+      "workspaceAnchor": true,
+      "localizedHeadline": true,
+      "ok": true
+    }
+  ]
+}
