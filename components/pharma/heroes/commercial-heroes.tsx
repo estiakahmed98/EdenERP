@@ -295,7 +295,7 @@ export function SamplesHero() {
   );
 }
 export function TendersHero() {
-  const { h, t, record, number } = useHero("tenders-targets");
+  const { h, t, record, number, currency } = useHero("tenders-targets");
   const stage = Number(record?.fields.stage ?? 0);
   return (
     <Frame slug="tenders-targets" className={s.tenderPipeline}>
@@ -316,7 +316,7 @@ export function TendersHero() {
         <div className={s.tenderValue}>
           <Label>{h("tenderValue")}</Label>
           <strong>
-            <small>BDT</small>
+            <small>{currency}</small>
             {record ? number(Number(record.fields.value)) : "—"}
           </strong>
           {record && <Phase value={record.phase} />}
@@ -334,7 +334,7 @@ export function TendersHero() {
   );
 }
 export function IncentivesHero() {
-  const { h, t, rows, record, number } = useHero("market-incentives");
+  const { h, t, rows, record, number, currency } = useHero("market-incentives");
   const [index, setIndex] = useState(0);
   const r = rows[index] ?? record;
   const value = r
@@ -355,7 +355,7 @@ export function IncentivesHero() {
         <div className={s.incentiveResult}>
           <Label>{h("incentive")}</Label>
           <strong>{value === null ? "—" : number(value)}</strong>
-          <span>BDT</span>
+          <span>{currency}</span>
           <div className={s.scenarioSelectors}>
             {rows.map((row, i) => (
               <button
@@ -439,7 +439,7 @@ export function AuditHero() {
   );
 }
 export function SettingsHero() {
-  const { h, state, date, number } = useHero("pharma-settings");
+  const { h, state, date, number, index } = useHero("pharma-settings");
   return (
     <Frame slug="pharma-settings" className={s.configurationHero}>
       <div className={s.configurationTitle}>
@@ -467,7 +467,7 @@ export function SettingsHero() {
             ],
           ].map(([label, value], i) => (
             <div key={label}>
-              <span>{String(i + 1).padStart(2, "0")}</span>
+              <span>{index(i + 1)}</span>
               <div>
                 <Label>{h(label)}</Label>
                 <b>{value}</b>

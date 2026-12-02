@@ -66215,6 +66215,272 @@
       }
     },
     "pharmaApp": {
+      "heroes": {
+        "pages": {
+          "sites-lines": {
+            "headline": "すべてのラインに<em>明確な位置付けを。</em>",
+            "description": "製造区域、ライン参照情報、計画生産能力が医薬品業務にどう関わるかを確認します。",
+            "visual": "ラインの詳細を選択できる工場レイアウト図。",
+            "note": "ラインの詳細を選択できる工場レイアウト図。"
+          },
+          "licences-supervisors": {
+            "headline": "適切な権限と、<em>適切な担当者。</em>",
+            "description": "有効期限と監督者の責任を、関連する記録とともに管理します。",
+            "visual": "許可書類、有効期限、監督者情報を重ねた図。",
+            "note": "許可書類、有効期限、監督者情報を重ねた図。"
+          },
+          "registrations": {
+            "headline": "製品から資料へ、<em>明確な道筋を。</em>",
+            "description": "製品識別情報、市場情報、裏付け証拠を管理された登録レビューにまとめます。",
+            "visual": "識別情報から証拠、内部レビューへ進む製品登録フロー。",
+            "note": "識別情報から証拠、内部レビューへ進む製品登録フロー。"
+          },
+          "approved-sources": {
+            "headline": "受け入れるものと、<em>その供給元を把握。</em>",
+            "description": "原料の出荷承認を確認する前に、各原料を仕入先の適格性評価と関連付けます。",
+            "visual": "承認済み供給元と原料をつなぐ仕入先適格性ネットワーク。",
+            "note": "承認済み供給元と原料をつなぐ仕入先適格性ネットワーク。"
+          },
+          "quarantine-release": {
+            "headline": "出荷承認は<em>証拠から始まる。</em>",
+            "description": "隔離中のロットを次の段階に進める前に、供給元、規格、測定結果をまとめて確認します。",
+            "visual": "ロット選択と承認判断を中心に置いた品質ゲート。",
+            "note": "品質ゲートの模式図です。出荷承認の記録は既存のワークスペースでのみ行えます。"
+          },
+          "specifications": {
+            "headline": "限界値を定め、<em>品質を測定可能に。</em>",
+            "description": "試験限界値、単位、承認済み改訂をまとめ、すべての結果の基準を明確にします。",
+            "visual": "選択した規格の限界値を示す精密分析スケール。",
+            "note": "選択した規格の限界値を示す精密分析スケール。"
+          },
+          "retained-samples": {
+            "headline": "サンプルとともに、<em>その履歴も保管。</em>",
+            "description": "保管棚からレビュー、返却までの各保存サンプルを、明確な保管履歴とともに追跡します。",
+            "visual": "保管と保管期限の参照情報を持つサンプルアーカイブ。",
+            "note": "保管と保管期限の参照情報を持つサンプルアーカイブ。"
+          },
+          "master-formulas": {
+            "headline": "一つの処方を、<em>正確につなぐ。</em>",
+            "description": "一つの管理されたマスター記録に基づき、成分比率とバッチ規模の変更を確認します。",
+            "visual": "成分比率を示す分解形式のデモ処方図。",
+            "note": "成分比率を示す分解形式のデモ処方図。"
+          },
+          "packaging-instructions": {
+            "headline": "適切な包装に、<em>適切な指示を。</em>",
+            "description": "ラインクリアランス、ラベル、数量照合を同じ包装レビューにまとめます。",
+            "visual": "包装ラインのブリスター、カートン、ラベル確認点。",
+            "note": "包装ラインのブリスター、カートン、ラベル確認点。"
+          },
+          "batch-records": {
+            "headline": "一つのバッチに、<em>途切れない記録。</em>",
+            "description": "準備から最終出荷承認まで、原料、製造段階、レビュー証拠を関連付けます。",
+            "visual": "記録済み段階と証拠をつなぐデジタルバッチ工程記録。",
+            "note": "記録された証拠はバッチ参照情報に関連付けられたまま保持されます。"
+          },
+          "equipment-cleaning": {
+            "headline": "工程の準備を、<em>次のバッチのためにも。</em>",
+            "description": "製造開始前に、洗浄の証拠と設備の有効期間を確認します。",
+            "visual": "洗浄と準備状況の参照情報を持つ設備技術図。",
+            "note": "洗浄と準備状況の参照情報を持つ設備技術図。"
+          },
+          "distribution-genealogy": {
+            "headline": "すべてのロットに<em>つながる履歴。</em>",
+            "description": "原料から製造バッチへ、さらに承認済み出荷へと追跡します。",
+            "visual": "原料ロット、完成品バッチ、出荷を結ぶ追跡ツリー。",
+            "note": "原料ロット、完成品バッチ、出荷を結ぶ追跡ツリー。"
+          },
+          "recalls": {
+            "headline": "バッチを追跡し、<em>対応を連携。</em>",
+            "description": "影響のある出荷、流通停止、受領確認を一つの回収画面にまとめます。",
+            "visual": "影響のある出荷と受領確認を示す回収管理画面。",
+            "note": "影響のある出荷と受領確認を示す回収管理画面。"
+          },
+          "deviations-oos": {
+            "headline": "例外を<em>明確な調査へ。</em>",
+            "description": "調査を完了する前に、調査結果、証拠、関連措置を整理します。",
+            "visual": "是正措置と連携する調査証拠ワークベンチ。",
+            "note": "是正措置と連携する調査証拠ワークベンチ。"
+          },
+          "gmp-capa": {
+            "headline": "サイクルを閉じ、<em>改善を検証。</em>",
+            "description": "根本原因、実施、独立した有効性レビューを一つの CAPA ライフサイクルでつなぎます。",
+            "visual": "有効性確認ポイントを持つ継続的な是正措置ループ。",
+            "note": "有効性確認ポイントを持つ継続的な是正措置ループ。"
+          },
+          "change-control": {
+            "headline": "改善を進めながら、<em>管理を維持。</em>",
+            "description": "変更を完了する前に、影響評価、変更レビュー、実施内容の検証を行います。",
+            "visual": "承認ゲートを持つ変更前後の比較図。",
+            "note": "承認ゲートを持つ変更前後の比較図。"
+          },
+          "complaints": {
+            "headline": "丁寧に聞き、<em>明確に調査。</em>",
+            "description": "製品の苦情をバッチ、調査、文書化された解決内容に関連付けます。",
+            "visual": "苦情受付をバッチ調査と解決に結び付けた図。",
+            "note": "苦情受付をバッチ調査と解決に結び付けた図。"
+          },
+          "product-quality-review": {
+            "headline": "指標を捉え、<em>全体像を理解。</em>",
+            "description": "バッチ活動、逸脱、CAPA をこのデモセッションの保存スナップショットにまとめます。",
+            "visual": "セッション単位の品質情報。年間の履歴報告書ではありません。",
+            "note": "セッション単位の品質情報。年間の履歴報告書ではありません。"
+          },
+          "stability": {
+            "headline": "時間とともに<em>品質を追跡。</em>",
+            "description": "予定された測定を記録し、傾向を確認し、試験限界外の結果を調査します。",
+            "visual": "実験室サンプルの模式図と経時的な安定性測定。",
+            "note": "実験室サンプルの模式図と経時的な安定性測定。"
+          },
+          "environment-calibration": {
+            "headline": "作業環境を<em>より明確に。</em>",
+            "description": "各監視ポイントを明確にし、監視測定値と校正レビュー日を並べて管理します。",
+            "visual": "クリーンルーム監視計画と校正情報の模式図。",
+            "note": "クリーンルーム監視計画と校正情報の模式図。"
+          },
+          "validation-training": {
+            "headline": "証拠を整え、<em>人員の準備も。</em>",
+            "description": "承認前に、手順、裏付け証拠、担当者の能力をまとめて確認します。",
+            "visual": "手順、証拠、能力の準備状況マトリックス。",
+            "note": "手順、証拠、能力の準備状況マトリックス。"
+          },
+          "narcotics": {
+            "headline": "管理された在庫と、<em>明確な移動記録。</em>",
+            "description": "確認済みの受入・払出、デモ残高、活動履歴を確認します。",
+            "visual": "架空の規制物料残高と移動台帳。",
+            "note": "架空の規制物料残高と移動台帳。"
+          },
+          "pharmacovigilance-export": {
+            "headline": "安全性に注目し、<em>各市場への準備を。</em>",
+            "description": "製品参照情報を保ちながら、匿名の安全性事例と内部輸出確認を整理します。",
+            "visual": "安全性事例と輸出準備状況を並べた二部構成の図。",
+            "note": "安全性事例と輸出準備状況を並べた二部構成の図。"
+          },
+          "field-force": {
+            "headline": "すべての担当区域に<em>明確な計画を。</em>",
+            "description": "訪問計画、区域参照情報、フォローアップ記録を一つの外勤フローにまとめます。",
+            "visual": "手入力の訪問情報による区域計画図。リアルタイム GPS ではありません。",
+            "note": "手入力の訪問情報による区域計画図。リアルタイム GPS ではありません。"
+          },
+          "samples-promotion": {
+            "headline": "適切な割当と、<em>追跡できるサンプル。</em>",
+            "description": "共有デモサンプル数と関連担当者に照らしてサンプル割当を確認します。",
+            "visual": "割当と担当者情報を持つサンプルパックの図。",
+            "note": "割当と担当者情報を持つサンプルパックの図。"
+          },
+          "tenders-targets": {
+            "headline": "商機から<em>レビュー済みの判断へ。</em>",
+            "description": "入札準備、判断段階、関連する出荷の履行状況を確認します。",
+            "visual": "架空の金額と判断段階を持つ商業入札フロー。",
+            "note": "架空の金額と判断段階を持つ商業入札フロー。"
+          },
+          "market-incentives": {
+            "headline": "明確な目標と、<em>透明な奨励金。</em>",
+            "description": "業績、料率、上限が奨励金の計算例に与える影響を確認します。",
+            "visual": "目標と上限に関連付けられた奨励金計算例。",
+            "note": "目標と上限に関連付けられた奨励金計算例。"
+          },
+          "signatures-audit-trail": {
+            "headline": "すべてのレビューに<em>記録が残る。</em>",
+            "description": "前後のバージョンを並べ、誰が確認し、何が変わったかを確認します。",
+            "visual": "デモのレビュー確認と変更前後のバージョン証拠。",
+            "note": "デモのレビュー確認と変更前後のバージョン証拠。"
+          },
+          "pharma-settings": {
+            "headline": "枠組みを定め、<em>文脈を保つ。</em>",
+            "description": "このデモセッションの計画日とレビュー期間を一か所で整理して設定します。",
+            "visual": "関連するセッション設定領域。製造環境のアクセス制御ではありません。",
+            "note": "関連するセッション設定領域。製造環境のアクセス制御ではありません。"
+          }
+        },
+        "explore": "ワークスペースを見る",
+        "illustrative": "このデモセッションの架空の記録を使用した図です。",
+        "capacity": "選択したラインの生産能力",
+        "materialIntake": "原料受入",
+        "reviewEvidence": "試験証拠を確認",
+        "releaseDecision": "出荷承認の判断",
+        "releaseRule": "承認前に供給元、規格、測定値の整合性が必要です。",
+        "reviewBeforeRelease": "まず証拠を確認し、その後に承認。",
+        "digitalTraveler": "デジタルバッチ工程記録",
+        "batchIdentity": "バッチ識別情報",
+        "recordedStages": "記録済みの製造段階",
+        "linkedEvidence": "証拠をバッチに関連付け",
+        "validUntil": "有効期限",
+        "responsibility": "監督者の責任",
+        "internalReview": "内部レビュー",
+        "productDossier": "製品資料",
+        "identity": "識別情報",
+        "evidence": "証拠",
+        "review": "レビュー",
+        "qualification": "適格性評価",
+        "source": "供給元",
+        "material": "原料",
+        "testParameters": "試験項目",
+        "acceptanceRange": "許容範囲",
+        "sampleArchive": "サンプル保管庫",
+        "custody": "保管履歴",
+        "component": "デモ成分",
+        "formulation": "処方設計図",
+        "proportions": "定義された比率",
+        "packaging": "包装工程",
+        "labelReview": "ラベルレビュー",
+        "reconciliation": "数量照合",
+        "equipment": "設備の準備状況",
+        "cleaning": "洗浄確認",
+        "materialLot": "原料ロット",
+        "finishedBatch": "完成品バッチ",
+        "shipment": "出荷",
+        "traceability": "トレーサビリティ",
+        "containment": "流通停止措置",
+        "acknowledgements": "受領確認",
+        "investigation": "調査",
+        "findings": "調査結果",
+        "rootCause": "根本原因",
+        "action": "対応計画",
+        "effectiveness": "有効性",
+        "followUp": "フォローアップ",
+        "before": "変更前",
+        "after": "検証後",
+        "impact": "影響評価",
+        "intake": "苦情受付",
+        "resolution": "解決内容のレビュー",
+        "qualitySignals": "セッションの品質指標",
+        "sessionScope": "現在のデモセッション",
+        "recordedReadings": "記録済み測定値",
+        "testTimeline": "試験タイムライン",
+        "monitoring": "監視ポイント",
+        "calibration": "校正レビュー",
+        "procedure": "手順",
+        "competency": "能力",
+        "readiness": "業務準備状況",
+        "controlledBalance": "規制物料のデモ残高",
+        "movement": "移動履歴",
+        "authorization": "レビュー権限",
+        "safety": "安全性事例のレビュー",
+        "export": "輸出準備状況",
+        "internalOnly": "内部追跡のみ。規制当局への提出はありません。",
+        "territory": "担当区域計画",
+        "visits": "予定訪問",
+        "manualPlan": "区域の模式図。GPS追跡はありません。",
+        "allocation": "サンプル割当",
+        "available": "利用可能なデモ数量",
+        "tenderValue": "デモ入札金額",
+        "commercialPipeline": "商業案件の進捗",
+        "incentive": "奨励金の計算例",
+        "target": "目標",
+        "actual": "実績",
+        "ceiling": "奨励金の上限",
+        "reviewEvidenceLabel": "レビュー証拠",
+        "versionHistory": "バージョン履歴",
+        "sessionAudit": "セッションの監査イベント",
+        "configuration": "設定領域",
+        "planningDate": "計画日",
+        "reviewWindow": "レビュー期間",
+        "retentionWindow": "保管期間の計画",
+        "days": "日",
+        "noSignature": "デモのレビュー記録であり、法的な電子署名ではありません。",
+        "noMeasurements": "測定値はまだ記録されていません。",
+        "market": "市場"
+      },
       "group": {
         "manufacturing": "製造・薬事",
         "quality": "品質・コンプライアンス",

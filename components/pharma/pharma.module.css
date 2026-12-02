@@ -112,7 +112,11 @@
 }
 .workspace {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 22px;
+}
+.workspace > * {
+  min-width: 0;
 }
 .panel {
   padding: 25px;

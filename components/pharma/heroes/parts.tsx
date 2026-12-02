@@ -17,6 +17,14 @@ export function useHero(slug: PharmaSlug) {
     record:
       rows.find((r) => r.phase === "draft" || r.phase === "quarantined") ??
       rows[0],
+    index: (value: number) => new Intl.NumberFormat(p.locale, {
+      minimumIntegerDigits: 2,
+      useGrouping: false,
+      ...(p.locale === "ne" ? { numberingSystem: "deva" } : {}),
+    }).format(value),
+    currency: new Intl.NumberFormat(p.locale, {
+      style: "currency", currency: "BDT", currencyDisplay: "narrowSymbol",
+    }).formatToParts(0).find(part => part.type === "currency")!.value,
     h: useTranslations("pages.pharmaApp.heroes"),
   };
 }

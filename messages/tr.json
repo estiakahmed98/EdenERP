@@ -63261,6 +63261,272 @@
       }
     },
     "pharmaApp": {
+      "heroes": {
+        "pages": {
+          "sites-lines": {
+            "headline": "Her hatta <em>net bir yer verin.</em>",
+            "description": "Üretim bölgelerinin, hat referanslarının ve planlanan kapasitenin ilaç operasyonuna nasıl bağlandığını görün.",
+            "visual": "Hat profilleri seçilebilen mekânsal fabrika planı.",
+            "note": "Hat profilleri seçilebilen mekânsal fabrika planı."
+          },
+          "licences-supervisors": {
+            "headline": "Doğru yetki. <em>Doğru kişiler.</em>",
+            "description": "Geçerlilik tarihlerini ve gözetmen sorumluluklarını destekledikleri kayıtlarla birlikte tutun.",
+            "visual": "Katmanlı ruhsat belgeleri, bitiş tarihleri ve gözetmen referansları.",
+            "note": "Katmanlı ruhsat belgeleri, bitiş tarihleri ve gözetmen referansları."
+          },
+          "registrations": {
+            "headline": "Üründen dosyaya <em>açık bir yol.</em>",
+            "description": "Ürün kimliğini, pazar bilgilerini ve destekleyici kanıtları kontrollü kayıt incelemesinde birleştirin.",
+            "visual": "Kimlikten kanıta ve iç incelemeye uzanan ürün kayıt yolculuğu.",
+            "note": "Kimlikten kanıta ve iç incelemeye uzanan ürün kayıt yolculuğu."
+          },
+          "approved-sources": {
+            "headline": "Ne geldiğini bilin. <em>Nereden geldiğini de.</em>",
+            "description": "Malzemeyi serbest bırakma incelemesine gelmeden önce tedarikçi yeterliliğine bağlayın.",
+            "visual": "Onaylı kaynakları malzemelere bağlayan tedarikçi yeterlilik ağı.",
+            "note": "Onaylı kaynakları malzemelere bağlayan tedarikçi yeterlilik ağı."
+          },
+          "quarantine-release": {
+            "headline": "Serbest bırakma <em>kanıtla başlar.</em>",
+            "description": "Karantinadaki lot ilerlemeden önce kaynağı, şartnameyi ve ölçüm sonuçlarını birlikte inceleyin.",
+            "visual": "Lot seçimi ve merkezi serbest bırakma kararı içeren laboratuvar kalite kapısı.",
+            "note": "Temsili kalite kapısı. Serbest bırakmayı yalnızca mevcut çalışma alanı kaydedebilir."
+          },
+          "specifications": {
+            "headline": "Sınırları tanımlayın. <em>Kaliteyi ölçülebilir kılın.</em>",
+            "description": "Her sonucun bir referansı olması için test sınırlarını, birimleri ve onaylı revizyonları birlikte tutun.",
+            "visual": "Seçilen şartname sınırlarını gösteren hassas analiz ölçeği.",
+            "note": "Seçilen şartname sınırlarını gösteren hassas analiz ölçeği."
+          },
+          "retained-samples": {
+            "headline": "Numuneyi saklayın. <em>Hikâyesini de.</em>",
+            "description": "Saklanan numuneyi raftan incelemeye ve geri dönüşe kadar açık bir muhafaza geçmişiyle takip edin.",
+            "visual": "Muhafaza ve saklama referanslarıyla tanımlanmış numune arşivi.",
+            "note": "Muhafaza ve saklama referanslarıyla tanımlanmış numune arşivi."
+          },
+          "master-formulas": {
+            "headline": "Bir formül, <em>hassas bağlantılar.</em>",
+            "description": "Bileşen oranlarını ve parti ölçeklendirmesini tek kontrollü ana kayıt üzerinden inceleyin.",
+            "visual": "Bileşen oranlarını gösteren ayrıştırılmış demo formülü.",
+            "note": "Bileşen oranlarını gösteren ayrıştırılmış demo formülü."
+          },
+          "packaging-instructions": {
+            "headline": "Doğru ambalaj. <em>Doğru talimatlar.</em>",
+            "description": "Hat temizliğini, etiketleri ve mutabakatı aynı ambalaj incelemesinde birleştirin.",
+            "visual": "Ambalaj hattı boyunca blister, koli ve etiket kontrol noktaları.",
+            "note": "Ambalaj hattı boyunca blister, koli ve etiket kontrol noktaları."
+          },
+          "batch-records": {
+            "headline": "Tek parti. <em>Kesintisiz kayıt.</em>",
+            "description": "Hazırlıktan son serbest bırakmaya kadar malzemeleri, üretim aşamalarını ve inceleme kanıtlarını birlikte taşıyın.",
+            "visual": "Kaydedilen aşamalar ve bağlantılı kanıtlarla dijital parti işlem kaydı.",
+            "note": "Kaydedilen kanıtlar parti referansına bağlı kalır."
+          },
+          "equipment-cleaning": {
+            "headline": "Sürece hazır. <em>Sonraki partiye hazır.</em>",
+            "description": "Üretim başlamadan önce temizlik kanıtlarını ve ekipman geçerliliğini inceleyin.",
+            "visual": "Temizlik ve hazırlık referansları içeren teknik ekipman çizimi.",
+            "note": "Temizlik ve hazırlık referansları içeren teknik ekipman çizimi."
+          },
+          "distribution-genealogy": {
+            "headline": "Her lotun <em>bağlantılı bir hikâyesi vardır.</em>",
+            "description": "Malzemeleri üretim partilerine, bu partileri de onaylı sevkiyatlara kadar takip edin.",
+            "visual": "Malzeme lotlarını, bitmiş partileri ve sevkiyatları birleştiren izlenebilirlik ağacı.",
+            "note": "Malzeme lotlarını, bitmiş partileri ve sevkiyatları birleştiren izlenebilirlik ağacı."
+          },
+          "recalls": {
+            "headline": "Partiyi izleyin. <em>Müdahaleyi koordine edin.</em>",
+            "description": "Etkilenen sevkiyatları, dağıtım durdurmalarını ve alındı bildirimlerini tek geri çağırma görünümünde birleştirin.",
+            "visual": "Etkilenen sevkiyatları ve alındı bildirimlerini gösteren geri çağırma kontrol görünümü.",
+            "note": "Etkilenen sevkiyatları ve alındı bildirimlerini gösteren geri çağırma kontrol görünümü."
+          },
+          "deviations-oos": {
+            "headline": "İstisnayı <em>açık bir soruşturmaya dönüştürün.</em>",
+            "description": "Soruşturmayı kapatmadan önce bulguları, kanıtları ve bağlantılı eylemleri düzenleyin.",
+            "visual": "Düzeltici faaliyetlere bağlı soruşturma kanıt tezgâhı.",
+            "note": "Düzeltici faaliyetlere bağlı soruşturma kanıt tezgâhı."
+          },
+          "gmp-capa": {
+            "headline": "Döngüyü kapatın. <em>İyileştirmeyi doğrulayın.</em>",
+            "description": "Kök nedeni, uygulamayı ve bağımsız etkinlik incelemesini tek CAPA yaşam döngüsünde birleştirin.",
+            "visual": "Etkinlik kontrol noktası içeren sürekli düzeltici faaliyet döngüsü.",
+            "note": "Etkinlik kontrol noktası içeren sürekli düzeltici faaliyet döngüsü."
+          },
+          "change-control": {
+            "headline": "İlerleyin, <em>kontrolü koruyun.</em>",
+            "description": "Değişikliği kapatmadan önce etkisini değerlendirin, inceleyin ve uygulamayı doğrulayın.",
+            "visual": "Onay kapısı içeren değişiklik öncesi ve sonrası karşılaştırması.",
+            "note": "Onay kapısı içeren değişiklik öncesi ve sonrası karşılaştırması."
+          },
+          "complaints": {
+            "headline": "Dikkatle dinleyin. <em>Açıkça araştırın.</em>",
+            "description": "Ürün şikâyetini ilgili partisine, soruşturmasına ve belgelenmiş çözümüne bağlayın.",
+            "visual": "Parti soruşturması ve çözüme bağlı şikâyet kabulü.",
+            "note": "Parti soruşturması ve çözüme bağlı şikâyet kabulü."
+          },
+          "product-quality-review": {
+            "headline": "Sinyalleri görün. <em>Bütünü anlayın.</em>",
+            "description": "Parti faaliyetlerini, sapmaları ve CAPA kayıtlarını bu demo oturumunun korunan bir anlık görüntüsünde birleştirin.",
+            "visual": "Oturuma dayalı kalite bilgisi; yıllık tarihsel rapor değildir.",
+            "note": "Oturuma dayalı kalite bilgisi; yıllık tarihsel rapor değildir."
+          },
+          "stability": {
+            "headline": "Kaliteyi <em>zaman içinde izleyin.</em>",
+            "description": "Planlanan ölçümleri kaydedin, eğilimi inceleyin ve çalışma sınırları dışındaki sonuçları araştırın.",
+            "visual": "Laboratuvar numunesi çizimiyle zaman içinde stabilite ölçümleri.",
+            "note": "Laboratuvar numunesi çizimiyle zaman içinde stabilite ölçümleri."
+          },
+          "environment-calibration": {
+            "headline": "Çalışma ortamını <em>daha açık görün.</em>",
+            "description": "Her noktayı açıkça tanımlayarak izleme ölçümlerini kalibrasyon inceleme tarihleriyle birlikte tutun.",
+            "visual": "Temsili temiz oda izleme planı ve kalibrasyon referansları.",
+            "note": "Temsili temiz oda izleme planı ve kalibrasyon referansları."
+          },
+          "validation-training": {
+            "headline": "Kanıtlar hazır. <em>İnsanlar hazırlıklı.</em>",
+            "description": "Onaydan önce prosedürleri, destekleyici kanıtları ve personel yetkinliğini birlikte inceleyin.",
+            "visual": "Prosedür, kanıt ve yetkinlik hazırlık matrisi.",
+            "note": "Prosedür, kanıt ve yetkinlik hazırlık matrisi."
+          },
+          "narcotics": {
+            "headline": "Kontrollü stok. <em>Açık hareket kaydı.</em>",
+            "description": "İncelenen giriş ve çıkışları, görünür demo bakiyesini ve faaliyet geçmişini keşfedin.",
+            "visual": "Kurgusal kontrollü malzeme bakiyesi ve hareket sicili.",
+            "note": "Kurgusal kontrollü malzeme bakiyesi ve hareket sicili."
+          },
+          "pharmacovigilance-export": {
+            "headline": "Güvenliğe odaklanın. <em>Pazarlara hazırlanın.</em>",
+            "description": "Ürün referansını koruyarak anonim güvenlik vakalarını ve iç ihracat kontrollerini düzenleyin.",
+            "visual": "Güvenlik vakası ve ihracat hazırlığına ilişkin iki parçalı çizim.",
+            "note": "Güvenlik vakası ve ihracat hazırlığına ilişkin iki parçalı çizim."
+          },
+          "field-force": {
+            "headline": "Her bölgeye <em>açık bir plan verin.</em>",
+            "description": "Ziyaret planlarını, bölge referanslarını ve takip notlarını aynı saha sürecinde birleştirin.",
+            "visual": "Elle girilen ziyaret referanslarıyla temsili bölge planı; canlı GPS değildir.",
+            "note": "Elle girilen ziyaret referanslarıyla temsili bölge planı; canlı GPS değildir."
+          },
+          "samples-promotion": {
+            "headline": "Dengeli tahsis. <em>İzlenebilir numuneler.</em>",
+            "description": "Numune tahsislerini ortak demo havuzuna ve bağlantılı temsilciye göre inceleyin.",
+            "visual": "Tahsis ve temsilci referansları içeren temsili numune paketi.",
+            "note": "Tahsis ve temsilci referansları içeren temsili numune paketi."
+          },
+          "tenders-targets": {
+            "headline": "Fırsattan <em>incelenmiş karara.</em>",
+            "description": "Teklif hazırlığını, karar aşamalarını ve bağlantılı sevkiyatların karşılanmasını görün.",
+            "visual": "Kurgusal tutarlar ve karar aşamaları içeren ticari ihale süreci.",
+            "note": "Kurgusal tutarlar ve karar aşamaları içeren ticari ihale süreci."
+          },
+          "market-incentives": {
+            "headline": "Net hedefler. <em>Şeffaf teşvikler.</em>",
+            "description": "Performansın, oranların ve tavanların temsili teşvik hesabını nasıl şekillendirdiğini keşfedin.",
+            "visual": "Hedefe ve tavana bağlı temsili teşvik hesabı.",
+            "note": "Hedefe ve tavana bağlı temsili teşvik hesabı."
+          },
+          "signatures-audit-trail": {
+            "headline": "Her inceleme <em>bir kayıt bırakır.</em>",
+            "description": "Önceki ve sonraki sürümleri yan yana görerek kaydı kimin incelediğini ve nelerin değiştiğini inceleyin.",
+            "visual": "Demo inceleme beyanları ve değişiklik öncesi-sonrası sürüm kanıtları.",
+            "note": "Demo inceleme beyanları ve değişiklik öncesi-sonrası sürüm kanıtları."
+          },
+          "pharma-settings": {
+            "headline": "Çerçeveyi belirleyin. <em>Bağlamı koruyun.</em>",
+            "description": "Bu demo oturumunun planlama tarihlerini ve inceleme sürelerini tek düzenli yerde yapılandırın.",
+            "visual": "Bağlantılı oturum yapılandırma alanları; üretim erişim kontrolleri değildir.",
+            "note": "Bağlantılı oturum yapılandırma alanları; üretim erişim kontrolleri değildir."
+          }
+        },
+        "explore": "Çalışma alanını keşfedin",
+        "illustrative": "Bu demo oturumunun kurgusal kayıtlarıyla gösterilmiştir.",
+        "capacity": "Seçilen hat kapasitesi",
+        "materialIntake": "Malzeme kabulü",
+        "reviewEvidence": "Test kanıtlarını inceleyin",
+        "releaseDecision": "Serbest bırakma kararı",
+        "releaseRule": "Serbest bırakmadan önce kaynak, şartname ve ölçümler uyumlu olmalıdır.",
+        "reviewBeforeRelease": "Önce kanıt. İncelemeden sonra serbest bırakma.",
+        "digitalTraveler": "Dijital parti işlem kaydı",
+        "batchIdentity": "Parti kimliği",
+        "recordedStages": "Kaydedilen üretim aşamaları",
+        "linkedEvidence": "Kanıtlar partiye bağlı kalır",
+        "validUntil": "Geçerlilik tarihi",
+        "responsibility": "Sorumlu gözetmen",
+        "internalReview": "İç inceleme",
+        "productDossier": "Ürün dosyası",
+        "identity": "Kimlik",
+        "evidence": "Kanıt",
+        "review": "İnceleme",
+        "qualification": "Yeterlilik",
+        "source": "Kaynak",
+        "material": "Malzeme",
+        "testParameters": "Test parametreleri",
+        "acceptanceRange": "Kabul aralığı",
+        "sampleArchive": "Numune arşivi",
+        "custody": "Muhafaza geçmişi",
+        "component": "Demo bileşeni",
+        "formulation": "Formül taslağı",
+        "proportions": "Tanımlı oranlar",
+        "packaging": "Ambalajlama süreci",
+        "labelReview": "Etiket incelemesi",
+        "reconciliation": "Mutabakat",
+        "equipment": "Ekipman hazırlığı",
+        "cleaning": "Temizlik doğrulaması",
+        "materialLot": "Malzeme lotu",
+        "finishedBatch": "Bitmiş ürün partisi",
+        "shipment": "Sevkiyat",
+        "traceability": "İzlenebilirlik",
+        "containment": "Dağıtımın durdurulması",
+        "acknowledgements": "Alındı bildirimleri",
+        "investigation": "Soruşturma",
+        "findings": "Bulgular",
+        "rootCause": "Kök neden",
+        "action": "Eylem planı",
+        "effectiveness": "Etkinlik",
+        "followUp": "Takip",
+        "before": "Değişiklik öncesi",
+        "after": "Doğrulama sonrası",
+        "impact": "Etki değerlendirmesi",
+        "intake": "Şikâyet kabulü",
+        "resolution": "Çözüm incelemesi",
+        "qualitySignals": "Oturum kalite göstergeleri",
+        "sessionScope": "Geçerli demo oturumu",
+        "recordedReadings": "Kaydedilen ölçümler",
+        "testTimeline": "Test zaman çizelgesi",
+        "monitoring": "İzleme noktaları",
+        "calibration": "Kalibrasyon incelemesi",
+        "procedure": "Prosedür",
+        "competency": "Yetkinlik",
+        "readiness": "Operasyon hazırlığı",
+        "controlledBalance": "Kontrollü demo bakiyesi",
+        "movement": "Hareket geçmişi",
+        "authorization": "İnceleme yetkisi",
+        "safety": "Güvenlik vakası incelemesi",
+        "export": "İhracata hazırlık",
+        "internalOnly": "Yalnızca iç takip; düzenleyici kuruma gönderim yapılmaz.",
+        "territory": "Bölge planı",
+        "visits": "Planlanan ziyaretler",
+        "manualPlan": "Temsili bölge; GPS takibi yoktur.",
+        "allocation": "Numune tahsisi",
+        "available": "Kullanılabilir demo birimleri",
+        "tenderValue": "Demo ihale tutarı",
+        "commercialPipeline": "Ticari süreç",
+        "incentive": "Temsili teşvik",
+        "target": "Hedef",
+        "actual": "Gerçekleşen",
+        "ceiling": "Teşvik tavanı",
+        "reviewEvidenceLabel": "İnceleme kanıtı",
+        "versionHistory": "Sürüm geçmişi",
+        "sessionAudit": "Oturum denetim olayları",
+        "configuration": "Yapılandırma alanları",
+        "planningDate": "Planlama tarihi",
+        "reviewWindow": "İnceleme süresi",
+        "retentionWindow": "Saklama planlaması",
+        "days": "gün",
+        "noSignature": "Demo inceleme kaydıdır; yasal elektronik imza değildir.",
+        "noMeasurements": "Kaydedilmiş ölçüm yok.",
+        "market": "Pazar"
+      },
       "group": {
         "manufacturing": "Üretim ve mevzuat",
         "quality": "Kalite ve uyum",

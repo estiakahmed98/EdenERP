@@ -67772,6 +67772,272 @@
     }
   },
   "pharmaApp": {
+    "heroes": {
+      "pages": {
+        "sites-lines": {
+          "headline": "为每条生产线<em>明确定位。</em>",
+          "description": "了解生产区域、生产线编号和计划产能如何融入制药运营。",
+          "visual": "可选择生产线详情的工厂空间布局图。",
+          "note": "可选择生产线详情的工厂空间布局图。"
+        },
+        "licences-supervisors": {
+          "headline": "合适的权限，<em>合适的负责人。</em>",
+          "description": "将有效期和主管职责与相关记录并列管理。",
+          "visual": "分层展示的许可证、到期日期和主管参考信息。",
+          "note": "分层展示的许可证、到期日期和主管参考信息。"
+        },
+        "registrations": {
+          "headline": "从产品到档案，<em>路径清晰。</em>",
+          "description": "将产品标识、市场资料和支持证据纳入受控的注册审核。",
+          "visual": "从产品标识、证据到内部审核的注册流程图。",
+          "note": "从产品标识、证据到内部审核的注册流程图。"
+        },
+        "approved-sources": {
+          "headline": "了解接收的原料，<em>也了解它的来源。</em>",
+          "description": "在原料进入放行审核前，将其与供应商资质关联。",
+          "visual": "连接获批供应来源与原料的供应商资质网络。",
+          "note": "连接获批供应来源与原料的供应商资质网络。"
+        },
+        "quarantine-release": {
+          "headline": "放行，<em>始于证据。</em>",
+          "description": "隔离批次进入下一阶段前，一并审核来源、规格和测量结果。",
+          "visual": "带有批次选择和中央放行决定的实验室质量关卡。",
+          "note": "质量关卡示意图。只有现有工作区能够记录放行。"
+        },
+        "specifications": {
+          "headline": "明确限值，<em>让质量可衡量。</em>",
+          "description": "集中管理检测限值、单位和获批修订，让每个结果都有依据。",
+          "visual": "显示所选规格限值的精密分析标尺。",
+          "note": "显示所选规格限值的精密分析标尺。"
+        },
+        "retained-samples": {
+          "headline": "保存样品，<em>也保存它的历程。</em>",
+          "description": "跟踪留样从货架到审核再返回的过程，并保留清晰的保管记录。",
+          "visual": "带有保管和保留期信息的样品档案。",
+          "note": "带有保管和保留期信息的样品档案。"
+        },
+        "master-formulas": {
+          "headline": "一份配方，<em>精确关联。</em>",
+          "description": "依据同一份受控主记录审核成分比例和批量缩放。",
+          "visual": "显示成分比例的分解式演示配方。",
+          "note": "显示成分比例的分解式演示配方。"
+        },
+        "packaging-instructions": {
+          "headline": "正确的包装，<em>明确的指令。</em>",
+          "description": "在同一次包装审核中查看清场、标签和数量核对。",
+          "visual": "包装线上的泡罩、纸盒和标签检查点。",
+          "note": "包装线上的泡罩、纸盒和标签检查点。"
+        },
+        "batch-records": {
+          "headline": "一个批次，<em>连续的记录。</em>",
+          "description": "从准备到最终放行，将原料、生产阶段和审核证据一并关联。",
+          "visual": "带有记录阶段和关联证据的数字批次流程图。",
+          "note": "已记录的证据始终与其批次参考信息关联。"
+        },
+        "equipment-cleaning": {
+          "headline": "为当前工序，<em>也为下一批次做好准备。</em>",
+          "description": "生产开始前审核清洁证据和设备有效期。",
+          "visual": "带有清洁及就绪状态信息的设备技术示意图。",
+          "note": "带有清洁及就绪状态信息的设备技术示意图。"
+        },
+        "distribution-genealogy": {
+          "headline": "每个批次，<em>都有相连的历程。</em>",
+          "description": "追溯原料如何进入生产批次，以及批次如何进入获批装运。",
+          "visual": "连接原料批号、成品批次和装运的追溯树。",
+          "note": "连接原料批号、成品批次和装运的追溯树。"
+        },
+        "recalls": {
+          "headline": "追溯批次，<em>协同应对。</em>",
+          "description": "在同一召回视图中查看受影响装运、流通暂停和确认记录。",
+          "visual": "显示受影响装运和确认记录的召回控制视图。",
+          "note": "显示受影响装运和确认记录的召回控制视图。"
+        },
+        "deviations-oos": {
+          "headline": "将异常转化为<em>清晰的调查。</em>",
+          "description": "调查关闭前，整理发现、证据和关联措施。",
+          "visual": "与纠正措施关联的调查证据工作台。",
+          "note": "与纠正措施关联的调查证据工作台。"
+        },
+        "gmp-capa": {
+          "headline": "闭合流程，<em>验证改进。</em>",
+          "description": "在同一个 CAPA 周期中关联根本原因、实施和独立有效性审核。",
+          "visual": "带有有效性检查点的持续纠正措施循环。",
+          "note": "带有有效性检查点的持续纠正措施循环。"
+        },
+        "change-control": {
+          "headline": "推动改进，<em>保持受控。</em>",
+          "description": "变更关闭前评估影响、审核变更并验证实施情况。",
+          "visual": "带有审批关卡的变更前后对照图。",
+          "note": "带有审批关卡的变更前后对照图。"
+        },
+        "complaints": {
+          "headline": "认真倾听，<em>明确调查。</em>",
+          "description": "将产品投诉与其批次、调查和书面解决记录关联。",
+          "visual": "连接投诉受理、批次调查和解决情况的流程图。",
+          "note": "连接投诉受理、批次调查和解决情况的流程图。"
+        },
+        "product-quality-review": {
+          "headline": "看见信号，<em>理解全貌。</em>",
+          "description": "将批次活动、偏差和 CAPA 汇总为当前演示会话的保留快照。",
+          "visual": "基于会话的质量信息，并非年度历史报告。",
+          "note": "基于会话的质量信息，并非年度历史报告。"
+        },
+        "stability": {
+          "headline": "随时间<em>跟踪质量。</em>",
+          "description": "记录计划测量值、分析趋势，并调查超出研究限值的结果。",
+          "visual": "带有实验室样品示意图的稳定性测量时间线。",
+          "note": "带有实验室样品示意图的稳定性测量时间线。"
+        },
+        "environment-calibration": {
+          "headline": "更清晰地了解<em>工作环境。</em>",
+          "description": "将监测读数与校准审核日期并列查看，并明确标识每个监测点。",
+          "visual": "洁净室监测计划和校准信息示意图。",
+          "note": "洁净室监测计划和校准信息示意图。"
+        },
+        "validation-training": {
+          "headline": "证据就绪，<em>人员准备充分。</em>",
+          "description": "批准前，一并审核程序、支持证据和员工能力。",
+          "visual": "程序、证据和能力准备情况矩阵。",
+          "note": "程序、证据和能力准备情况矩阵。"
+        },
+        "narcotics": {
+          "headline": "受控库存，<em>清晰的流转记录。</em>",
+          "description": "查看已审核的收发记录，以及可见的演示余额和活动历史。",
+          "visual": "虚构的受控物料余额与流转登记表。",
+          "note": "虚构的受控物料余额与流转登记表。"
+        },
+        "pharmacovigilance-export": {
+          "headline": "聚焦安全，<em>准备进入不同市场。</em>",
+          "description": "整理匿名安全案例和内部出口检查，同时保留产品参考信息。",
+          "visual": "安全案例与出口准备情况的双区示意图。",
+          "note": "安全案例与出口准备情况的双区示意图。"
+        },
+        "field-force": {
+          "headline": "为每个区域<em>制定清晰计划。</em>",
+          "description": "在同一外勤流程中管理拜访计划、区域参考信息和跟进记录。",
+          "visual": "使用手动拜访记录的区域计划示意图，并非实时 GPS。",
+          "note": "使用手动拜访记录的区域计划示意图，并非实时 GPS。"
+        },
+        "samples-promotion": {
+          "headline": "合理分配，<em>样品可追溯。</em>",
+          "description": "依据共享演示样品池及关联代表审核样品分配。",
+          "visual": "带有分配和代表信息的样品包装示意图。",
+          "note": "带有分配和代表信息的样品包装示意图。"
+        },
+        "tenders-targets": {
+          "headline": "从商机到<em>经审核的决定。</em>",
+          "description": "查看投标准备、决策阶段及关联装运的履约情况。",
+          "visual": "含虚构金额和决策阶段的商业投标流程。",
+          "note": "含虚构金额和决策阶段的商业投标流程。"
+        },
+        "market-incentives": {
+          "headline": "目标明确，<em>激励透明。</em>",
+          "description": "探索绩效、费率和上限如何决定演示激励计算。",
+          "visual": "与目标和上限关联的激励计算示例。",
+          "note": "与目标和上限关联的激励计算示例。"
+        },
+        "signatures-audit-trail": {
+          "headline": "每次审核<em>都会留下记录。</em>",
+          "description": "并排查看前后版本，了解谁审核了记录以及哪些内容发生变化。",
+          "visual": "演示审核确认和版本变更前后证据。",
+          "note": "演示审核确认和版本变更前后证据。"
+        },
+        "pharma-settings": {
+          "headline": "设定框架，<em>保留上下文。</em>",
+          "description": "在同一位置配置本演示会话的计划日期和审核时间窗口。",
+          "visual": "关联的会话配置领域，并非生产环境访问控制。",
+          "note": "关联的会话配置领域，并非生产环境访问控制。"
+        }
+      },
+      "explore": "探索工作区",
+      "illustrative": "使用本演示会话的虚构记录绘制。",
+      "capacity": "所选生产线产能",
+      "materialIntake": "原料接收",
+      "reviewEvidence": "审核检测证据",
+      "releaseDecision": "放行决定",
+      "releaseRule": "放行前，来源、规格与测量结果必须一致。",
+      "reviewBeforeRelease": "先审核证据，再决定放行。",
+      "digitalTraveler": "数字批次流程记录",
+      "batchIdentity": "批次标识",
+      "recordedStages": "已记录的生产阶段",
+      "linkedEvidence": "证据随批次关联",
+      "validUntil": "有效期至",
+      "responsibility": "主管职责",
+      "internalReview": "内部审核",
+      "productDossier": "产品档案",
+      "identity": "标识",
+      "evidence": "证据",
+      "review": "审核",
+      "qualification": "资质评估",
+      "source": "来源",
+      "material": "原料",
+      "testParameters": "检测参数",
+      "acceptanceRange": "接受范围",
+      "sampleArchive": "样品档案",
+      "custody": "保管历史",
+      "component": "演示成分",
+      "formulation": "配方蓝图",
+      "proportions": "规定比例",
+      "packaging": "包装流程",
+      "labelReview": "标签审核",
+      "reconciliation": "数量核对",
+      "equipment": "设备就绪状态",
+      "cleaning": "清洁验证",
+      "materialLot": "原料批号",
+      "finishedBatch": "成品批次",
+      "shipment": "装运",
+      "traceability": "可追溯性",
+      "containment": "控制措施",
+      "acknowledgements": "确认记录",
+      "investigation": "调查",
+      "findings": "调查发现",
+      "rootCause": "根本原因",
+      "action": "行动计划",
+      "effectiveness": "有效性",
+      "followUp": "后续跟进",
+      "before": "变更前",
+      "after": "验证后",
+      "impact": "影响评估",
+      "intake": "投诉受理",
+      "resolution": "解决方案审核",
+      "qualitySignals": "本会话的质量信号",
+      "sessionScope": "当前演示会话",
+      "recordedReadings": "已记录的读数",
+      "testTimeline": "检测时间线",
+      "monitoring": "监测点",
+      "calibration": "校准审核",
+      "procedure": "程序",
+      "competency": "能力",
+      "readiness": "运营准备情况",
+      "controlledBalance": "受控物料演示余额",
+      "movement": "流转历史",
+      "authorization": "审核授权",
+      "safety": "安全案例审核",
+      "export": "出口准备情况",
+      "internalOnly": "仅供内部跟踪，不向监管机构提交。",
+      "territory": "区域计划",
+      "visits": "计划拜访",
+      "manualPlan": "区域示意图，不含 GPS 跟踪。",
+      "allocation": "样品分配",
+      "available": "可用演示单位",
+      "tenderValue": "演示投标金额",
+      "commercialPipeline": "商业流程",
+      "incentive": "激励示例",
+      "target": "目标",
+      "actual": "实际值",
+      "ceiling": "激励上限",
+      "reviewEvidenceLabel": "审核证据",
+      "versionHistory": "版本历史",
+      "sessionAudit": "本会话审计事件",
+      "configuration": "配置领域",
+      "planningDate": "计划日期",
+      "reviewWindow": "审核时间窗口",
+      "retentionWindow": "保留期规划",
+      "days": "天",
+      "noSignature": "演示审核记录，不是法律意义上的电子签名。",
+      "noMeasurements": "尚未记录测量结果。",
+      "market": "市场"
+    },
     "group": {
       "manufacturing": "生产与法规事务",
       "quality": "质量与合规",

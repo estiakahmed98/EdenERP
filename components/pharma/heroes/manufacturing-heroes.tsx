@@ -73,7 +73,7 @@ export function LicencesHero() {
   );
 }
 export function RegistrationsHero() {
-  const { h, t, record } = useHero("registrations");
+  const { h, t, record, index } = useHero("registrations");
   const stages = [
     ["identity", "identity"],
     ["market", "market"],
@@ -92,7 +92,7 @@ export function RegistrationsHero() {
           {stages.map(([check, label], i) => (
             <li key={check}>
               <span className={s.documentIndex}>
-                {String(i + 1).padStart(2, "0")}
+                {index(i + 1)}
               </span>
               <div className={s.dossierLeaf}>
                 <Label>{h(label)}</Label>
@@ -316,12 +316,12 @@ export function FormulasHero() {
   );
 }
 export function PackagingHero() {
-  const { h, t, record } = useHero("packaging-instructions");
+  const { h, t, record, index } = useHero("packaging-instructions");
   return (
     <Frame slug="packaging-instructions" className={s.packagingJourney}>
       <div className={s.packagingMargin}>
         <Label>{h("packaging")}</Label>
-        <span aria-hidden="true">01—03</span>
+        <span aria-hidden="true">{index(1)}—{index(3)}</span>
       </div>
       <div className={s.packagingMain}>
         <Intro slug="packaging-instructions" />

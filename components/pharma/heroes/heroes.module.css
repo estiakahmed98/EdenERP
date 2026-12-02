@@ -59,6 +59,22 @@
   font-style: normal;
   color: var(--hero-blue);
 }
+.hero:is(:lang(bn), :lang(ne), :lang(ar)) .intro h1 {
+  letter-spacing: normal;
+  line-height: 1.35;
+}
+.hero:is(:lang(bn), :lang(ne), :lang(ar), :lang(zh), :lang(ja)) :is(.eyebrow, .label) {
+  letter-spacing: normal;
+  text-transform: none;
+}
+.hero:is(:lang(zh), :lang(ja)) .intro h1 {
+  letter-spacing: normal;
+  line-break: strict;
+}
+.hero:is(:lang(zh), :lang(ja)) .intro h1 em {
+  display: inline-block;
+  max-width: 100%;
+}
 .lead {
   max-width: 62ch;
   font-size: 15px;

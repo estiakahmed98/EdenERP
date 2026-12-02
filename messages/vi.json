@@ -66621,6 +66621,272 @@
       }
     },
     "pharmaApp": {
+      "heroes": {
+        "pages": {
+          "sites-lines": {
+            "headline": "Cho mỗi dây chuyền <em>một vị trí rõ ràng.</em>",
+            "description": "Xem cách khu sản xuất, mã dây chuyền và công suất dự kiến kết nối trong hoạt động dược phẩm.",
+            "visual": "Sơ đồ không gian nhà máy với hồ sơ dây chuyền có thể chọn.",
+            "note": "Sơ đồ không gian nhà máy với hồ sơ dây chuyền có thể chọn."
+          },
+          "licences-supervisors": {
+            "headline": "Đúng thẩm quyền. <em>Đúng người phụ trách.</em>",
+            "description": "Lưu ngày hiệu lực và trách nhiệm người giám sát bên cạnh hồ sơ liên quan.",
+            "visual": "Các lớp giấy phép, ngày hết hạn và thông tin người giám sát.",
+            "note": "Các lớp giấy phép, ngày hết hạn và thông tin người giám sát."
+          },
+          "registrations": {
+            "headline": "Lộ trình rõ ràng từ sản phẩm <em>đến hồ sơ.</em>",
+            "description": "Tập hợp nhận dạng sản phẩm, thông tin thị trường và bằng chứng hỗ trợ trong đánh giá đăng ký có kiểm soát.",
+            "visual": "Hành trình đăng ký từ nhận dạng qua bằng chứng đến đánh giá nội bộ.",
+            "note": "Hành trình đăng ký từ nhận dạng qua bằng chứng đến đánh giá nội bộ."
+          },
+          "approved-sources": {
+            "headline": "Biết nguyên liệu đầu vào. <em>Biết cả nguồn gốc.</em>",
+            "description": "Liên kết từng nguyên liệu với đánh giá năng lực nhà cung cấp trước khi xét xuất lô.",
+            "visual": "Mạng lưới năng lực nhà cung cấp nối nguồn được phê duyệt với nguyên liệu.",
+            "note": "Mạng lưới năng lực nhà cung cấp nối nguồn được phê duyệt với nguyên liệu."
+          },
+          "quarantine-release": {
+            "headline": "Xuất lô bắt đầu <em>từ bằng chứng.</em>",
+            "description": "Đánh giá đồng thời nguồn, tiêu chuẩn và kết quả đo trước khi lô cách ly chuyển bước.",
+            "visual": "Cổng chất lượng phòng thí nghiệm với lựa chọn lô và quyết định xuất lô trung tâm.",
+            "note": "Cổng chất lượng minh họa. Chỉ không gian làm việc hiện có mới ghi nhận quyết định xuất lô."
+          },
+          "specifications": {
+            "headline": "Xác định giới hạn. <em>Để chất lượng đo lường được.</em>",
+            "description": "Lưu giới hạn thử nghiệm, đơn vị và bản sửa đổi được phê duyệt để mỗi kết quả đều có căn cứ.",
+            "visual": "Thang phân tích chính xác hiển thị giới hạn tiêu chuẩn đã chọn.",
+            "note": "Thang phân tích chính xác hiển thị giới hạn tiêu chuẩn đã chọn."
+          },
+          "retained-samples": {
+            "headline": "Giữ lại mẫu. <em>Giữ cả lịch sử.</em>",
+            "description": "Theo dõi từng mẫu lưu từ giá đến đánh giá rồi hoàn trả với lịch sử lưu giữ rõ ràng.",
+            "visual": "Kho mẫu có nhận dạng cùng thông tin lưu giữ và thời hạn bảo quản.",
+            "note": "Kho mẫu có nhận dạng cùng thông tin lưu giữ và thời hạn bảo quản."
+          },
+          "master-formulas": {
+            "headline": "Một công thức, <em>kết nối chính xác.</em>",
+            "description": "Đánh giá tỷ lệ thành phần và quy mô lô theo một hồ sơ công thức gốc có kiểm soát.",
+            "visual": "Công thức dùng thử dạng phân tách hiển thị tỷ lệ thành phần.",
+            "note": "Công thức dùng thử dạng phân tách hiển thị tỷ lệ thành phần."
+          },
+          "packaging-instructions": {
+            "headline": "Đúng bao bì. <em>Đúng hướng dẫn.</em>",
+            "description": "Tập hợp kiểm tra sạch dây chuyền, nhãn và đối chiếu số lượng trong cùng đánh giá đóng gói.",
+            "visual": "Điểm kiểm tra vỉ, hộp và nhãn trên dây chuyền đóng gói.",
+            "note": "Điểm kiểm tra vỉ, hộp và nhãn trên dây chuyền đóng gói."
+          },
+          "batch-records": {
+            "headline": "Một lô. <em>Một hồ sơ liên tục.</em>",
+            "description": "Kết nối nguyên liệu, giai đoạn sản xuất và bằng chứng đánh giá từ chuẩn bị đến xuất lô cuối cùng.",
+            "visual": "Hồ sơ hành trình lô kỹ thuật số với giai đoạn đã ghi và bằng chứng liên kết.",
+            "note": "Bằng chứng đã ghi luôn liên kết với mã lô tương ứng."
+          },
+          "equipment-cleaning": {
+            "headline": "Sẵn sàng cho quy trình. <em>Sẵn sàng cho lô tiếp theo.</em>",
+            "description": "Đánh giá bằng chứng vệ sinh và hiệu lực thiết bị trước khi bắt đầu sản xuất.",
+            "visual": "Bản vẽ kỹ thuật thiết bị với thông tin vệ sinh và mức sẵn sàng.",
+            "note": "Bản vẽ kỹ thuật thiết bị với thông tin vệ sinh và mức sẵn sàng."
+          },
+          "distribution-genealogy": {
+            "headline": "Mỗi lô nguyên liệu có <em>một lịch sử kết nối.</em>",
+            "description": "Truy xuất nguyên liệu vào lô sản xuất và theo dõi các lô đó tới lô hàng được phê duyệt.",
+            "visual": "Cây truy xuất nối lô nguyên liệu, lô thành phẩm và lô hàng.",
+            "note": "Cây truy xuất nối lô nguyên liệu, lô thành phẩm và lô hàng."
+          },
+          "recalls": {
+            "headline": "Truy xuất lô. <em>Phối hợp ứng phó.</em>",
+            "description": "Tập hợp lô hàng bị ảnh hưởng, tạm dừng phân phối và xác nhận tiếp nhận trong cùng màn hình thu hồi.",
+            "visual": "Màn hình điều phối thu hồi với lô hàng bị ảnh hưởng và xác nhận tiếp nhận.",
+            "note": "Màn hình điều phối thu hồi với lô hàng bị ảnh hưởng và xác nhận tiếp nhận."
+          },
+          "deviations-oos": {
+            "headline": "Biến ngoại lệ <em>thành cuộc điều tra rõ ràng.</em>",
+            "description": "Sắp xếp kết quả, bằng chứng và hành động liên quan trước khi kết thúc điều tra.",
+            "visual": "Không gian bằng chứng điều tra liên kết với hành động khắc phục.",
+            "note": "Không gian bằng chứng điều tra liên kết với hành động khắc phục."
+          },
+          "gmp-capa": {
+            "headline": "Khép kín chu trình. <em>Xác minh cải tiến.</em>",
+            "description": "Kết nối nguyên nhân gốc, triển khai và đánh giá hiệu lực độc lập trong một vòng đời CAPA.",
+            "visual": "Vòng lặp hành động khắc phục liên tục có điểm kiểm tra hiệu lực.",
+            "note": "Vòng lặp hành động khắc phục liên tục có điểm kiểm tra hiệu lực."
+          },
+          "change-control": {
+            "headline": "Tiến bộ <em>mà vẫn giữ kiểm soát.</em>",
+            "description": "Đánh giá tác động, xem xét thay đổi và xác minh triển khai trước khi đóng hồ sơ.",
+            "visual": "So sánh trước và sau thay đổi với cổng phê duyệt.",
+            "note": "So sánh trước và sau thay đổi với cổng phê duyệt."
+          },
+          "complaints": {
+            "headline": "Lắng nghe kỹ. <em>Điều tra rõ ràng.</em>",
+            "description": "Liên kết khiếu nại sản phẩm với lô, cuộc điều tra và giải pháp đã ghi nhận.",
+            "visual": "Tiếp nhận khiếu nại liên kết với điều tra lô và giải quyết.",
+            "note": "Tiếp nhận khiếu nại liên kết với điều tra lô và giải quyết."
+          },
+          "product-quality-review": {
+            "headline": "Nhìn các chỉ báo. <em>Hiểu toàn cảnh.</em>",
+            "description": "Tập hợp hoạt động lô, sai lệch và CAPA trong ảnh chụp lưu giữ của phiên dùng thử.",
+            "visual": "Thông tin chất lượng theo phiên, không phải báo cáo lịch sử hằng năm.",
+            "note": "Thông tin chất lượng theo phiên, không phải báo cáo lịch sử hằng năm."
+          },
+          "stability": {
+            "headline": "Theo dõi chất lượng <em>qua thời gian.</em>",
+            "description": "Ghi số đo theo lịch, xem xu hướng và điều tra kết quả vượt giới hạn nghiên cứu.",
+            "visual": "Số đo độ ổn định theo thời gian cùng hình minh họa mẫu phòng thí nghiệm.",
+            "note": "Số đo độ ổn định theo thời gian cùng hình minh họa mẫu phòng thí nghiệm."
+          },
+          "environment-calibration": {
+            "headline": "Góc nhìn rõ hơn về <em>môi trường làm việc.</em>",
+            "description": "Lưu số đo giám sát cùng ngày đánh giá hiệu chuẩn, xác định rõ từng điểm.",
+            "visual": "Minh họa kế hoạch giám sát phòng sạch và thông tin hiệu chuẩn.",
+            "note": "Minh họa kế hoạch giám sát phòng sạch và thông tin hiệu chuẩn."
+          },
+          "validation-training": {
+            "headline": "Bằng chứng sẵn sàng. <em>Nhân sự chuẩn bị đầy đủ.</em>",
+            "description": "Đánh giá quy trình, bằng chứng hỗ trợ và năng lực nhân viên cùng nhau trước khi phê duyệt.",
+            "visual": "Ma trận mức sẵn sàng của quy trình, bằng chứng và năng lực.",
+            "note": "Ma trận mức sẵn sàng của quy trình, bằng chứng và năng lực."
+          },
+          "narcotics": {
+            "headline": "Tồn kho có kiểm soát. <em>Lịch sử biến động rõ ràng.</em>",
+            "description": "Khám phá phiếu nhập và xuất đã đánh giá cùng số dư dùng thử và lịch sử hoạt động.",
+            "visual": "Số dư vật liệu kiểm soát và sổ biến động giả định.",
+            "note": "Số dư vật liệu kiểm soát và sổ biến động giả định."
+          },
+          "pharmacovigilance-export": {
+            "headline": "Tập trung an toàn. <em>Sẵn sàng cho các thị trường.</em>",
+            "description": "Sắp xếp ca an toàn ẩn danh và kiểm tra xuất khẩu nội bộ mà vẫn giữ mã sản phẩm.",
+            "visual": "Minh họa hai phần về ca an toàn và mức sẵn sàng xuất khẩu.",
+            "note": "Minh họa hai phần về ca an toàn và mức sẵn sàng xuất khẩu."
+          },
+          "field-force": {
+            "headline": "Cho mỗi địa bàn <em>một kế hoạch rõ ràng.</em>",
+            "description": "Tập hợp kế hoạch thăm, mã địa bàn và ghi chú theo dõi trong cùng hành trình thực địa.",
+            "visual": "Sơ đồ địa bàn với thông tin thăm nhập thủ công, không phải GPS trực tiếp.",
+            "note": "Sơ đồ địa bàn với thông tin thăm nhập thủ công, không phải GPS trực tiếp."
+          },
+          "samples-promotion": {
+            "headline": "Phân bổ hợp lý. <em>Mẫu truy xuất được.</em>",
+            "description": "Đánh giá phân bổ mẫu theo nguồn dùng thử chung và nhân viên đại diện liên quan.",
+            "visual": "Gói mẫu minh họa cùng thông tin phân bổ và nhân viên đại diện.",
+            "note": "Gói mẫu minh họa cùng thông tin phân bổ và nhân viên đại diện."
+          },
+          "tenders-targets": {
+            "headline": "Từ cơ hội <em>đến quyết định đã xem xét.</em>",
+            "description": "Theo dõi chuẩn bị hồ sơ thầu, giai đoạn quyết định và thực hiện lô hàng liên quan.",
+            "visual": "Tiến trình đấu thầu thương mại với giá trị giả định và giai đoạn quyết định.",
+            "note": "Tiến trình đấu thầu thương mại với giá trị giả định và giai đoạn quyết định."
+          },
+          "market-incentives": {
+            "headline": "Mục tiêu rõ ràng. <em>Khuyến khích minh bạch.</em>",
+            "description": "Khám phá cách kết quả, tỷ lệ và mức trần hình thành phép tính khuyến khích minh họa.",
+            "visual": "Phép tính khuyến khích minh họa liên kết với mục tiêu và mức trần.",
+            "note": "Phép tính khuyến khích minh họa liên kết với mục tiêu và mức trần."
+          },
+          "signatures-audit-trail": {
+            "headline": "Mỗi lần đánh giá <em>đều để lại hồ sơ.</em>",
+            "description": "Xem ai đã đánh giá và điều gì thay đổi khi đặt phiên bản trước và sau cạnh nhau.",
+            "visual": "Xác nhận đánh giá dùng thử và bằng chứng phiên bản trước, sau thay đổi.",
+            "note": "Xác nhận đánh giá dùng thử và bằng chứng phiên bản trước, sau thay đổi."
+          },
+          "pharma-settings": {
+            "headline": "Thiết lập khuôn khổ. <em>Giữ nguyên bối cảnh.</em>",
+            "description": "Cấu hình ngày lập kế hoạch và khoảng thời gian đánh giá của phiên dùng thử tại một nơi.",
+            "visual": "Các miền cấu hình phiên liên kết, không phải kiểm soát truy cập sản xuất.",
+            "note": "Các miền cấu hình phiên liên kết, không phải kiểm soát truy cập sản xuất."
+          }
+        },
+        "explore": "Khám phá không gian làm việc",
+        "illustrative": "Minh họa bằng hồ sơ giả định trong phiên dùng thử này.",
+        "capacity": "Công suất dây chuyền đã chọn",
+        "materialIntake": "Tiếp nhận nguyên liệu",
+        "reviewEvidence": "Xem xét bằng chứng thử nghiệm",
+        "releaseDecision": "Quyết định xuất lô",
+        "releaseRule": "Nguồn, tiêu chuẩn và kết quả đo phải phù hợp trước khi xuất lô.",
+        "reviewBeforeRelease": "Bằng chứng trước, xuất lô sau khi xem xét.",
+        "digitalTraveler": "Hồ sơ hành trình lô kỹ thuật số",
+        "batchIdentity": "Nhận dạng lô",
+        "recordedStages": "Các giai đoạn sản xuất đã ghi",
+        "linkedEvidence": "Bằng chứng liên kết với lô",
+        "validUntil": "Có hiệu lực đến",
+        "responsibility": "Trách nhiệm người giám sát",
+        "internalReview": "Đánh giá nội bộ",
+        "productDossier": "Hồ sơ sản phẩm",
+        "identity": "Nhận dạng",
+        "evidence": "Bằng chứng",
+        "review": "Đánh giá",
+        "qualification": "Đánh giá năng lực",
+        "source": "Nguồn",
+        "material": "Nguyên liệu",
+        "testParameters": "Thông số thử nghiệm",
+        "acceptanceRange": "Khoảng chấp nhận",
+        "sampleArchive": "Kho mẫu lưu",
+        "custody": "Lịch sử lưu giữ",
+        "component": "Thành phần dùng thử",
+        "formulation": "Bản thiết kế công thức",
+        "proportions": "Tỷ lệ xác định",
+        "packaging": "Hành trình đóng gói",
+        "labelReview": "Đánh giá nhãn",
+        "reconciliation": "Đối chiếu số lượng",
+        "equipment": "Mức sẵn sàng của thiết bị",
+        "cleaning": "Xác minh vệ sinh",
+        "materialLot": "Lô nguyên liệu",
+        "finishedBatch": "Lô thành phẩm",
+        "shipment": "Lô hàng",
+        "traceability": "Truy xuất nguồn gốc",
+        "containment": "Kiểm soát phân phối",
+        "acknowledgements": "Xác nhận tiếp nhận",
+        "investigation": "Điều tra",
+        "findings": "Kết quả điều tra",
+        "rootCause": "Nguyên nhân gốc",
+        "action": "Kế hoạch hành động",
+        "effectiveness": "Hiệu lực",
+        "followUp": "Theo dõi tiếp",
+        "before": "Trước thay đổi",
+        "after": "Sau xác minh",
+        "impact": "Đánh giá tác động",
+        "intake": "Tiếp nhận khiếu nại",
+        "resolution": "Đánh giá giải pháp",
+        "qualitySignals": "Chỉ báo chất lượng của phiên",
+        "sessionScope": "Phiên dùng thử hiện tại",
+        "recordedReadings": "Số đo đã ghi",
+        "testTimeline": "Dòng thời gian thử nghiệm",
+        "monitoring": "Điểm giám sát",
+        "calibration": "Đánh giá hiệu chuẩn",
+        "procedure": "Quy trình",
+        "competency": "Năng lực",
+        "readiness": "Mức sẵn sàng vận hành",
+        "controlledBalance": "Số dư dùng thử của vật liệu kiểm soát",
+        "movement": "Lịch sử biến động",
+        "authorization": "Quyền đánh giá",
+        "safety": "Đánh giá ca an toàn",
+        "export": "Mức sẵn sàng xuất khẩu",
+        "internalOnly": "Chỉ theo dõi nội bộ; không nộp cho cơ quan quản lý.",
+        "territory": "Kế hoạch địa bàn",
+        "visits": "Lượt thăm dự kiến",
+        "manualPlan": "Địa bàn minh họa; không theo dõi GPS.",
+        "allocation": "Phân bổ mẫu",
+        "available": "Đơn vị dùng thử còn lại",
+        "tenderValue": "Giá trị gói thầu dùng thử",
+        "commercialPipeline": "Tiến trình thương mại",
+        "incentive": "Khoản khuyến khích minh họa",
+        "target": "Mục tiêu",
+        "actual": "Thực tế",
+        "ceiling": "Trần khuyến khích",
+        "reviewEvidenceLabel": "Bằng chứng đánh giá",
+        "versionHistory": "Lịch sử phiên bản",
+        "sessionAudit": "Sự kiện kiểm toán của phiên",
+        "configuration": "Các miền cấu hình",
+        "planningDate": "Ngày lập kế hoạch",
+        "reviewWindow": "Khoảng thời gian đánh giá",
+        "retentionWindow": "Kế hoạch lưu giữ",
+        "days": "ngày",
+        "noSignature": "Hồ sơ đánh giá dùng thử, không phải chữ ký điện tử pháp lý.",
+        "noMeasurements": "Chưa ghi nhận số đo.",
+        "market": "Thị trường"
+      },
       "group": {
         "manufacturing": "Sản xuất và quản lý pháp quy",
         "quality": "Chất lượng và tuân thủ",

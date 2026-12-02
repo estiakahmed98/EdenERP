@@ -5,6 +5,7 @@ import ts from "typescript";
 import postcss from "postcss";
 import { parse } from "@formatjs/icu-messageformat-parser";
 import { pharmaPages } from "../components/pharma/registry.ts";
+import { routing } from "../i18n/routing.ts";
 const dir = "components/pharma/heroes";
 const sourceFiles = readdirSync(dir)
   .filter((f) => f.endsWith(".tsx"))
@@ -22,10 +23,10 @@ function walk(node: ts.Node, visit: (node: ts.Node) => void) {
   visit(node);
   ts.forEachChild(node, (child) => walk(child, visit));
 }
-const en = JSON.parse(readFileSync("messages/en.json", "utf8")).pages.pharmaApp
-  .heroes;
-const bn = JSON.parse(readFileSync("messages/bn.json", "utf8")).pages.pharmaApp
-  .heroes;
+const catalogues = routing.locales.map(locale => ({
+  locale,
+  heroes: JSON.parse(readFileSync(`messages/${locale}.json`, "utf8")).pages.pharmaApp.heroes,
+}));
 function value(obj: Record<string, unknown>, path: string): unknown {
   return path
     .split(".")
@@ -108,12 +109,14 @@ test("Pharma hero registry covers every route exactly once, using dedicated name
   }
 });
 
-test("Hero English and Bengali copy resolves, rich emphasis is valid, and no visible English is hardcoded", () => {
-  for (const locale of [en, bn]) {
+test("Hero copy resolves in every supported locale, rich emphasis is valid, and no visible English is hardcoded", () => {
+  for (const { locale: name, heroes: locale } of catalogues) {
+    assert.ok(locale, `${name}: missing heroes`);
     for (const p of pharmaPages)
       for (const field of ["headline", "description", "visual", "note"]) {
         const text = locale.pages[p.slug][field];
-        assert.ok(text.trim(), `${p.slug}.${field}`);
+        assert.ok(text.trim(), `${name}.${p.slug}.${field}`);
+        assert.doesNotMatch(text, /\?{3,}|\uFFFD/);
         parse(text);
       }
   }
@@ -127,8 +130,8 @@ test("Hero English and Bengali copy resolves, rich emphasis is valid, and no vis
         ts.isStringLiteral(node.arguments[0])
       ) {
         const key = node.arguments[0].text;
-        assert.equal(typeof value(en, key), "string", `EN ${file}:${key}`);
-        assert.equal(typeof value(bn, key), "string", `BN ${file}:${key}`);
+        for (const { locale, heroes } of catalogues)
+          assert.equal(typeof value(heroes, key), "string", `${locale} ${file}:${key}`);
       }
       if (ts.isJsxText(node) && /[a-zA-Z]/.test(node.text)) {
         const text = node.text.trim();
