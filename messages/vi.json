@@ -277,13 +277,15 @@
             "allopathic-pharmaceuticals": "Dược phẩm y học hiện đại",
             "homeopathic-medicine": "Thuốc vi lượng đồng căn",
             "ayurvedic-medicine": "Thuốc Ayurveda",
-            "unani-medicine": "Thuốc Unani"
+            "unani-medicine": "Thuốc Unani",
+            "veterinary-animal-pharma": "Dược phẩm thú y và động vật"
           },
           "medicineSystemDescriptions": {
             "allopathic-pharmaceuticals": "Sắp xếp nguyên liệu dược phẩm, công thức sản phẩm, hồ sơ lô và đánh giá chất lượng. Kết nối nhà cung cấp được phê duyệt, tài liệu sản xuất và khiếu nại khách hàng trong một quy trình.",
             "homeopathic-medicine": "Quản lý danh mục sản phẩm vi lượng đồng căn, nguồn thành phần, hồ sơ bào chế và truy xuất lô. Lưu tài liệu nhà cung cấp, chi tiết đóng gói và phản hồi khách hàng cùng nhau.",
             "ayurvedic-medicine": "Sắp xếp nguồn nguyên liệu Ayurveda, hồ sơ công thức, lô sản xuất và chi tiết đóng gói. Kết nối hồ sơ nguyên liệu với tài liệu chất lượng và phản hồi khách hàng.",
-            "unani-medicine": "Quản lý nguyên liệu Unani, hồ sơ công thức, lô sản xuất và tài liệu thành phẩm. Kết nối thông tin nhà cung cấp, đánh giá chất lượng và khiếu nại khách hàng."
+            "unani-medicine": "Quản lý nguyên liệu Unani, hồ sơ công thức, lô sản xuất và tài liệu thành phẩm. Kết nối thông tin nhà cung cấp, đánh giá chất lượng và khiếu nại khách hàng.",
+            "veterinary-animal-pharma": "Khám phá quy trình sản phẩm thú y cho gia súc, thú cưng và gia cầm. Kết nối mã sản phẩm, nguồn được phê duyệt, lô sản xuất, phân phối và phản hồi."
           },
           "pharma": "Dược phẩm",
           "pharmaceutical": "Ngành dược phẩm"
@@ -66465,6 +66467,13 @@
       }
     },
     "industryDesign": {
+      "veterinaryEyebrow": "Vận hành lĩnh vực sức khỏe động vật",
+      "veterinaryAnimals": [
+        "Gia súc",
+        "Thú cưng",
+        "Gia cầm"
+      ],
+      "veterinaryCaption": "Hồ sơ sản phẩm và truy xuất trong quy trình sức khỏe động vật.",
       "focusLabel": "Trọng tâm vận hành",
       "overview": "Tổng quan vận hành",
       "explore": "Khám phá quy trình",
@@ -66483,6 +66492,11 @@
           "Nguồn nguyên liệu thực vật",
           "Mẫu lưu",
           "Lịch sử sản xuất"
+        ],
+        "veterinary-animal-pharma": [
+          "Loài vật và mã sản phẩm",
+          "Truy xuất nguồn và lô",
+          "Phân phối và phản hồi sản phẩm"
         ],
         "unani-medicine": [
           "Thông tin nhà cung cấp",
@@ -66536,7 +66550,7 @@
       "globalOperations": "Vận tải hàng hóa toàn cầu",
       "freightFocus": "Một mạng lưới cho nhiều loại hàng hóa",
       "pharmaFocus": "Từ nguồn nguyên liệu đến thành phẩm",
-      "coreDescription": "Khám phá quy trình tìm nguồn, công thức, sản xuất và quản lý tài liệu của bốn hệ thống y học.",
+      "coreDescription": "Khám phá quy trình tìm nguồn, hồ sơ sản phẩm, sản xuất và truy xuất cho các hệ thống y học và sức khỏe động vật.",
       "navigation": "Đường dẫn điều hướng",
       "industries": "Ngành nghề",
       "focusTitles": {
@@ -66544,6 +66558,7 @@
         "homeopathic-medicine": "Hồ sơ chính xác cho từng lần bào chế",
         "ayurvedic-medicine": "Từ nguồn thực vật đến sản phẩm",
         "unani-medicine": "Hồ sơ rõ ràng cho từng công thức",
+        "veterinary-animal-pharma": "Kết nối sức khỏe động vật từ nguồn đến cung ứng.",
         "rmg-textiles": "Lập kế hoạch theo thời hạn giao của người mua",
         "agro-frozen-food": "Theo dõi từng lần bàn giao trong chuỗi lạnh",
         "pharmaceuticals-healthcare": "Ưu tiên chứng từ hàng hóa",

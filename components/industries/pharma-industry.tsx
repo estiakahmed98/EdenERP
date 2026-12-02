@@ -1,4 +1,5 @@
 import IndustryStory from "./industry-story";
+import VeterinaryVisual from "./veterinary-visual";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { getLocaleAlternates } from "@/i18n/metadata";
@@ -30,11 +31,13 @@ export default async function PharmaIndustryPage({ slug }: { slug: PharmaIndustr
     "homeopathic-medicine": ["approved-sources", "master-formulas", "packaging-instructions", "distribution-genealogy"],
     "ayurvedic-medicine": ["approved-sources", "retained-samples", "batch-records", "complaints"],
     "unani-medicine": ["approved-sources", "master-formulas", "batch-records", "product-quality-review"],
+    "veterinary-animal-pharma": ["registrations", "approved-sources", "batch-records", "distribution-genealogy", "complaints"],
   } as const;
   return <IndustryStory design={slug}
     title={menu(`medicineSystems.${slug}`)}
     description={menu(`medicineSystemDescriptions.${slug}`)}
-    eyebrow={menu("coreMedicineSystems")}
+    eyebrow={slug === "veterinary-animal-pharma" ? design("veterinaryEyebrow") : menu("coreMedicineSystems")}
+    heroVisual={slug === "veterinary-animal-pharma" ? <VeterinaryVisual title={menu(`medicineSystems.${slug}`)} categories={design.raw("veterinaryAnimals") as string[]} caption={design("veterinaryCaption")} /> : undefined}
     parent={{title:menu("pharmaceutical"),href:"/industries/pharma"}}
     focusTitle={design("focusTitles."+slug)}
     focus={design.raw("focus."+slug) as string[]}

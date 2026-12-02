@@ -277,13 +277,15 @@
             "allopathic-pharmaceuticals": "Konvansiyonel İlaçlar",
             "homeopathic-medicine": "Homeopatik İlaçlar",
             "ayurvedic-medicine": "Ayurvedik İlaçlar",
-            "unani-medicine": "Unani İlaçları"
+            "unani-medicine": "Unani İlaçları",
+            "veterinary-animal-pharma": "Veterinerlik ve Hayvan İlaçları"
           },
           "medicineSystemDescriptions": {
             "allopathic-pharmaceuticals": "İlaç malzemelerini, ürün formüllerini, parti kayıtlarını ve kalite incelemelerini düzenleyin. Onaylı tedarikçileri, üretim belgelerini ve müşteri şikâyetlerini tek iş akışında birleştirin.",
             "homeopathic-medicine": "Homeopatik ürün kataloglarını, bileşen kaynaklarını, hazırlama kayıtlarını ve parti izlenebilirliğini yönetin. Tedarikçi belgelerini, ambalaj ayrıntılarını ve müşteri geri bildirimlerini birlikte tutun.",
             "ayurvedic-medicine": "Ayurvedik bileşen tedarikini, formül kayıtlarını, üretim partilerini ve ambalaj ayrıntılarını düzenleyin. Malzeme kayıtlarını kalite belgeleri ve müşteri geri bildirimleriyle ilişkilendirin.",
-            "unani-medicine": "Unani ham maddelerini, formül kayıtlarını, üretim partilerini ve bitmiş ürün belgelerini yönetin. Tedarikçi referanslarını, kalite incelemelerini ve müşteri şikâyetlerini ilişkilendirin."
+            "unani-medicine": "Unani ham maddelerini, formül kayıtlarını, üretim partilerini ve bitmiş ürün belgelerini yönetin. Tedarikçi referanslarını, kalite incelemelerini ve müşteri şikâyetlerini ilişkilendirin.",
+            "veterinary-animal-pharma": "Çiftlik hayvanları, evcil hayvanlar ve kümes hayvanları için veteriner ürün iş akışlarını keşfedin. Ürün referanslarını, onaylı kaynakları, üretim partilerini, dağıtımı ve geri bildirimleri ilişkilendirin."
           },
           "pharma": "İlaç",
           "pharmaceutical": "İlaç Endüstrisi"
@@ -63104,6 +63106,13 @@
       }
     },
     "industryDesign": {
+      "veterinaryEyebrow": "Hayvan sağlığı operasyonları",
+      "veterinaryAnimals": [
+        "Çiftlik hayvanları",
+        "Evcil hayvanlar",
+        "Kümes hayvanları"
+      ],
+      "veterinaryCaption": "Hayvan sağlığı iş akışlarında ürün kayıtları ve izlenebilirlik.",
 
       "focusLabel": "Operasyon odağı",
       "overview": "Operasyon özeti",
@@ -63123,6 +63132,11 @@
           "Bitkisel tedarik",
           "Saklanan numuneler",
           "Üretim geçmişi"
+        ],
+        "veterinary-animal-pharma": [
+          "Hayvan türü ve ürün referansları",
+          "Kaynak ve parti izlenebilirliği",
+          "Dağıtım ve ürün geri bildirimleri"
         ],
         "unani-medicine": [
           "Tedarikçi referansları",
@@ -63176,7 +63190,7 @@
       "globalOperations": "Küresel yük operasyonları",
       "freightFocus": "Tek ağ. Her yük türü.",
       "pharmaFocus": "Kaynaktan bitmiş ürüne",
-      "coreDescription": "Dört tıp sisteminin tedarik, formül, üretim ve belge yönetimi iş akışlarını keşfedin.",
+      "coreDescription": "Tıp sistemleri ve hayvan sağlığı için tedarik, ürün kayıtları, üretim ve izlenebilirlik iş akışlarını keşfedin.",
       "navigation": "Gezinti yolu",
       "industries": "Sektörler",
       "focusTitles": {
@@ -63184,6 +63198,7 @@
         "homeopathic-medicine": "Her hazırlıkta hassas kayıtlar",
         "ayurvedic-medicine": "Bitkisel kaynaktan ürüne",
         "unani-medicine": "Her formül için açık kayıt",
+        "veterinary-animal-pharma": "Hayvan sağlığını kaynaktan tedarike bağlayın.",
         "rmg-textiles": "Alıcının teslim süresine göre planlayın",
         "agro-frozen-food": "Soğuk zincirde her devri izleyin",
         "pharmaceuticals-healthcare": "Önce yük belgeleri",

@@ -277,13 +277,15 @@
             "allopathic-pharmaceuticals": "Allopathic Pharmaceuticals",
             "homeopathic-medicine": "Homeopathic Medicine",
             "ayurvedic-medicine": "Ayurvedic Medicine",
-            "unani-medicine": "Unani Medicine"
+            "unani-medicine": "Unani Medicine",
+            "veterinary-animal-pharma": "Veterinary & Animal Pharma"
           },
           "medicineSystemDescriptions": {
             "allopathic-pharmaceuticals": "Organize pharmaceutical materials, product formulas, batch records and quality reviews. Connect approved suppliers, production documentation and customer complaints in one workflow.",
             "homeopathic-medicine": "Manage homeopathic product catalogues, ingredient sources, preparation records and batch traceability. Keep supplier documents, packaging details and customer feedback together.",
             "ayurvedic-medicine": "Organize Ayurvedic ingredient sourcing, formulation records, production batches and packaging details. Connect material records with quality documentation and customer feedback.",
-            "unani-medicine": "Manage Unani raw materials, formulation records, production batches and finished-product documentation. Keep supplier references, quality reviews and customer complaints connected."
+            "unani-medicine": "Manage Unani raw materials, formulation records, production batches and finished-product documentation. Keep supplier references, quality reviews and customer complaints connected.",
+            "veterinary-animal-pharma": "Explore veterinary product workflows for livestock, companion animals and poultry. Connect product references, approved sources, production batches, distribution and feedback."
           },
           "pharma": "Pharma",
           "pharmaceutical": "Pharmaceutical"
@@ -66411,6 +66413,13 @@
       }
     },
     "industryDesign": {
+      "veterinaryEyebrow": "Animal health operations",
+      "veterinaryAnimals": [
+        "Livestock",
+        "Companion animals",
+        "Poultry"
+      ],
+      "veterinaryCaption": "Product records and traceability across animal health workflows.",
 
       "focusLabel": "Operating focus",
       "overview": "Operations overview",
@@ -66430,6 +66439,11 @@
           "Botanical sourcing",
           "Retained samples",
           "Production history"
+        ],
+        "veterinary-animal-pharma": [
+          "Species & product references",
+          "Source & batch traceability",
+          "Distribution & product feedback"
         ],
         "unani-medicine": [
           "Supplier references",
@@ -66483,7 +66497,7 @@
       "globalOperations": "Global freight operations",
       "freightFocus": "One network. Every cargo type.",
       "pharmaFocus": "From source to finished product.",
-      "coreDescription": "Explore four medicine systems through their sourcing, formulation, production and documentation workflows.",
+      "coreDescription": "Explore medicine systems and animal health workflows through sourcing, product records, production and traceability.",
       "navigation": "Breadcrumb",
       "industries": "Industries",
       "focusTitles": {
@@ -66491,6 +66505,7 @@
         "homeopathic-medicine": "Precision through every preparation",
         "ayurvedic-medicine": "From botanical source to product",
         "unani-medicine": "A clear record for every formulation",
+        "veterinary-animal-pharma": "Animal health, connected from source to supply.",
         "rmg-textiles": "Built around the buyer's delivery window",
         "agro-frozen-food": "Keep every handover in the cold chain",
         "pharmaceuticals-healthcare": "Cargo documentation comes first",

@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { Activity, Boxes, Check, ClipboardCheck, Factory, FlaskConical, Leaf, Package, Route, ShieldCheck, Ship, Snowflake, Truck, Waves, Zap } from "lucide-react";
+import { Activity, Boxes, Check, ClipboardCheck, Factory, FlaskConical, Leaf, Package, PawPrint, Route, ShieldCheck, Ship, Snowflake, Truck, Waves, Zap } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import LiveDemoButton from "@/components/live-demo-button";
 import { Link } from "@/i18n/navigation";
@@ -12,6 +12,7 @@ export const storyDesigns = {
   "homeopathic-medicine": { hero: "precision", focus: "sequence", flow: "ledger", icon: Activity },
   "ayurvedic-medicine": { hero: "botanical", focus: "garden", flow: "columns", icon: Leaf },
   "unani-medicine": { hero: "apothecary", focus: "archive", flow: "ribbon", icon: Waves },
+  "veterinary-animal-pharma": { hero: "veterinary", focus: "animalcare", flow: "columns", icon: PawPrint },
   "freight-overview": { hero: "network", focus: "atlas", flow: "timeline", icon: Ship },
   "rmg-textiles": { hero: "editorial", focus: "schedule", flow: "ribbon", icon: Package },
   "agro-frozen-food": { hero: "coldchain", focus: "coldchain", flow: "timeline", icon: Snowflake },
@@ -37,11 +38,12 @@ type Props = {
   relatedTitle: string;
   related: StoryLink[];
   children?: ReactNode;
+  heroVisual?: ReactNode;
 };
 
 export default async function IndustryStory(props: Props) {
   const t = await getTranslations("pages.industryDesign");
-  const { design, title, description, eyebrow, parent, focusTitle, focus, workflowTitle, workflows, relatedTitle, related, children } = props;
+  const { design, title, description, eyebrow, parent, focusTitle, focus, workflowTitle, workflows, relatedTitle, related, children, heroVisual } = props;
   const layout = storyDesigns[design];
   const Icon = layout.icon;
   const focusReferences: Partial<Record<StoryDesign, string[]>> = {
@@ -49,6 +51,7 @@ export default async function IndustryStory(props: Props) {
     "homeopathic-medicine": ["approved-sources", "master-formulas", "packaging-instructions"],
     "ayurvedic-medicine": ["approved-sources", "retained-samples", "batch-records"],
     "unani-medicine": ["approved-sources", "master-formulas", "product-quality-review"],
+    "veterinary-animal-pharma": ["registrations", "distribution-genealogy", "complaints"],
     "rmg-textiles": ["sales-contracts", "export-shipments", "bd-export-papers"],
     "infrastructure-heavy-machinery": ["export-shipments", "sales-contracts", "tt-remittances"],
     "agro-frozen-food": ["export-shipments", "bd-export-papers", "sales-contracts"],
@@ -75,14 +78,14 @@ export default async function IndustryStory(props: Props) {
               <p className={css.lead}>{description}</p>
               <div className={css.actions}><LiveDemoButton /><a href="#operating-focus">{t("explore")}</a></div>
             </div>
-            <div className={css.visual} aria-label={t("overview")}>
+            {heroVisual ?? <div className={css.visual} aria-label={t("overview")}>
               <div className={css.visualTop}><Icon size={25} strokeWidth={1.5} /><span>{t("overview")}</span></div>
               <div className={css.visualBody}>
                 <div className={css.emblem}><Icon size={76} strokeWidth={1} aria-hidden="true" /></div>
                 <ul className={css.visualNodes}>{focus.slice(0, 3).map((item) => <li key={item}><Check size={16} aria-hidden="true" /><span>{item}</span></li>)}</ul>
               </div>
               <div className={css.visualBottom}><span>{eyebrow}</span><ClipboardCheck size={19} aria-hidden="true" /></div>
-            </div>
+            </div>}
           </div>
         </div>
       </header>

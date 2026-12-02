@@ -277,13 +277,15 @@
             "allopathic-pharmaceuticals": "現代医薬品",
             "homeopathic-medicine": "ホメオパシー医薬品",
             "ayurvedic-medicine": "アーユルヴェーダ医薬品",
-            "unani-medicine": "ユナニ医薬品"
+            "unani-medicine": "ユナニ医薬品",
+            "veterinary-animal-pharma": "動物用医薬品・獣医薬"
           },
           "medicineSystemDescriptions": {
             "allopathic-pharmaceuticals": "医薬原料、製品処方、バッチ記録、品質レビューを管理します。承認済み仕入先、製造書類、顧客の苦情を一つの業務フローでつなぎます。",
             "homeopathic-medicine": "ホメオパシー製品カタログ、原料供給元、調製記録、バッチの追跡情報を管理します。仕入先書類、包装情報、顧客の意見をまとめて保管します。",
             "ayurvedic-medicine": "アーユルヴェーダ原料の調達、処方記録、製造バッチ、包装情報を整理します。原料記録を品質書類や顧客の意見に関連付けます。",
-            "unani-medicine": "ユナニの原料、処方記録、製造バッチ、完成品書類を管理します。仕入先参照情報、品質レビュー、顧客の苦情を関連付けます。"
+            "unani-medicine": "ユナニの原料、処方記録、製造バッチ、完成品書類を管理します。仕入先参照情報、品質レビュー、顧客の苦情を関連付けます。",
+            "veterinary-animal-pharma": "家畜、伴侶動物、家禽向けの動物用医薬品業務をご覧ください。製品参照情報、承認済み供給元、製造バッチ、流通、フィードバックを関連付けます。"
           },
           "pharma": "医薬品",
           "pharmaceutical": "製薬業"
@@ -66059,6 +66061,13 @@
       }
     },
     "industryDesign": {
+      "veterinaryEyebrow": "動物の健康を支える業務",
+      "veterinaryAnimals": [
+        "家畜",
+        "伴侶動物",
+        "家禽"
+      ],
+      "veterinaryCaption": "動物の健康に関わる業務の製品記録とトレーサビリティ。",
       "focusLabel": "業務の重点",
       "overview": "業務の概要",
       "explore": "業務フローを見る",
@@ -66077,6 +66086,11 @@
           "植物原料調達",
           "保管サンプル",
           "製造履歴"
+        ],
+        "veterinary-animal-pharma": [
+          "動物種と製品参照情報",
+          "供給元とバッチの追跡",
+          "流通と製品フィードバック"
         ],
         "unani-medicine": [
           "仕入先参照情報",
@@ -66130,7 +66144,7 @@
       "globalOperations": "世界をつなぐ貨物輸送",
       "freightFocus": "一つのネットワークで多様な貨物に対応",
       "pharmaFocus": "原料供給元から完成品まで",
-      "coreDescription": "四つの医薬体系の調達、処方、製造、書類管理の業務フローをご覧ください。",
+      "coreDescription": "医薬体系と動物の健康に関わる調達、製品記録、製造、追跡の業務フローをご覧ください。",
       "navigation": "パンくずナビゲーション",
       "industries": "業種",
       "focusTitles": {
@@ -66138,6 +66152,7 @@
         "homeopathic-medicine": "調製の各段階を正確に記録",
         "ayurvedic-medicine": "植物原料から製品まで",
         "unani-medicine": "処方ごとの明確な記録",
+        "veterinary-animal-pharma": "供給元から流通まで、動物の健康を支える情報を連携。",
         "rmg-textiles": "買主の納期にあわせた輸出計画",
         "agro-frozen-food": "コールドチェーンの各引き渡しを確認",
         "pharmaceuticals-healthcare": "貨物書類を優先して管理",

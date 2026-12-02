@@ -278,13 +278,15 @@
             "allopathic-pharmaceuticals": "现代医药",
             "homeopathic-medicine": "顺势疗法药品",
             "ayurvedic-medicine": "阿育吠陀药品",
-            "unani-medicine": "尤纳尼药品"
+            "unani-medicine": "尤纳尼药品",
+            "veterinary-animal-pharma": "兽药与动物制药"
           },
           "medicineSystemDescriptions": {
             "allopathic-pharmaceuticals": "整理药品原料、产品配方、批次记录和质量审核。在同一流程中关联获批供应商、生产文件和客户投诉。",
             "homeopathic-medicine": "管理顺势疗法产品目录、原料来源、制备记录和批次追溯。集中保存供应商文件、包装信息和客户反馈。",
             "ayurvedic-medicine": "整理阿育吠陀原料采购、配方记录、生产批次和包装信息。将原料记录与质量文件和客户反馈关联。",
-            "unani-medicine": "管理尤纳尼原料、配方记录、生产批次和成品文件。关联供应商参考信息、质量审核和客户投诉。"
+            "unani-medicine": "管理尤纳尼原料、配方记录、生产批次和成品文件。关联供应商参考信息、质量审核和客户投诉。",
+            "veterinary-animal-pharma": "探索面向家畜、伴侣动物和家禽的兽药产品流程。关联产品信息、获批来源、生产批次、分销和反馈。"
           },
           "pharma": "制药",
           "pharmaceutical": "制药行业"
@@ -67616,6 +67618,13 @@
       }
     },
   "industryDesign": {
+    "veterinaryEyebrow": "动物健康运营",
+    "veterinaryAnimals": [
+      "家畜",
+      "伴侣动物",
+      "家禽"
+    ],
+    "veterinaryCaption": "动物健康流程中的产品记录与可追溯性。",
     "focusLabel": "运营重点",
     "overview": "运营概览",
     "explore": "探索工作流程",
@@ -67634,6 +67643,11 @@
         "植物原料采购",
         "留样",
         "生产历史"
+      ],
+      "veterinary-animal-pharma": [
+        "动物种类与产品信息",
+        "来源与批次追溯",
+        "分销与产品反馈"
       ],
       "unani-medicine": [
         "供应商参考信息",
@@ -67687,7 +67701,7 @@
     "globalOperations": "全球货运运营",
     "freightFocus": "一个网络，覆盖多种货物",
     "pharmaFocus": "从原料来源到成品",
-    "coreDescription": "探索四种医药体系的采购、配方、生产和文件管理流程。",
+    "coreDescription": "探索不同医药体系及动物健康业务的采购、产品记录、生产和追溯流程。",
     "navigation": "面包屑导航",
     "industries": "行业",
     "focusTitles": {
@@ -67695,6 +67709,7 @@
       "homeopathic-medicine": "每次制备的精确记录",
       "ayurvedic-medicine": "从植物原料到产品",
       "unani-medicine": "每个配方都有清晰记录",
+      "veterinary-animal-pharma": "从原料来源到供应，连接动物健康业务。",
       "rmg-textiles": "围绕买方交货时间安排出口",
       "agro-frozen-food": "关注冷链的每次交接",
       "pharmaceuticals-healthcare": "货物文件优先",
