@@ -9,6 +9,7 @@ import {
   Building2,
   Factory,
   FlaskConical,
+  Ship,
   Network,
   ShoppingBasket,
   Globe2,
@@ -39,6 +40,7 @@ const icons: Record<string, LucideIcon> = {
   health: HeartPulse,
   consulting: BriefcaseBusiness,
   pharma: FlaskConical,
+  freightForwarding: Ship,
   others: Globe2,
 };
 

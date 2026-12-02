@@ -261,6 +261,7 @@
           "healthDiagnosticCenter": "Trung tâm chẩn đoán",
           "healthMedicalCollege": "Trường đại học y",
           "healthPharmacy": "Nhà thuốc",
+          "freightForwarding": "Giao nhận vận tải",
           "pharma": "D??c ph?m",
           "pharmaceutical": "Ng?nh d??c ph?m"
         },
@@ -63997,6 +63998,7 @@
         "consulting": "Khám phá hồ sơ khách hàng, cung cấp dịch vụ, lập hóa đơn và báo cáo cho đội ngũ chuyên môn.",
         "others": "Khám phá quy trình của thương mại điện tử, NGO và đơn vị truyền hình.",
         "health": "Khám phá cách bệnh viện, phòng khám và trường y quản lý số thứ tự khám, nhập viện, kết quả xét nghiệm, hồ sơ học tập và tồn kho nhà thuốc.",
+        "freightForwarding": "Kết nối hợp đồng xuất khẩu, thư tín dụng, chuyển tiền, lô hàng và chứng từ xuất khẩu Bangladesh trong một quy trình.",
         "pharma": "Kh?m ph? c? s? s?n xu?t, ??nh gi? ch?t l??ng, truy xu?t ngu?n g?c v? quy tr?nh th??ng m?i trong ng?nh d??c ph?m."
       }
     },
@@ -66437,6 +66439,21 @@
           "title": "Cùng chúng tôi thiết lập quầy thuốc của bạn",
           "body": "Chúng tôi sẽ trình bày thanh toán, quản lý lô và cảnh báo đặt hàng với một số loại thuốc của bạn."
         }
+      }
+    },
+    "freightForwarding": {
+      "title": "Giao nhận vận tải",
+      "description": "Kết nối hợp đồng xuất khẩu, thư tín dụng, chuyển tiền, lô hàng và chứng từ xuất khẩu Bangladesh trong một quy trình.",
+      "groups": {
+        "finance": "Tài trợ thương mại",
+        "shipping": "Lô hàng và chứng từ"
+      },
+      "features": {
+        "salesContracts": "Theo dõi thỏa thuận với người mua, đơn mua hàng, giá trị hợp đồng và ngày giao hàng trước khi sắp xếp lô hàng xuất khẩu.",
+        "lettersOfCredit": "Xem xét ngân hàng, giá trị, ngày hết hạn và yêu cầu chứng từ của thư tín dụng liên kết với hợp đồng bán hàng.",
+        "ttRemittances": "Theo dõi chuyển tiền điện đến, mã tham chiếu ngân hàng và phân bổ tiền vào hợp đồng xuất khẩu.",
+        "exportShipments": "Phối hợp đặt chỗ xuất khẩu, container, cảng và các mốc vận chuyển theo hợp đồng liên quan.",
+        "bdExportPapers": "Sắp xếp hồ sơ xuất khẩu Bangladesh và danh sách kiểm tra chứng từ cùng mã tham chiếu lô hàng và ngân hàng."
       }
     },
     "pharmaApp": {

@@ -261,6 +261,7 @@
           "healthDiagnosticCenter": "Tanı Merkezi",
           "healthMedicalCollege": "Tıp Fakültesi",
           "healthPharmacy": "Eczane",
+          "freightForwarding": "Yük Taşımacılığı Organizasyonu",
           "pharma": "?la?",
           "pharmaceutical": "?la? End?strisi"
         },
@@ -60661,6 +60662,7 @@
         "consulting": "Profesyonel ekipler için müşteri kayıtlarını, hizmet sunumunu, faturalamayı ve raporlamayı inceleyin.",
         "others": "E-ticaret, STK ve yayıncılık işletmelerinin iş akışlarını inceleyin.",
         "health": "Hastane, klinik ve tıp fakültelerinde hasta sıraları, yatışlar, laboratuvar raporları, öğrenci kayıtları ve eczane stoklarının nasıl yönetildiğini keşfedin.",
+        "freightForwarding": "İhracat sözleşmelerini, akreditifleri, havaleleri, sevkiyatları ve Bangladeş ihracat belgelerini tek iş akışında birleştirin.",
         "pharma": "?la? operasyonlar?nda ?retim tesislerini, kalite incelemelerini, izlenebilirli?i ve ticari i? ak??lar?n? ke?fedin."
       }
     },
@@ -63076,6 +63078,21 @@
           "title": "Eczane tezgâhınızı birlikte kuralım",
           "body": "Kendi ilaçlarınızdan bir örnekle faturalama, parti takibi ve sipariş uyarılarını gösterelim."
         }
+      }
+    },
+    "freightForwarding": {
+      "title": "Yük Taşımacılığı Organizasyonu",
+      "description": "İhracat sözleşmelerini, akreditifleri, havaleleri, sevkiyatları ve Bangladeş ihracat belgelerini tek iş akışında birleştirin.",
+      "groups": {
+        "finance": "Dış Ticaret Finansmanı",
+        "shipping": "Sevkiyatlar ve Belgeler"
+      },
+      "features": {
+        "salesContracts": "İhracat sevkiyatlarını düzenlemeden önce alıcı anlaşmalarını, siparişleri, sözleşme tutarlarını ve teslim tarihlerini takip edin.",
+        "lettersOfCredit": "Satış sözleşmelerine bağlı akreditiflerin banka, tutar, vade ve belge gerekliliklerini inceleyin.",
+        "ttRemittances": "Gelen banka havalelerini, banka referanslarını ve ihracat sözleşmelerine yapılan tahsisleri takip edin.",
+        "exportShipments": "İhracat rezervasyonlarını, konteynerleri, limanları ve sevkiyat aşamalarını ilgili sözleşmeyle birlikte koordine edin.",
+        "bdExportPapers": "Bangladeş ihracat evraklarını ve belge kontrol listelerini sevkiyat ve banka referanslarıyla birlikte düzenleyin."
       }
     },
     "pharmaApp": {

@@ -262,6 +262,7 @@
           "healthDiagnosticCenter": "诊断中心",
           "healthMedicalCollege": "医学院",
           "healthPharmacy": "药店",
+          "freightForwarding": "货运代理",
           "pharma": "??",
           "pharmaceutical": "????"
         },
@@ -64843,6 +64844,7 @@
     "consulting": "探索专业团队的客户档案、服务交付、账单和报表。",
     "others": "探索电商、NGO与广播电视业务的工作流程。",
     "health": "了解医院、诊所和医学院如何管理患者排号、住院、检验报告、学籍档案和药店库存。",
+    "freightForwarding": "在统一流程中衔接出口合同、信用证、汇款、装运和孟加拉国出口单据。",
     "pharma": "????????????????????????????"
   }
 },
@@ -67590,6 +67592,21 @@
         }
       }
     },
+  "freightForwarding": {
+    "title": "货运代理",
+    "description": "在统一流程中衔接出口合同、信用证、汇款、装运和孟加拉国出口单据。",
+    "groups": {
+      "finance": "贸易融资",
+      "shipping": "装运与单据"
+    },
+    "features": {
+      "salesContracts": "安排出口装运前，跟踪买方协议、采购订单、合同金额和交货日期。",
+      "lettersOfCredit": "查看与销售合同关联的信用证银行、金额、有效期和单据要求。",
+      "ttRemittances": "跟踪收到的电汇、银行参考编号及其在出口合同中的分配。",
+      "exportShipments": "结合相关合同协调出口订舱、集装箱、港口和装运节点。",
+      "bdExportPapers": "结合装运和银行参考信息，整理孟加拉国出口文件及单据清单。"
+    }
+  },
   "pharmaApp": {
     "group": {
       "manufacturing": "生产与法规事务",

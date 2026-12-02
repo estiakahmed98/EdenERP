@@ -261,6 +261,7 @@
           "healthDiagnosticCenter": "Diagnostic Center",
           "healthMedicalCollege": "Medical College",
           "healthPharmacy": "Pharmacy",
+          "freightForwarding": "Freight Forwarding",
           "pharma": "Pharma",
           "pharmaceutical": "Pharmaceutical"
         },
@@ -63888,6 +63889,7 @@
         "consulting": "Explore client records, service delivery, billing and reporting for professional teams.",
         "others": "Explore the workflows behind e-commerce, NGOs and broadcasting.",
         "health": "Explore patient serials, admissions, lab reports, academic records and pharmacy stock across hospitals, clinics and colleges.",
+        "freightForwarding": "Connect export contracts, letters of credit, remittances, shipments and Bangladesh export documents in one workflow.",
         "pharma": "Explore production sites, quality reviews, traceability and commercial workflows across pharmaceutical operations."
       }
     },
@@ -66383,6 +66385,21 @@
           "title": "Set up your pharmacy counter with us",
           "body": "We will show billing, batches and reorder alerts with a sample of your medicines."
         }
+      }
+    },
+    "freightForwarding": {
+      "title": "Freight Forwarding",
+      "description": "Connect export contracts, letters of credit, remittances, shipments and Bangladesh export documents in one workflow.",
+      "groups": {
+        "finance": "Trade Finance",
+        "shipping": "Shipments & Documents"
+      },
+      "features": {
+        "salesContracts": "Track buyer agreements, purchase orders, contract values and delivery dates before arranging export shipments.",
+        "lettersOfCredit": "Review bank, value, expiry and document requirements for letters of credit linked to sales contracts.",
+        "ttRemittances": "Follow incoming telegraphic transfers, bank references and allocations against export contracts.",
+        "exportShipments": "Coordinate export bookings, containers, ports and shipping milestones alongside the related contract.",
+        "bdExportPapers": "Organize Bangladesh export paperwork and document checklists alongside shipment and banking references."
       }
     },
     "pharmaApp": {

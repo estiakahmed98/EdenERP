@@ -196,6 +196,12 @@ export const industriesMegaMenu: MegaMenuColumn[] = [
     links: [{ labelKey: "menu.industries.pharmaceutical", href: "/industries/pharma" }],
   },
   {
+    titleKey: "menu.industries.freightForwarding",
+    accentClass: "text-sky-600",
+    underlineClass: "bg-border",
+    links: [{ labelKey: "menu.industries.freightForwarding", href: "/industries/freight-forwarding" }],
+  },
+  {
     titleKey: "menu.industries.education",
     accentClass: "text-emerald-600",
     underlineClass: "bg-border",
