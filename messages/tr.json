@@ -261,9 +261,32 @@
           "healthDiagnosticCenter": "Tanı Merkezi",
           "healthMedicalCollege": "Tıp Fakültesi",
           "healthPharmacy": "Eczane",
+          "freightSectors": {
+            "rmg-textiles": "Hazır Giyim ve Tekstil",
+            "agro-frozen-food": "Tarım, Dondurulmuş Gıda ve Bozulabilir Ürünler",
+            "pharmaceuticals-healthcare": "İlaç ve Sağlık",
+            "leather-footwear": "Deri ve Ayakkabı",
+            "infrastructure-heavy-machinery": "Altyapı, Enerji ve Ağır Makine",
+            "electronics-auto-fmcg": "Elektronik, Otomotiv ve Hızlı Tüketim Ürünleri",
+            "ecommerce-cross-border": "E-ticaret ve Sınır Ötesi Ticaret",
+            "chemicals-dangerous-goods": "Kimyasallar ve Tehlikeli Maddeler"
+          },
           "freightForwarding": "Yük Taşımacılığı Organizasyonu",
-          "pharma": "?la?",
-          "pharmaceutical": "?la? End?strisi"
+          "coreMedicineSystems": "Temel Tıp Sistemleri",
+          "medicineSystems": {
+            "allopathic-pharmaceuticals": "Konvansiyonel İlaçlar",
+            "homeopathic-medicine": "Homeopatik İlaçlar",
+            "ayurvedic-medicine": "Ayurvedik İlaçlar",
+            "unani-medicine": "Unani İlaçları"
+          },
+          "medicineSystemDescriptions": {
+            "allopathic-pharmaceuticals": "İlaç malzemelerini, ürün formüllerini, parti kayıtlarını ve kalite incelemelerini düzenleyin. Onaylı tedarikçileri, üretim belgelerini ve müşteri şikâyetlerini tek iş akışında birleştirin.",
+            "homeopathic-medicine": "Homeopatik ürün kataloglarını, bileşen kaynaklarını, hazırlama kayıtlarını ve parti izlenebilirliğini yönetin. Tedarikçi belgelerini, ambalaj ayrıntılarını ve müşteri geri bildirimlerini birlikte tutun.",
+            "ayurvedic-medicine": "Ayurvedik bileşen tedarikini, formül kayıtlarını, üretim partilerini ve ambalaj ayrıntılarını düzenleyin. Malzeme kayıtlarını kalite belgeleri ve müşteri geri bildirimleriyle ilişkilendirin.",
+            "unani-medicine": "Unani ham maddelerini, formül kayıtlarını, üretim partilerini ve bitmiş ürün belgelerini yönetin. Tedarikçi referanslarını, kalite incelemelerini ve müşteri şikâyetlerini ilişkilendirin."
+          },
+          "pharma": "İlaç",
+          "pharmaceutical": "İlaç Endüstrisi"
         },
 
         "community": {
@@ -60663,7 +60686,7 @@
         "others": "E-ticaret, STK ve yayıncılık işletmelerinin iş akışlarını inceleyin.",
         "health": "Hastane, klinik ve tıp fakültelerinde hasta sıraları, yatışlar, laboratuvar raporları, öğrenci kayıtları ve eczane stoklarının nasıl yönetildiğini keşfedin.",
         "freightForwarding": "İhracat sözleşmelerini, akreditifleri, havaleleri, sevkiyatları ve Bangladeş ihracat belgelerini tek iş akışında birleştirin.",
-        "pharma": "?la? operasyonlar?nda ?retim tesislerini, kalite incelemelerini, izlenebilirli?i ve ticari i? ak??lar?n? ke?fedin."
+        "pharma": "İlaç üretimi, kalite yönetimi, parti izlenebilirliği ve ticari iş akışlarını keşfedin."
       }
     },
     "medicalCollegeApp": {
@@ -63080,6 +63103,112 @@
         }
       }
     },
+    "industryDesign": {
+
+      "focusLabel": "Operasyon odağı",
+      "overview": "Operasyon özeti",
+      "explore": "İş akışını keşfedin",
+      "focus": {
+        "allopathic-pharmaceuticals": [
+          "Malzeme özellikleri",
+          "Formül sürümleri",
+          "Parti serbest bırakma"
+        ],
+        "homeopathic-medicine": [
+          "Bileşen kaynağı",
+          "Hazırlama kayıtları",
+          "Ambalaj izlenebilirliği"
+        ],
+        "ayurvedic-medicine": [
+          "Bitkisel tedarik",
+          "Saklanan numuneler",
+          "Üretim geçmişi"
+        ],
+        "unani-medicine": [
+          "Tedarikçi referansları",
+          "Formül sicili",
+          "Ürün incelemesi"
+        ],
+        "rmg-textiles": [
+          "Alıcı siparişleri",
+          "Sevkiyat süreleri",
+          "Paketleme ayrıntıları"
+        ],
+        "agro-frozen-food": [
+          "Sıcaklık gereksinimleri",
+          "Elleçleme talimatları",
+          "Teslim süreleri"
+        ],
+        "pharmaceuticals-healthcare": [
+          "Parti referansları",
+          "Elleçleme belgeleri",
+          "Sevkiyat aşamaları"
+        ],
+        "leather-footwear": [
+          "Model referansları",
+          "Koli adetleri",
+          "Teslim takvimleri"
+        ],
+        "infrastructure-heavy-machinery": [
+          "Ölçüler ve ağırlık",
+          "Kaldırma gereksinimleri",
+          "Proje aşamaları"
+        ],
+        "electronics-auto-fmcg": [
+          "Ürün referansları",
+          "Paketleme düzeni",
+          "Ödeme kayıtları"
+        ],
+        "ecommerce-cross-border": [
+          "Paket referansları",
+          "Ticari faturalar",
+          "Birleştirilmiş sevkiyatlar"
+        ],
+        "chemicals-dangerous-goods": [
+          "Güvenlik bilgi formları",
+          "Yük sınıflandırması",
+          "Ambalaj talimatları"
+        ]
+      },
+      "connected": "Destekleyici kayıtlarla bağlantılı",
+      "workflow": "Bağlantılı iş akışı",
+      "nextStep": "Sonraki iş akışınızı planlayın",
+      "globalOperations": "Küresel yük operasyonları",
+      "freightFocus": "Tek ağ. Her yük türü.",
+      "pharmaFocus": "Kaynaktan bitmiş ürüne",
+      "coreDescription": "Dört tıp sisteminin tedarik, formül, üretim ve belge yönetimi iş akışlarını keşfedin.",
+      "navigation": "Gezinti yolu",
+      "industries": "Sektörler",
+      "focusTitles": {
+        "allopathic-pharmaceuticals": "Her parti için kontrollü süreç",
+        "homeopathic-medicine": "Her hazırlıkta hassas kayıtlar",
+        "ayurvedic-medicine": "Bitkisel kaynaktan ürüne",
+        "unani-medicine": "Her formül için açık kayıt",
+        "rmg-textiles": "Alıcının teslim süresine göre planlayın",
+        "agro-frozen-food": "Soğuk zincirde her devri izleyin",
+        "pharmaceuticals-healthcare": "Önce yük belgeleri",
+        "leather-footwear": "Koleksiyondan ihracata hazır yüke",
+        "infrastructure-heavy-machinery": "Yolculuktan önce yükü planlayın",
+        "electronics-auto-fmcg": "Çok ürünlü tedarik zincirini koordine edin",
+        "ecommerce-cross-border": "Sınırlar boyunca bağlantılı süreç",
+        "chemicals-dangerous-goods": "Yük gereksinimlerini görünür kılın"
+      },
+      "overviewPharma": [
+        "Üretim ve mevzuat",
+        "Kalite ve uyum",
+        "Ticari faaliyetler ve saha operasyonları"
+      ],
+      "overviewFreight": [
+        "Dış Ticaret Finansmanı",
+        "Sevkiyatlar ve Belgeler",
+        "Sektörel Çözümler"
+      ],
+      "overviewCore": [
+        "Onaylı Kaynaklar",
+        "Ana Formüller",
+        "Parti Kayıtları"
+      ]
+    },
     "freightForwarding": {
       "title": "Yük Taşımacılığı Organizasyonu",
       "description": "İhracat sözleşmelerini, akreditifleri, havaleleri, sevkiyatları ve Bangladeş ihracat belgelerini tek iş akışında birleştirin.",
@@ -63093,6 +63222,42 @@
         "ttRemittances": "Gelen banka havalelerini, banka referanslarını ve ihracat sözleşmelerine yapılan tahsisleri takip edin.",
         "exportShipments": "İhracat rezervasyonlarını, konteynerleri, limanları ve sevkiyat aşamalarını ilgili sözleşmeyle birlikte koordine edin.",
         "bdExportPapers": "Bangladeş ihracat evraklarını ve belge kontrol listelerini sevkiyat ve banka referanslarıyla birlikte düzenleyin."
+      },
+      "sectorsTitle": "Sektörel Çözümler",
+      "workflowsTitle": "Bağlantılı Dış Ticaret Finansmanı İş Akışları",
+      "sectors": {
+        "rmg-textiles": {
+          "title": "Hazır Giyim ve Tekstil",
+          "description": "Hazır giyim ve tekstil ihracatını alıcı siparişleri, sevkiyat süreleri ve paketleme ayrıntılarıyla koordine edin. Satış sözleşmelerini, banka belgelerini ve sevkiyat referanslarını bir arada tutun."
+        },
+        "agro-frozen-food": {
+          "title": "Tarım, Dondurulmuş Gıda ve Bozulabilir Ürünler",
+          "description": "Tarım ürünleri, dondurulmuş gıda ve bozulabilir ürün sevkiyatlarını sıcaklık gereksinimleri, elleçleme talimatları ve teslim süreleriyle planlayın. Ürün sertifikalarını ve ihracat evraklarını sevkiyat kaydında tutun."
+        },
+        "pharmaceuticals-healthcare": {
+          "title": "İlaç ve Sağlık",
+          "description": "İlaç ve sağlık yüklerini parti referansları, sıcaklık gereksinimleri ve elleçleme belgeleriyle düzenleyin. Sevkiyat aşamalarını ticari kayıtlar ve banka kayıtlarıyla ilişkilendirin."
+        },
+        "leather-footwear": {
+          "title": "Deri ve Ayakkabı",
+          "description": "Deri ve ayakkabı ihracatını alıcı siparişleri, model referansları, koli adetleri ve teslim takvimleriyle koordine edin. Sözleşme tutarlarını, paketleme belgelerini ve sevkiyat referanslarını birlikte tutun."
+        },
+        "infrastructure-heavy-machinery": {
+          "title": "Altyapı, Enerji ve Ağır Makine",
+          "description": "Altyapı, enerji ve ağır makine proje yüklerini ölçüler, ağırlıklar, kaldırma gereksinimleri ve teslim aşamalarıyla planlayın. Yük belgelerini sözleşmeler ve ödeme referanslarıyla ilişkilendirin."
+        },
+        "electronics-auto-fmcg": {
+          "title": "Elektronik, Otomotiv ve Hızlı Tüketim Ürünleri",
+          "description": "Elektronik, otomotiv parçaları ve hızlı tüketim ürünleri sevkiyatlarını ürün referansları, paketleme ayrıntıları ve teslim takvimleriyle koordine edin. İlgili sözleşmeleri, ihracat belgelerini ve ödeme kayıtlarını takip edin."
+        },
+        "ecommerce-cross-border": {
+          "title": "E-ticaret ve Sınır Ötesi Ticaret",
+          "description": "Sınır ötesi siparişleri paket referansları, ticari faturalar ve teslim aşamalarıyla düzenleyin. Birleştirilmiş sevkiyatları ve ihracat evraklarını ilgili satış ve ödeme kayıtlarıyla ilişkilendirin."
+        },
+        "chemicals-dangerous-goods": {
+          "title": "Kimyasallar ve Tehlikeli Maddeler",
+          "description": "Kimyasal ve tehlikeli madde sevkiyatlarını güvenlik bilgi formları, sınıflandırma ayrıntıları ve ambalaj talimatlarıyla düzenleyin. Elleçleme gereksinimlerini, destekleyici belgeleri ve sevkiyat referanslarını incelemeye hazır tutun."
+        }
       }
     },
     "pharmaApp": {

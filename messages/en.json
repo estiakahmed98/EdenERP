@@ -261,7 +261,30 @@
           "healthDiagnosticCenter": "Diagnostic Center",
           "healthMedicalCollege": "Medical College",
           "healthPharmacy": "Pharmacy",
+          "freightSectors": {
+            "rmg-textiles": "RMG & Textiles",
+            "agro-frozen-food": "Agro, Frozen Food & Perishables",
+            "pharmaceuticals-healthcare": "Pharmaceuticals & Healthcare",
+            "leather-footwear": "Leather & Footwear",
+            "infrastructure-heavy-machinery": "Infrastructure, Power & Heavy Machinery",
+            "electronics-auto-fmcg": "Electronics, Auto & FMCG",
+            "ecommerce-cross-border": "E-commerce & Cross-Border Trade",
+            "chemicals-dangerous-goods": "Chemicals & Dangerous Goods"
+          },
           "freightForwarding": "Freight Forwarding",
+          "coreMedicineSystems": "Core Medicine Systems",
+          "medicineSystems": {
+            "allopathic-pharmaceuticals": "Allopathic Pharmaceuticals",
+            "homeopathic-medicine": "Homeopathic Medicine",
+            "ayurvedic-medicine": "Ayurvedic Medicine",
+            "unani-medicine": "Unani Medicine"
+          },
+          "medicineSystemDescriptions": {
+            "allopathic-pharmaceuticals": "Organize pharmaceutical materials, product formulas, batch records and quality reviews. Connect approved suppliers, production documentation and customer complaints in one workflow.",
+            "homeopathic-medicine": "Manage homeopathic product catalogues, ingredient sources, preparation records and batch traceability. Keep supplier documents, packaging details and customer feedback together.",
+            "ayurvedic-medicine": "Organize Ayurvedic ingredient sourcing, formulation records, production batches and packaging details. Connect material records with quality documentation and customer feedback.",
+            "unani-medicine": "Manage Unani raw materials, formulation records, production batches and finished-product documentation. Keep supplier references, quality reviews and customer complaints connected."
+          },
           "pharma": "Pharma",
           "pharmaceutical": "Pharmaceutical"
         },
@@ -66387,6 +66410,112 @@
         }
       }
     },
+    "industryDesign": {
+
+      "focusLabel": "Operating focus",
+      "overview": "Operations overview",
+      "explore": "Explore the workflow",
+      "focus": {
+        "allopathic-pharmaceuticals": [
+          "Material specifications",
+          "Formula versions",
+          "Batch release"
+        ],
+        "homeopathic-medicine": [
+          "Ingredient provenance",
+          "Preparation records",
+          "Packaging traceability"
+        ],
+        "ayurvedic-medicine": [
+          "Botanical sourcing",
+          "Retained samples",
+          "Production history"
+        ],
+        "unani-medicine": [
+          "Supplier references",
+          "Formulation register",
+          "Product review"
+        ],
+        "rmg-textiles": [
+          "Buyer purchase orders",
+          "Shipment windows",
+          "Packing details"
+        ],
+        "agro-frozen-food": [
+          "Temperature requirements",
+          "Handling instructions",
+          "Delivery windows"
+        ],
+        "pharmaceuticals-healthcare": [
+          "Batch references",
+          "Handling documents",
+          "Shipment milestones"
+        ],
+        "leather-footwear": [
+          "Style references",
+          "Carton quantities",
+          "Delivery schedules"
+        ],
+        "infrastructure-heavy-machinery": [
+          "Dimensions and weight",
+          "Lifting requirements",
+          "Project milestones"
+        ],
+        "electronics-auto-fmcg": [
+          "Product references",
+          "Packing configuration",
+          "Payment records"
+        ],
+        "ecommerce-cross-border": [
+          "Parcel references",
+          "Commercial invoices",
+          "Consolidated shipments"
+        ],
+        "chemicals-dangerous-goods": [
+          "Safety data sheets",
+          "Cargo classification",
+          "Packaging instructions"
+        ]
+      },
+      "connected": "Connected to the supporting records",
+      "workflow": "Connected workflow",
+      "nextStep": "Plan your next workflow",
+      "globalOperations": "Global freight operations",
+      "freightFocus": "One network. Every cargo type.",
+      "pharmaFocus": "From source to finished product.",
+      "coreDescription": "Explore four medicine systems through their sourcing, formulation, production and documentation workflows.",
+      "navigation": "Breadcrumb",
+      "industries": "Industries",
+      "focusTitles": {
+        "allopathic-pharmaceuticals": "A controlled path to every batch",
+        "homeopathic-medicine": "Precision through every preparation",
+        "ayurvedic-medicine": "From botanical source to product",
+        "unani-medicine": "A clear record for every formulation",
+        "rmg-textiles": "Built around the buyer's delivery window",
+        "agro-frozen-food": "Keep every handover in the cold chain",
+        "pharmaceuticals-healthcare": "Cargo documentation comes first",
+        "leather-footwear": "From collection to export-ready cargo",
+        "infrastructure-heavy-machinery": "Plan the cargo before the journey",
+        "electronics-auto-fmcg": "Coordinate a high-mix supply chain",
+        "ecommerce-cross-border": "A connected path across borders",
+        "chemicals-dangerous-goods": "Make cargo requirements visible"
+      },
+      "overviewPharma": [
+        "Manufacturing & regulatory",
+        "Quality & compliance",
+        "Commercial & field operations"
+      ],
+      "overviewFreight": [
+        "Trade Finance",
+        "Shipments & Documents",
+        "Industry Solutions"
+      ],
+      "overviewCore": [
+        "Approved Sources",
+        "Master Formulas",
+        "Batch Records"
+      ]
+    },
     "freightForwarding": {
       "title": "Freight Forwarding",
       "description": "Connect export contracts, letters of credit, remittances, shipments and Bangladesh export documents in one workflow.",
@@ -66400,6 +66529,42 @@
         "ttRemittances": "Follow incoming telegraphic transfers, bank references and allocations against export contracts.",
         "exportShipments": "Coordinate export bookings, containers, ports and shipping milestones alongside the related contract.",
         "bdExportPapers": "Organize Bangladesh export paperwork and document checklists alongside shipment and banking references."
+      },
+      "sectorsTitle": "Industry Solutions",
+      "workflowsTitle": "Connected Trade Finance Workflows",
+      "sectors": {
+        "rmg-textiles": {
+          "title": "RMG & Textiles",
+          "description": "Coordinate garment and textile exports around buyer purchase orders, shipment windows and packing details. Keep sales contracts, bank documents and shipment references connected."
+        },
+        "agro-frozen-food": {
+          "title": "Agro, Frozen Food & Perishables",
+          "description": "Plan agricultural, frozen-food and perishable shipments with temperature requirements, handling instructions and delivery windows. Keep product certificates and export paperwork with the shipment record."
+        },
+        "pharmaceuticals-healthcare": {
+          "title": "Pharmaceuticals & Healthcare",
+          "description": "Organize pharmaceutical and healthcare cargo with batch references, temperature requirements and handling documents. Connect shipment milestones with the supporting commercial and banking records."
+        },
+        "leather-footwear": {
+          "title": "Leather & Footwear",
+          "description": "Coordinate leather and footwear exports using buyer orders, style references, carton quantities and delivery schedules. Keep contract values, packing documents and shipment references together."
+        },
+        "infrastructure-heavy-machinery": {
+          "title": "Infrastructure, Power & Heavy Machinery",
+          "description": "Plan project cargo for infrastructure, power and heavy machinery with dimensions, weights, lifting requirements and delivery milestones. Connect cargo documents with contracts and payment references."
+        },
+        "electronics-auto-fmcg": {
+          "title": "Electronics, Auto & FMCG",
+          "description": "Coordinate electronics, automotive parts and FMCG shipments using product references, packing details and delivery schedules. Follow the related contracts, export documents and payment records."
+        },
+        "ecommerce-cross-border": {
+          "title": "E-commerce & Cross-Border Trade",
+          "description": "Organize cross-border orders using parcel references, commercial invoices and delivery milestones. Connect consolidated shipments and export paperwork with the related sales and payment records."
+        },
+        "chemicals-dangerous-goods": {
+          "title": "Chemicals & Dangerous Goods",
+          "description": "Organize chemical and dangerous-goods shipments with safety data sheets, classification details and packaging instructions. Keep handling requirements, supporting documents and shipment references available for review."
+        }
       }
     },
     "pharmaApp": {

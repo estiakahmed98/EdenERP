@@ -261,9 +261,32 @@
           "healthDiagnosticCenter": "Trung tâm chẩn đoán",
           "healthMedicalCollege": "Trường đại học y",
           "healthPharmacy": "Nhà thuốc",
+          "freightSectors": {
+            "rmg-textiles": "May mặc và dệt may",
+            "agro-frozen-food": "Nông sản, thực phẩm đông lạnh và hàng dễ hỏng",
+            "pharmaceuticals-healthcare": "Dược phẩm và chăm sóc sức khỏe",
+            "leather-footwear": "Da và giày dép",
+            "infrastructure-heavy-machinery": "Hạ tầng, năng lượng và máy móc hạng nặng",
+            "electronics-auto-fmcg": "Điện tử, ô tô và hàng tiêu dùng nhanh",
+            "ecommerce-cross-border": "Thương mại điện tử và thương mại xuyên biên giới",
+            "chemicals-dangerous-goods": "Hóa chất và hàng nguy hiểm"
+          },
           "freightForwarding": "Giao nhận vận tải",
-          "pharma": "D??c ph?m",
-          "pharmaceutical": "Ng?nh d??c ph?m"
+          "coreMedicineSystems": "Các hệ thống y học chính",
+          "medicineSystems": {
+            "allopathic-pharmaceuticals": "Dược phẩm y học hiện đại",
+            "homeopathic-medicine": "Thuốc vi lượng đồng căn",
+            "ayurvedic-medicine": "Thuốc Ayurveda",
+            "unani-medicine": "Thuốc Unani"
+          },
+          "medicineSystemDescriptions": {
+            "allopathic-pharmaceuticals": "Sắp xếp nguyên liệu dược phẩm, công thức sản phẩm, hồ sơ lô và đánh giá chất lượng. Kết nối nhà cung cấp được phê duyệt, tài liệu sản xuất và khiếu nại khách hàng trong một quy trình.",
+            "homeopathic-medicine": "Quản lý danh mục sản phẩm vi lượng đồng căn, nguồn thành phần, hồ sơ bào chế và truy xuất lô. Lưu tài liệu nhà cung cấp, chi tiết đóng gói và phản hồi khách hàng cùng nhau.",
+            "ayurvedic-medicine": "Sắp xếp nguồn nguyên liệu Ayurveda, hồ sơ công thức, lô sản xuất và chi tiết đóng gói. Kết nối hồ sơ nguyên liệu với tài liệu chất lượng và phản hồi khách hàng.",
+            "unani-medicine": "Quản lý nguyên liệu Unani, hồ sơ công thức, lô sản xuất và tài liệu thành phẩm. Kết nối thông tin nhà cung cấp, đánh giá chất lượng và khiếu nại khách hàng."
+          },
+          "pharma": "Dược phẩm",
+          "pharmaceutical": "Ngành dược phẩm"
         },
         "community": {
           "learn": "Tìm hiểu",
@@ -63999,7 +64022,7 @@
         "others": "Khám phá quy trình của thương mại điện tử, NGO và đơn vị truyền hình.",
         "health": "Khám phá cách bệnh viện, phòng khám và trường y quản lý số thứ tự khám, nhập viện, kết quả xét nghiệm, hồ sơ học tập và tồn kho nhà thuốc.",
         "freightForwarding": "Kết nối hợp đồng xuất khẩu, thư tín dụng, chuyển tiền, lô hàng và chứng từ xuất khẩu Bangladesh trong một quy trình.",
-        "pharma": "Kh?m ph? c? s? s?n xu?t, ??nh gi? ch?t l??ng, truy xu?t ngu?n g?c v? quy tr?nh th??ng m?i trong ng?nh d??c ph?m."
+        "pharma": "Khám phá quy trình sản xuất dược phẩm, quản lý chất lượng, truy xuất lô và hoạt động thương mại."
       }
     },
     "medicalCollegeApp": {
@@ -66441,6 +66464,111 @@
         }
       }
     },
+    "industryDesign": {
+      "focusLabel": "Trọng tâm vận hành",
+      "overview": "Tổng quan vận hành",
+      "explore": "Khám phá quy trình",
+      "focus": {
+        "allopathic-pharmaceuticals": [
+          "Tiêu chuẩn nguyên liệu",
+          "Phiên bản công thức",
+          "Phê duyệt xuất lô"
+        ],
+        "homeopathic-medicine": [
+          "Nguồn gốc thành phần",
+          "Hồ sơ bào chế",
+          "Truy xuất đóng gói"
+        ],
+        "ayurvedic-medicine": [
+          "Nguồn nguyên liệu thực vật",
+          "Mẫu lưu",
+          "Lịch sử sản xuất"
+        ],
+        "unani-medicine": [
+          "Thông tin nhà cung cấp",
+          "Sổ công thức",
+          "Đánh giá sản phẩm"
+        ],
+        "rmg-textiles": [
+          "Đơn mua hàng",
+          "Thời hạn vận chuyển",
+          "Chi tiết đóng gói"
+        ],
+        "agro-frozen-food": [
+          "Yêu cầu nhiệt độ",
+          "Hướng dẫn xử lý",
+          "Thời hạn giao hàng"
+        ],
+        "pharmaceuticals-healthcare": [
+          "Mã lô",
+          "Tài liệu xử lý",
+          "Các mốc vận chuyển"
+        ],
+        "leather-footwear": [
+          "Mã mẫu",
+          "Số lượng thùng",
+          "Lịch giao hàng"
+        ],
+        "infrastructure-heavy-machinery": [
+          "Kích thước và trọng lượng",
+          "Yêu cầu nâng hạ",
+          "Các mốc dự án"
+        ],
+        "electronics-auto-fmcg": [
+          "Mã sản phẩm",
+          "Cấu hình đóng gói",
+          "Hồ sơ thanh toán"
+        ],
+        "ecommerce-cross-border": [
+          "Mã bưu kiện",
+          "Hóa đơn thương mại",
+          "Lô hàng gom"
+        ],
+        "chemicals-dangerous-goods": [
+          "Phiếu an toàn hóa chất",
+          "Phân loại hàng hóa",
+          "Hướng dẫn đóng gói"
+        ]
+      },
+      "connected": "Liên kết với hồ sơ hỗ trợ",
+      "workflow": "Quy trình liên kết",
+      "nextStep": "Lập kế hoạch cho quy trình tiếp theo",
+      "globalOperations": "Vận tải hàng hóa toàn cầu",
+      "freightFocus": "Một mạng lưới cho nhiều loại hàng hóa",
+      "pharmaFocus": "Từ nguồn nguyên liệu đến thành phẩm",
+      "coreDescription": "Khám phá quy trình tìm nguồn, công thức, sản xuất và quản lý tài liệu của bốn hệ thống y học.",
+      "navigation": "Đường dẫn điều hướng",
+      "industries": "Ngành nghề",
+      "focusTitles": {
+        "allopathic-pharmaceuticals": "Quy trình kiểm soát cho từng lô",
+        "homeopathic-medicine": "Hồ sơ chính xác cho từng lần bào chế",
+        "ayurvedic-medicine": "Từ nguồn thực vật đến sản phẩm",
+        "unani-medicine": "Hồ sơ rõ ràng cho từng công thức",
+        "rmg-textiles": "Lập kế hoạch theo thời hạn giao của người mua",
+        "agro-frozen-food": "Theo dõi từng lần bàn giao trong chuỗi lạnh",
+        "pharmaceuticals-healthcare": "Ưu tiên chứng từ hàng hóa",
+        "leather-footwear": "Từ bộ sưu tập đến hàng sẵn sàng xuất khẩu",
+        "infrastructure-heavy-machinery": "Lập kế hoạch hàng hóa trước hành trình",
+        "electronics-auto-fmcg": "Phối hợp chuỗi cung ứng đa sản phẩm",
+        "ecommerce-cross-border": "Quy trình kết nối xuyên biên giới",
+        "chemicals-dangerous-goods": "Hiển thị rõ yêu cầu hàng hóa"
+      },
+      "overviewPharma": [
+        "Sản xuất và quản lý pháp quy",
+        "Chất lượng và tuân thủ",
+        "Kinh doanh và hoạt động thị trường"
+      ],
+      "overviewFreight": [
+        "Tài trợ thương mại",
+        "Lô hàng và chứng từ",
+        "Giải pháp theo ngành"
+      ],
+      "overviewCore": [
+        "Nguồn cung đã phê duyệt",
+        "Công thức gốc",
+        "Hồ sơ lô"
+      ]
+    },
     "freightForwarding": {
       "title": "Giao nhận vận tải",
       "description": "Kết nối hợp đồng xuất khẩu, thư tín dụng, chuyển tiền, lô hàng và chứng từ xuất khẩu Bangladesh trong một quy trình.",
@@ -66454,6 +66582,42 @@
         "ttRemittances": "Theo dõi chuyển tiền điện đến, mã tham chiếu ngân hàng và phân bổ tiền vào hợp đồng xuất khẩu.",
         "exportShipments": "Phối hợp đặt chỗ xuất khẩu, container, cảng và các mốc vận chuyển theo hợp đồng liên quan.",
         "bdExportPapers": "Sắp xếp hồ sơ xuất khẩu Bangladesh và danh sách kiểm tra chứng từ cùng mã tham chiếu lô hàng và ngân hàng."
+      },
+      "sectorsTitle": "Giải pháp theo ngành",
+      "workflowsTitle": "Quy trình tài trợ thương mại liên kết",
+      "sectors": {
+        "rmg-textiles": {
+          "title": "May mặc và dệt may",
+          "description": "Phối hợp xuất khẩu hàng may mặc và dệt may theo đơn mua hàng, thời hạn vận chuyển và chi tiết đóng gói. Kết nối hợp đồng bán hàng, chứng từ ngân hàng và mã tham chiếu lô hàng."
+        },
+        "agro-frozen-food": {
+          "title": "Nông sản, thực phẩm đông lạnh và hàng dễ hỏng",
+          "description": "Lập kế hoạch vận chuyển nông sản, thực phẩm đông lạnh và hàng dễ hỏng theo yêu cầu nhiệt độ, hướng dẫn xử lý và thời hạn giao hàng. Lưu chứng nhận sản phẩm và hồ sơ xuất khẩu cùng lô hàng."
+        },
+        "pharmaceuticals-healthcare": {
+          "title": "Dược phẩm và chăm sóc sức khỏe",
+          "description": "Quản lý hàng dược phẩm và chăm sóc sức khỏe với mã lô, yêu cầu nhiệt độ và tài liệu xử lý. Kết nối các mốc vận chuyển với hồ sơ thương mại và ngân hàng liên quan."
+        },
+        "leather-footwear": {
+          "title": "Da và giày dép",
+          "description": "Phối hợp xuất khẩu da và giày dép theo đơn hàng, mã mẫu, số lượng thùng và lịch giao hàng. Quản lý giá trị hợp đồng, chứng từ đóng gói và mã tham chiếu lô hàng cùng nhau."
+        },
+        "infrastructure-heavy-machinery": {
+          "title": "Hạ tầng, năng lượng và máy móc hạng nặng",
+          "description": "Lập kế hoạch hàng dự án hạ tầng, năng lượng và máy móc hạng nặng theo kích thước, trọng lượng, yêu cầu nâng hạ và các mốc giao hàng. Kết nối chứng từ hàng hóa với hợp đồng và mã tham chiếu thanh toán."
+        },
+        "electronics-auto-fmcg": {
+          "title": "Điện tử, ô tô và hàng tiêu dùng nhanh",
+          "description": "Phối hợp vận chuyển điện tử, phụ tùng ô tô và hàng tiêu dùng nhanh theo mã sản phẩm, chi tiết đóng gói và lịch giao hàng. Theo dõi hợp đồng, chứng từ xuất khẩu và hồ sơ thanh toán liên quan."
+        },
+        "ecommerce-cross-border": {
+          "title": "Thương mại điện tử và thương mại xuyên biên giới",
+          "description": "Quản lý đơn hàng xuyên biên giới bằng mã bưu kiện, hóa đơn thương mại và các mốc giao hàng. Kết nối lô hàng gom và hồ sơ xuất khẩu với hồ sơ bán hàng và thanh toán liên quan."
+        },
+        "chemicals-dangerous-goods": {
+          "title": "Hóa chất và hàng nguy hiểm",
+          "description": "Quản lý lô hàng hóa chất và hàng nguy hiểm với phiếu an toàn hóa chất, chi tiết phân loại và hướng dẫn đóng gói. Lưu yêu cầu xử lý, tài liệu hỗ trợ và mã tham chiếu lô hàng để kiểm tra."
+        }
       }
     },
     "pharmaApp": {

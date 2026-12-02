@@ -1,5 +1,6 @@
 import type { MegaMenuColumn } from "./apps-menu";
-import { pharmaPages } from "../components/pharma/registry";
+import { freightForwardingSectors, freightForwardingHref } from "./freight-forwarding";
+import { pharmaIndustries, pharmaIndustryHref } from "./pharma-industries";
 
 export const industriesMegaMenu: MegaMenuColumn[] = [
    {
@@ -96,6 +97,19 @@ export const industriesMegaMenu: MegaMenuColumn[] = [
     ],
   },
   {
+    titleKey: "menu.industries.pharma",
+    accentClass: "text-blue-600",
+    underlineClass: "bg-border",
+    links: [
+      { labelKey: "menu.industries.pharmaceutical", href: "/industries/pharma" },
+      { labelKey: "menu.industries.coreMedicineSystems", href: "/industries/pharma/core-medicine-systems" },
+      ...pharmaIndustries.map((slug) => ({
+        labelKey: `menu.industries.medicineSystems.${slug}`,
+        href: pharmaIndustryHref(slug),
+      })),
+    ],
+  },
+  {
     titleKey: "menu.industries.manufacturing",
     accentClass: "text-orange-500",
     underlineClass: "bg-border",
@@ -188,18 +202,17 @@ export const industriesMegaMenu: MegaMenuColumn[] = [
       },
     ],
   },
- 
-  {
-    titleKey: "menu.industries.pharma",
-    accentClass: "text-blue-600",
-    underlineClass: "bg-border",
-    links: [{ labelKey: "menu.industries.pharmaceutical", href: "/industries/pharma" }],
-  },
   {
     titleKey: "menu.industries.freightForwarding",
     accentClass: "text-sky-600",
     underlineClass: "bg-border",
-    links: [{ labelKey: "menu.industries.freightForwarding", href: "/industries/freight-forwarding" }],
+    links: [
+      { labelKey: "menu.industries.freightForwarding", href: "/industries/freight-forwarding" },
+      ...freightForwardingSectors.map((slug) => ({
+        labelKey: `menu.industries.freightSectors.${slug}`,
+        href: freightForwardingHref(slug),
+      })),
+    ],
   },
   {
     titleKey: "menu.industries.education",

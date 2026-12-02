@@ -262,9 +262,32 @@
           "healthDiagnosticCenter": "诊断中心",
           "healthMedicalCollege": "医学院",
           "healthPharmacy": "药店",
+          "freightSectors": {
+            "rmg-textiles": "成衣与纺织品",
+            "agro-frozen-food": "农产品、冷冻食品与易腐品",
+            "pharmaceuticals-healthcare": "制药与医疗保健",
+            "leather-footwear": "皮革与鞋类",
+            "infrastructure-heavy-machinery": "基础设施、电力与重型机械",
+            "electronics-auto-fmcg": "电子产品、汽车与快消品",
+            "ecommerce-cross-border": "电子商务与跨境贸易",
+            "chemicals-dangerous-goods": "化学品与危险品"
+          },
           "freightForwarding": "货运代理",
-          "pharma": "??",
-          "pharmaceutical": "????"
+          "coreMedicineSystems": "核心医药体系",
+          "medicineSystems": {
+            "allopathic-pharmaceuticals": "现代医药",
+            "homeopathic-medicine": "顺势疗法药品",
+            "ayurvedic-medicine": "阿育吠陀药品",
+            "unani-medicine": "尤纳尼药品"
+          },
+          "medicineSystemDescriptions": {
+            "allopathic-pharmaceuticals": "整理药品原料、产品配方、批次记录和质量审核。在同一流程中关联获批供应商、生产文件和客户投诉。",
+            "homeopathic-medicine": "管理顺势疗法产品目录、原料来源、制备记录和批次追溯。集中保存供应商文件、包装信息和客户反馈。",
+            "ayurvedic-medicine": "整理阿育吠陀原料采购、配方记录、生产批次和包装信息。将原料记录与质量文件和客户反馈关联。",
+            "unani-medicine": "管理尤纳尼原料、配方记录、生产批次和成品文件。关联供应商参考信息、质量审核和客户投诉。"
+          },
+          "pharma": "制药",
+          "pharmaceutical": "制药行业"
         },
         "community": {
           "learn": "学习",
@@ -64845,7 +64868,7 @@
     "others": "探索电商、NGO与广播电视业务的工作流程。",
     "health": "了解医院、诊所和医学院如何管理患者排号、住院、检验报告、学籍档案和药店库存。",
     "freightForwarding": "在统一流程中衔接出口合同、信用证、汇款、装运和孟加拉国出口单据。",
-    "pharma": "????????????????????????????"
+    "pharma": "探索制药生产、质量管理、批次追溯和商业流程。"
   }
 },
     "medicalCollegeApp": {
@@ -67592,6 +67615,111 @@
         }
       }
     },
+  "industryDesign": {
+    "focusLabel": "运营重点",
+    "overview": "运营概览",
+    "explore": "探索工作流程",
+    "focus": {
+      "allopathic-pharmaceuticals": [
+        "原料规格",
+        "配方版本",
+        "批次放行"
+      ],
+      "homeopathic-medicine": [
+        "成分来源",
+        "制备记录",
+        "包装追溯"
+      ],
+      "ayurvedic-medicine": [
+        "植物原料采购",
+        "留样",
+        "生产历史"
+      ],
+      "unani-medicine": [
+        "供应商参考信息",
+        "配方登记",
+        "产品审核"
+      ],
+      "rmg-textiles": [
+        "买方采购订单",
+        "装运时间",
+        "包装明细"
+      ],
+      "agro-frozen-food": [
+        "温度要求",
+        "操作说明",
+        "交货时间"
+      ],
+      "pharmaceuticals-healthcare": [
+        "批次参考信息",
+        "操作文件",
+        "装运节点"
+      ],
+      "leather-footwear": [
+        "款式编号",
+        "纸箱数量",
+        "交货计划"
+      ],
+      "infrastructure-heavy-machinery": [
+        "尺寸与重量",
+        "吊装要求",
+        "项目节点"
+      ],
+      "electronics-auto-fmcg": [
+        "产品编号",
+        "包装配置",
+        "付款记录"
+      ],
+      "ecommerce-cross-border": [
+        "包裹参考信息",
+        "商业发票",
+        "合并装运"
+      ],
+      "chemicals-dangerous-goods": [
+        "安全数据表",
+        "货物分类",
+        "包装说明"
+      ]
+    },
+    "connected": "与支持记录关联",
+    "workflow": "关联工作流程",
+    "nextStep": "规划您的下一步流程",
+    "globalOperations": "全球货运运营",
+    "freightFocus": "一个网络，覆盖多种货物",
+    "pharmaFocus": "从原料来源到成品",
+    "coreDescription": "探索四种医药体系的采购、配方、生产和文件管理流程。",
+    "navigation": "面包屑导航",
+    "industries": "行业",
+    "focusTitles": {
+      "allopathic-pharmaceuticals": "每个批次的受控流程",
+      "homeopathic-medicine": "每次制备的精确记录",
+      "ayurvedic-medicine": "从植物原料到产品",
+      "unani-medicine": "每个配方都有清晰记录",
+      "rmg-textiles": "围绕买方交货时间安排出口",
+      "agro-frozen-food": "关注冷链的每次交接",
+      "pharmaceuticals-healthcare": "货物文件优先",
+      "leather-footwear": "从产品系列到出口货物",
+      "infrastructure-heavy-machinery": "启程前规划货物",
+      "electronics-auto-fmcg": "协调多品类供应链",
+      "ecommerce-cross-border": "连接跨境运输的各个环节",
+      "chemicals-dangerous-goods": "清晰呈现货物要求"
+    },
+    "overviewPharma": [
+      "生产与法规事务",
+      "质量与合规",
+      "商务与外勤运营"
+    ],
+    "overviewFreight": [
+      "贸易融资",
+      "装运与单据",
+      "行业解决方案"
+    ],
+    "overviewCore": [
+      "合格来源",
+      "主配方",
+      "批记录"
+    ]
+  },
   "freightForwarding": {
     "title": "货运代理",
     "description": "在统一流程中衔接出口合同、信用证、汇款、装运和孟加拉国出口单据。",
@@ -67605,6 +67733,42 @@
       "ttRemittances": "跟踪收到的电汇、银行参考编号及其在出口合同中的分配。",
       "exportShipments": "结合相关合同协调出口订舱、集装箱、港口和装运节点。",
       "bdExportPapers": "结合装运和银行参考信息，整理孟加拉国出口文件及单据清单。"
+    },
+    "sectorsTitle": "行业解决方案",
+    "workflowsTitle": "关联贸易融资流程",
+    "sectors": {
+      "rmg-textiles": {
+        "title": "成衣与纺织品",
+        "description": "根据买方采购订单、装运时间和包装明细协调服装及纺织品出口。关联销售合同、银行单据和装运参考信息。"
+      },
+      "agro-frozen-food": {
+        "title": "农产品、冷冻食品与易腐品",
+        "description": "根据温度要求、操作说明和交货时间规划农产品、冷冻食品及易腐品装运。将产品证书和出口文件保存在装运记录中。"
+      },
+      "pharmaceuticals-healthcare": {
+        "title": "制药与医疗保健",
+        "description": "根据批次参考信息、温度要求及操作文件整理医药和医疗保健货物。将装运节点与商业及银行记录关联。"
+      },
+      "leather-footwear": {
+        "title": "皮革与鞋类",
+        "description": "根据买方订单、款式编号、纸箱数量和交货计划协调皮革及鞋类出口。集中管理合同金额、装箱文件和装运参考信息。"
+      },
+      "infrastructure-heavy-machinery": {
+        "title": "基础设施、电力与重型机械",
+        "description": "根据尺寸、重量、吊装要求和交货节点规划基础设施、电力及重型机械项目货物。将货运文件与合同和付款参考信息关联。"
+      },
+      "electronics-auto-fmcg": {
+        "title": "电子产品、汽车与快消品",
+        "description": "根据产品编号、包装明细和交货计划协调电子产品、汽车零件及快消品装运。跟踪相关合同、出口文件和付款记录。"
+      },
+      "ecommerce-cross-border": {
+        "title": "电子商务与跨境贸易",
+        "description": "根据包裹参考信息、商业发票和交付节点管理跨境订单。将合并装运和出口文件与相关销售及付款记录关联。"
+      },
+      "chemicals-dangerous-goods": {
+        "title": "化学品与危险品",
+        "description": "使用安全数据表、分类信息和包装说明整理化学品及危险品装运。保留操作要求、支持文件和装运参考信息供审核。"
+      }
     }
   },
   "pharmaApp": {

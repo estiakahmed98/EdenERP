@@ -55,6 +55,31 @@ test("directory counts are derived from unique menu routes, not marketing consta
   assert.equal(productCounts.sectors, productInventory.sectors.length);
 });
 
+test("industry menus have unique link identities so header React keys cannot collide", () => {
+  for (const sector of productInventory.sectors) {
+    const keys = sector.links.map(link => `${sector.titleKey}:${link.labelKey}:${link.href}`);
+    assert.equal(new Set(keys).size, keys.length, sector.titleKey);
+  }
+});
+
+test("industry design translations contain valid labels and three focus points per subject", () => {
+  const english = JSON.parse(readFileSync("messages/en.json", "utf8")).pages.industryDesign;
+  for (const locale of ["en", "bn", "ar", "zh", "tr", "ja", "ne", "vi"]) {
+    const design = JSON.parse(readFileSync(`messages/${locale}.json`, "utf8")).pages.industryDesign;
+    assert.deepEqual(Object.keys(design).sort(), Object.keys(english).sort());
+    assert.equal(typeof design.focusLabel, "string", `${locale}: focus label`);
+    for (const [slug, points] of Object.entries(design.focus) as [string, string[]][]) {
+      assert.equal(points.length, 3, `${locale}/${slug}`);
+      assert.equal(typeof design.focusTitles[slug], "string");
+      for (const label of [...points, design.focusTitles[slug], design.focusLabel]) {
+        assert.ok(label.trim());
+        assert.doesNotMatch(label, /\?{3,}|\uFFFD/);
+        assert.doesNotThrow(() => parse(label));
+      }
+    }
+  }
+});
+
 test("the industries directory covers every existing industry detail route", () => {
   const routes: string[] = [];
   function walk(folder: string) {
@@ -113,6 +138,30 @@ test("every supported locale has complete directory, demo and WhatsApp labels wi
     compare(en.pages.home.demo, locale.pages.home.demo, `${file}:demo`);
     compare(en.common.whatsapp, locale.common.whatsapp, `${file}:whatsapp`);
     assert.doesNotMatch(locale.common.actions.viewAllApps, /50|৫০/);
+  }
+});
+
+test("freight sector pages have translated menu labels and Pharma precedes Manufacturing", () => {
+  const { freightForwardingSectors, freightForwardingHref } = loadTs<
+    typeof import("../lib/freight-forwarding.ts")
+  >("lib/freight-forwarding.ts");
+  const sectors = productInventory.sectors;
+  assert.equal(
+    sectors.findIndex((sector) => sector.titleKey === "menu.industries.pharma") + 1,
+    sectors.findIndex((sector) => sector.titleKey === "menu.industries.manufacturing"),
+  );
+  for (const slug of freightForwardingSectors) {
+    assert.ok(productInventory.industryPages.includes(freightForwardingHref(slug)));
+    for (const locale of ["en", "bn", "zh", "tr", "ar", "ja", "ne", "vi"]) {
+      const messages = JSON.parse(readFileSync(`messages/${locale}.json`, "utf8"));
+      const copy = messages.pages.freightForwarding.sectors[slug];
+      assert.equal(messages.layout.header.menu.industries.freightSectors[slug], copy.title);
+      for (const value of [copy.title, copy.description]) {
+        assert.ok(value.trim(), `${locale}/${slug}: empty translation`);
+        assert.doesNotMatch(value, /\?{3,}|\uFFFD/);
+        assert.doesNotThrow(() => parse(value));
+      }
+    }
   }
 });
 

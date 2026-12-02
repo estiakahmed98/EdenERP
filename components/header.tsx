@@ -344,7 +344,7 @@ export default function Header({
 
                               <ul className="mt-3 max-h-58 space-y-2 overflow-y-auto px-px pe-1 [scrollbar-color:var(--border)_transparent] [scrollbar-width:thin]">
                                 {column.links.map((link) => (
-                                  <li key={`${column.titleKey}:${link.href}`}>
+                                  <li key={`${column.titleKey}:${link.labelKey}:${link.href}`}>
                                     {link.groupKey && (
                                       <p className="mb-2 px-2 text-[11px] font-bold uppercase tracking-wider text-foreground/70">
                                         {t(link.groupKey)}
@@ -479,7 +479,7 @@ export default function Header({
 
                         <ul className="max-h-64 space-y-2 overflow-y-auto px-px pe-1 [scrollbar-color:var(--border)_transparent] [scrollbar-width:thin]">
                           {column.links.map((link) => (
-                            <li key={`${column.titleKey}:${link.href}`}>
+                            <li key={`${column.titleKey}:${link.labelKey}:${link.href}`}>
                               {link.groupKey && (
                                 <p className="mb-2 px-2 text-[11px] font-bold uppercase tracking-wider text-foreground/70">
                                   {t(link.groupKey)}
@@ -552,7 +552,7 @@ export default function Header({
                         </div>
                         <ul className="ms-2 max-h-53 space-y-1 overflow-y-auto px-px pe-1 [scrollbar-color:var(--border)_transparent] [scrollbar-width:thin]">
                           {column.links.map((link) => (
-                            <li key={`${column.titleKey}:${link.href}`}>
+                            <li key={`${column.titleKey}:${link.labelKey}:${link.href}`}>
                               <Link
                                 href={link.href}
                                 ref={
@@ -620,7 +620,7 @@ export default function Header({
                         </div>
                         <ul className="ms-2 space-y-1">
                           {column.links.map((link) => (
-                            <li key={`${column.titleKey}:${link.href}`}>
+                            <li key={`${column.titleKey}:${link.labelKey}:${link.href}`}>
                               <Link
                                 href={link.href}
                                 ref={

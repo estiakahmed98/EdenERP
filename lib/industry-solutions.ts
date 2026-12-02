@@ -4,6 +4,7 @@ const order = [
   "garmentsTextile",
   "fmcg",
   "groupOfIndustries",
+  "pharma",
   "manufacturing",
   "retail",
   "foodHospitality",
@@ -11,7 +12,6 @@ const order = [
   "realEstate",
   "health",
   "consulting",
-  "pharma",
   "freightForwarding",
   "others",
 ];

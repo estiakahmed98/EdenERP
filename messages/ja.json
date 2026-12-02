@@ -261,9 +261,32 @@
           "healthDiagnosticCenter": "検査センター",
           "healthMedicalCollege": "医科大学",
           "healthPharmacy": "薬局",
+          "freightSectors": {
+            "rmg-textiles": "既製服・繊維",
+            "agro-frozen-food": "農産物・冷凍食品・生鮮品",
+            "pharmaceuticals-healthcare": "医薬品・ヘルスケア",
+            "leather-footwear": "皮革・履物",
+            "infrastructure-heavy-machinery": "インフラ・電力・重機",
+            "electronics-auto-fmcg": "電子機器・自動車・日用消費財",
+            "ecommerce-cross-border": "電子商取引・越境貿易",
+            "chemicals-dangerous-goods": "化学品・危険物"
+          },
           "freightForwarding": "貨物輸送手配",
-          "pharma": "??",
-          "pharmaceutical": "?????"
+          "coreMedicineSystems": "主な医薬体系",
+          "medicineSystems": {
+            "allopathic-pharmaceuticals": "現代医薬品",
+            "homeopathic-medicine": "ホメオパシー医薬品",
+            "ayurvedic-medicine": "アーユルヴェーダ医薬品",
+            "unani-medicine": "ユナニ医薬品"
+          },
+          "medicineSystemDescriptions": {
+            "allopathic-pharmaceuticals": "医薬原料、製品処方、バッチ記録、品質レビューを管理します。承認済み仕入先、製造書類、顧客の苦情を一つの業務フローでつなぎます。",
+            "homeopathic-medicine": "ホメオパシー製品カタログ、原料供給元、調製記録、バッチの追跡情報を管理します。仕入先書類、包装情報、顧客の意見をまとめて保管します。",
+            "ayurvedic-medicine": "アーユルヴェーダ原料の調達、処方記録、製造バッチ、包装情報を整理します。原料記録を品質書類や顧客の意見に関連付けます。",
+            "unani-medicine": "ユナニの原料、処方記録、製造バッチ、完成品書類を管理します。仕入先参照情報、品質レビュー、顧客の苦情を関連付けます。"
+          },
+          "pharma": "医薬品",
+          "pharmaceutical": "製薬業"
         },
         "community": {
           "learn": "学ぶ",
@@ -63668,7 +63691,7 @@
         "others": "EC、NGO、放送事業に関連する業務を確認できます。",
         "health": "病院、クリニック、医科大学における受付番号、入院、検査結果、学籍記録、薬局在庫の管理をご覧ください。",
         "freightForwarding": "輸出契約、信用状、送金、出荷、バングラデシュの輸出書類を一つの業務フローでつなぎます。",
-        "pharma": "???????????????????????????????????????"
+        "pharma": "医薬品の製造、品質管理、バッチ追跡、商取引の業務フローをご覧ください。"
       }
     },
     "medicalCollegeApp": {
@@ -66035,6 +66058,111 @@
         }
       }
     },
+    "industryDesign": {
+      "focusLabel": "業務の重点",
+      "overview": "業務の概要",
+      "explore": "業務フローを見る",
+      "focus": {
+        "allopathic-pharmaceuticals": [
+          "原料規格",
+          "処方バージョン",
+          "バッチ出荷承認"
+        ],
+        "homeopathic-medicine": [
+          "成分の由来",
+          "調製記録",
+          "包装の追跡"
+        ],
+        "ayurvedic-medicine": [
+          "植物原料調達",
+          "保管サンプル",
+          "製造履歴"
+        ],
+        "unani-medicine": [
+          "仕入先参照情報",
+          "処方台帳",
+          "製品レビュー"
+        ],
+        "rmg-textiles": [
+          "買主の発注書",
+          "出荷期間",
+          "梱包明細"
+        ],
+        "agro-frozen-food": [
+          "温度要件",
+          "取扱指示",
+          "納期"
+        ],
+        "pharmaceuticals-healthcare": [
+          "バッチ参照情報",
+          "取扱書類",
+          "出荷の各段階"
+        ],
+        "leather-footwear": [
+          "型番",
+          "カートン数量",
+          "納入計画"
+        ],
+        "infrastructure-heavy-machinery": [
+          "寸法と重量",
+          "吊り上げ要件",
+          "プロジェクトの各段階"
+        ],
+        "electronics-auto-fmcg": [
+          "製品番号",
+          "梱包構成",
+          "支払記録"
+        ],
+        "ecommerce-cross-border": [
+          "小包参照情報",
+          "商業送り状",
+          "混載貨物"
+        ],
+        "chemicals-dangerous-goods": [
+          "安全データシート",
+          "貨物分類",
+          "梱包指示"
+        ]
+      },
+      "connected": "関連記録と連携",
+      "workflow": "連携する業務フロー",
+      "nextStep": "次の業務フローを計画",
+      "globalOperations": "世界をつなぐ貨物輸送",
+      "freightFocus": "一つのネットワークで多様な貨物に対応",
+      "pharmaFocus": "原料供給元から完成品まで",
+      "coreDescription": "四つの医薬体系の調達、処方、製造、書類管理の業務フローをご覧ください。",
+      "navigation": "パンくずナビゲーション",
+      "industries": "業種",
+      "focusTitles": {
+        "allopathic-pharmaceuticals": "各バッチの管理プロセス",
+        "homeopathic-medicine": "調製の各段階を正確に記録",
+        "ayurvedic-medicine": "植物原料から製品まで",
+        "unani-medicine": "処方ごとの明確な記録",
+        "rmg-textiles": "買主の納期にあわせた輸出計画",
+        "agro-frozen-food": "コールドチェーンの各引き渡しを確認",
+        "pharmaceuticals-healthcare": "貨物書類を優先して管理",
+        "leather-footwear": "コレクションから輸出貨物まで",
+        "infrastructure-heavy-machinery": "輸送前に貨物を計画",
+        "electronics-auto-fmcg": "多品種の供給網を調整",
+        "ecommerce-cross-border": "国境を越える連携フロー",
+        "chemicals-dangerous-goods": "貨物要件を明確に表示"
+      },
+      "overviewPharma": [
+        "製造・薬事",
+        "品質・コンプライアンス",
+        "営業・フィールド業務"
+      ],
+      "overviewFreight": [
+        "貿易金融",
+        "出荷と書類",
+        "業界別ソリューション"
+      ],
+      "overviewCore": [
+        "承認済み供給元",
+        "マスター処方",
+        "バッチ記録"
+      ]
+    },
     "freightForwarding": {
       "title": "貨物輸送手配",
       "description": "輸出契約、信用状、送金、出荷、バングラデシュの輸出書類を一つの業務フローでつなぎます。",
@@ -66048,6 +66176,42 @@
         "ttRemittances": "受領した電信送金、銀行参照番号、輸出契約への入金割当を追跡します。",
         "exportShipments": "関連する契約とあわせて、輸出予約、コンテナ、港、出荷の各段階を調整します。",
         "bdExportPapers": "出荷や銀行取引の参照情報とともに、バングラデシュの輸出書類とチェックリストを整理します。"
+      },
+      "sectorsTitle": "業界別ソリューション",
+      "workflowsTitle": "連携する貿易金融業務",
+      "sectors": {
+        "rmg-textiles": {
+          "title": "既製服・繊維",
+          "description": "買主の発注書、出荷期間、梱包明細にあわせて衣料品と繊維の輸出を調整します。販売契約、銀行書類、出荷参照情報を関連付けます。"
+        },
+        "agro-frozen-food": {
+          "title": "農産物・冷凍食品・生鮮品",
+          "description": "温度要件、取扱指示、納期にあわせて農産物、冷凍食品、生鮮品の輸送を計画します。製品証明書と輸出書類を出荷記録とともに管理します。"
+        },
+        "pharmaceuticals-healthcare": {
+          "title": "医薬品・ヘルスケア",
+          "description": "バッチ参照情報、温度要件、取扱書類とともに医薬品やヘルスケア貨物を管理します。出荷の各段階を商取引と銀行の関連記録に結び付けます。"
+        },
+        "leather-footwear": {
+          "title": "皮革・履物",
+          "description": "買主の注文、型番、カートン数量、納期にあわせて皮革と履物の輸出を調整します。契約金額、梱包書類、出荷参照情報をまとめて管理します。"
+        },
+        "infrastructure-heavy-machinery": {
+          "title": "インフラ・電力・重機",
+          "description": "寸法、重量、吊り上げ要件、納入段階にあわせてインフラ、電力、重機のプロジェクト貨物を計画します。貨物書類を契約と支払参照情報に関連付けます。"
+        },
+        "electronics-auto-fmcg": {
+          "title": "電子機器・自動車・日用消費財",
+          "description": "製品番号、梱包明細、納期にあわせて電子機器、自動車部品、日用消費財の輸送を調整します。関連する契約、輸出書類、支払記録を追跡します。"
+        },
+        "ecommerce-cross-border": {
+          "title": "電子商取引・越境貿易",
+          "description": "小包参照情報、商業送り状、配達の各段階にあわせて越境注文を管理します。混載貨物と輸出書類を関連する売上や支払記録に結び付けます。"
+        },
+        "chemicals-dangerous-goods": {
+          "title": "化学品・危険物",
+          "description": "安全データシート、分類情報、梱包指示とともに化学品と危険物の輸送を管理します。取扱要件、関連書類、出荷参照情報を確認できる状態に保ちます。"
+        }
       }
     },
     "pharmaApp": {
