@@ -14,7 +14,7 @@ import {
 } from "../ui";
 import { useState } from "react";
 export default function Formulas() {
-  const { t, number } = usePharma();
+  const { t, number, percent } = usePharma();
   const { rows, record, select } = useRecords("master-formulas");
   const [scale, setScale] = useState("100");
   if (!record) return null;
@@ -28,15 +28,15 @@ export default function Formulas() {
         <Panel title={t("copy.compositionStudio")}>
           <Picker rows={rows} record={record} select={select} />
           <div className={css.composition}>
-            <span style={{ width: a + "%" }}>{number(a)}%</span>
-            <span style={{ width: b + "%" }}>{number(b)}%</span>
+            <span style={{ width: a + "%" }}>{percent(a)}</span>
+            <span style={{ width: b + "%" }}>{percent(b)}</span>
           </div>
           <div className={css.inlineValues}>
             <span>
-              {t("field.componentA")}: {number(a)}%
+              {t("field.componentA")}: {percent(a)}
             </span>
             <span>
-              {t("field.componentB")}: {number(b)}%
+              {t("field.componentB")}: {percent(b)}
             </span>
           </div>
           <ReviewActions record={record} />

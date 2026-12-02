@@ -903,3 +903,15 @@
     overflow: visible;
   }
 }
+
+/* Portalled dialogs need their own direction and logical close-button placement. */
+.dialog {
+  text-align: start;
+}
+.dialog :global([data-slot="dialog-close"]) {
+  right: auto;
+  inset-inline-end: 1rem;
+}
+.pharma[dir="rtl"] .breadcrumb > svg {
+  transform: scaleX(-1);
+}

@@ -5,9 +5,12 @@ import ts from "typescript";
 import { parse } from "@formatjs/icu-messageformat-parser";
 import { initialState, requiredChecks } from "../components/pharma/model.ts";
 import { pharmaPages } from "../components/pharma/registry.ts";
+import { routing } from "../i18n/routing.ts";
+import { mergeMessages } from "../i18n/messages.ts";
+import { nepaliDigits, nepaliNumber, nepaliTimestamp } from "../components/pharma/format.ts";
 
 type Messages = { [key: string]: string | Messages };
-const files = ["en", "bn"].map((locale) => ({
+const files = routing.locales.map((locale) => ({
   locale,
   source: readFileSync(`messages/${locale}.json`, "utf8"),
 }));
@@ -21,10 +24,35 @@ function flatten(obj: Messages, prefix = ""): Record<string, string> {
     ),
   );
 }
-const english = flatten(catalogues[0].pages.pharmaApp),
-  bangla = flatten(catalogues[1].pages.pharmaApp);
+const english = flatten(catalogues[0].pages.pharmaApp);
+test("Nepali dates use native digits and timestamps retain the Dhaka business timezone", () => {
+  assert.equal(nepaliNumber(1234567.89), "१२,३४,५६७.८९");
+  assert.equal(nepaliNumber(0.75, true), "७५%");
+  assert.equal(nepaliDigits("2027-08-31"), "२०२७-०८-३१");
+  assert.equal(nepaliTimestamp("2026-12-01T20:30:00Z"), "२०२६-१२-०२ ०२:३०");
+});
+const translations = catalogues.map((catalogue, index) => ({
+  locale: files[index].locale,
+  messages: flatten(catalogue.pages.pharmaApp),
+  menu: flatten(catalogue.layout.header.modules.pharma),
+}));
 
-test("Pharma EN/BN JSON has no duplicate properties and 100% new-branch key parity", () => {
+test("Missing Pharma translations never fall back to English, even with missing ancestors", () => {
+  const fallback = {
+    pages: { pharmaApp: { ui: { save: "Save", cancel: "Cancel" } }, other: { title: "Other" } },
+    layout: { header: { modules: { pharma: { title: "Pharma" }, other: { title: "Other" } } } },
+  };
+  for (const partial of [{}, { pages: {} }, { pages: { pharmaApp: {} } }]) {
+    const merged = mergeMessages(fallback, partial);
+    assert.deepEqual(merged.pages.pharmaApp, {});
+    assert.deepEqual(merged.layout.header.modules.pharma, {});
+    assert.equal(merged.pages.other.title, "Other");
+  }
+  const merged = mergeMessages(fallback, { pages: { pharmaApp: { ui: { save: "সংরক্ষণ" } } } });
+  assert.deepEqual(merged.pages.pharmaApp, { ui: { save: "সংরক্ষণ" } });
+});
+
+test("Pharma JSON has no duplicate properties and full key parity in every supported locale", () => {
   for (const { locale, source } of files) {
     const ast = ts.parseJsonText(locale + ".json", source);
     assert.doesNotThrow(() => JSON.parse(source));
@@ -45,23 +73,57 @@ test("Pharma EN/BN JSON has no duplicate properties and 100% new-branch key pari
     }
     visit(ast);
   }
-  assert.deepEqual(Object.keys(english).sort(), Object.keys(bangla).sort());
-  const menus = catalogues.map((c) => flatten(c.layout.header.modules.pharma));
-  assert.deepEqual(Object.keys(menus[0]).sort(), Object.keys(menus[1]).sort());
+  for (const { locale, messages, menu } of translations) {
+    assert.deepEqual(
+      Object.keys(messages).sort(), Object.keys(english).sort(), locale,
+    );
+    assert.deepEqual(
+      Object.keys(menu).sort(), Object.keys(translations[0].menu).sort(), locale,
+    );
+  }
 });
 
 test("Pharma ICU messages parse and retain the same placeholders", () => {
   for (const [key, value] of Object.entries(english)) {
     assert.ok(value.trim());
-    assert.ok(bangla[key].trim());
-    const a = parse(value),
-      b = parse(bangla[key]);
-    const args = (nodes: ReturnType<typeof parse>) =>
-      nodes
-        .filter((n) => n.type !== 0)
-        .map((n) => ("value" in n ? n.value : ""))
-        .sort();
-    assert.deepEqual(args(a), args(b), key);
+    function args(nodes: ReturnType<typeof parse>): string[] {
+      return nodes.flatMap((node) => {
+        if (node.type === 0 || node.type === 7) return [];
+        const children =
+          "options" in node
+            ? Object.values(node.options).flatMap((option) => args(option.value))
+            : "children" in node
+              ? args(node.children)
+              : [];
+        return [String(node.type) + ":" + node.value, ...children];
+      }).sort();
+    }
+    for (const { locale, messages } of translations) {
+      assert.ok(messages[key].trim(), `${locale}.${key} is empty`);
+      assert.deepEqual(
+        args(parse(value)), args(parse(messages[key])), `${locale}.${key}`,
+      );
+    }
+  }
+});
+
+test("Pharma translations are localized and navigation uses the translated page titles", () => {
+  const technicalLabels = new Set(["A–Z", "Z–A", "GMP CAPA", "Pharma"]);
+  for (const { locale, messages, menu } of translations) {
+    assert.equal(menu.title, messages["ui.pharma"], locale);
+    for (const page of pharmaPages) {
+      assert.equal(
+        menu[`links.${page.slug}`],
+        messages[`pages.${page.slug}.title`],
+        `${locale}.${page.slug}`,
+      );
+    }
+    if (locale === "en") continue;
+    for (const [key, value] of Object.entries(messages)) {
+      assert.ok(!/\?{3,}|\uFFFD/.test(value), `${locale}.${key} has corrupted text`);
+      if (technicalLabels.has(value)) continue;
+      assert.notEqual(value, english[key], `${locale}.${key} still uses English`);
+    }
   }
 });
 
@@ -112,15 +174,15 @@ test("Pharma rendered labels, dynamic record fields, guards and all 29 page titl
   for (const page of pharmaPages) {
     keys.add(`pages.${page.slug}.title`);
     keys.add(`pages.${page.slug}.description`);
-    assert.ok(catalogues[0].layout.header.modules.pharma.links[page.slug]);
-    assert.ok(catalogues[1].layout.header.modules.pharma.links[page.slug]);
+    for (const { locale, menu } of translations)
+      assert.ok(menu[`links.${page.slug}`], `${locale}.${page.slug}`);
   }
   const model = readFileSync("components/pharma/model.ts", "utf8");
   for (const match of model.matchAll(/(?:fail\(|return )"([a-z]+)"/g))
     keys.add("error." + match[1]);
   for (const key of keys) {
-    assert.ok(key in english, `Missing EN ${key}`);
-    assert.ok(key in bangla, `Missing BN ${key}`);
+    for (const { locale, messages } of translations)
+      assert.ok(key in messages, `Missing ${locale} ${key}`);
   }
   for (const [prefix, length] of [
     ["batch", 6],
@@ -129,9 +191,10 @@ test("Pharma rendered labels, dynamic record fields, guards and all 29 page titl
     ["tenderStage", 4],
   ] as const)
     for (let i = 0; i < length; i++)
-      assert.ok(
-        english[`${prefix}.stage${i}`] && bangla[`${prefix}.stage${i}`],
-      );
+      for (const { locale, messages } of translations)
+        assert.ok(
+          messages[`${prefix}.stage${i}`], `${locale}.${prefix}.stage${i}`,
+        );
 });
 
 test("Pharma menu preserves Medical College and Hospital as the final modules", () => {

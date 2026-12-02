@@ -14,7 +14,7 @@ import {
 import { recordsOf } from "../model";
 import { Target } from "lucide-react";
 export default function Tenders() {
-  const { t, state, role, number } = usePharma();
+  const { t, state, role, number, percent: formatPercent } = usePharma();
   const { rows, record, select } = useRecords("tenders-targets");
   if (!record) return null;
   const fulfilled = recordsOf(state, "distribution-genealogy")
@@ -53,7 +53,7 @@ export default function Tenders() {
         <Panel title={t("copy.targetLens")}>
           <Picker rows={rows} record={record} select={select} />
           <div className={css.dial}>
-            <strong>{number(percent)}%</strong>
+            <strong>{formatPercent(percent)}</strong>
             <small>
               {number(fulfilled)} / {number(Number(record.fields.quantity))}
             </small>

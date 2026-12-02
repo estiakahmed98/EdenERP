@@ -1,10 +1,12 @@
 "use client";
 import {
   useId,
+  useRef,
   useState,
   type ReactNode,
   type FormEvent,
   type ButtonHTMLAttributes,
+  type ComponentProps,
 } from "react";
 import { useFormatter, useLocale, useTranslations } from "next-intl";
 import { useSearchParams } from "next/navigation";
@@ -37,6 +39,7 @@ import {
   type Command,
 } from "./model";
 import css from "./pharma.module.css";
+import { nepaliDigits, nepaliNumber, nepaliTimestamp } from "./format";
 export { css };
 export function usePharma() {
   const t = useTranslations("pages.pharmaApp");
@@ -46,21 +49,29 @@ export function usePharma() {
     t,
     locale,
     ...usePharmaStore(),
-    number: (n: number) => formatter.number(n, { maximumFractionDigits: 2 }),
+    number: (n: number) =>
+      locale === "ne" ? nepaliNumber(n) : formatter.number(n, { maximumFractionDigits: 2 }),
     timestamp: (s: string) =>
-      formatter.dateTime(new Date(s), {
+      locale === "ne" ? nepaliTimestamp(s) : formatter.dateTime(new Date(s), {
         dateStyle: "medium",
         timeStyle: "short",
         timeZone: "Asia/Dhaka",
       }),
+    percent: (n: number) =>
+      locale === "ne" ? nepaliNumber(n / 100, true) :
+        formatter.number(n / 100, { style: "percent", maximumFractionDigits: 2 }),
     date: (s: string) =>
-      locale === "ne"
-        ? s
-        : formatter.dateTime(new Date(s + "T00:00:00Z"), {
-            dateStyle: "medium",
-            timeZone: "UTC",
-          }),
+      locale === "ne" ? nepaliDigits(s) : formatter.dateTime(new Date(s + "T00:00:00Z"), {
+        dateStyle: "medium",
+        timeZone: "UTC",
+      }),
   };
+}
+export function PharmaDialogContent(props: ComponentProps<typeof DialogContent>) {
+  const { locale } = usePharma();
+  return (
+    <DialogContent {...props} lang={locale} dir={locale === "ar" ? "rtl" : "ltr"} />
+  );
 }
 export function Button({
   children,
@@ -86,8 +97,29 @@ export function Field({
   children: ReactNode;
   hint?: string;
 }) {
+  const { t } = usePharma();
   return (
-    <label className={css.field}>
+    <label
+      className={css.field}
+      onInvalid={(event) => {
+        const input = event.target;
+        if (
+          input instanceof HTMLInputElement ||
+          input instanceof HTMLTextAreaElement ||
+          input instanceof HTMLSelectElement
+        )
+          input.setCustomValidity(t("error.input"));
+      }}
+      onInput={(event) => {
+        const input = event.target;
+        if (
+          input instanceof HTMLInputElement ||
+          input instanceof HTMLTextAreaElement ||
+          input instanceof HTMLSelectElement
+        )
+          input.setCustomValidity("");
+      }}
+    >
       <span>{label}</span>
       {children}
       {hint && <small>{hint}</small>}
@@ -225,7 +257,7 @@ export function RecordTools({
         open={editor !== null}
         onOpenChange={(open) => !open && setEditor(null)}
       >
-        <DialogContent className={css.dialog} closeLabel={t("ui.cancel")}>
+        <PharmaDialogContent className={css.dialog} closeLabel={t("ui.cancel")}>
           <DialogTitle>
             {t(editor === "edit" ? "ui.edit" : "ui.create")}
           </DialogTitle>
@@ -245,7 +277,7 @@ export function RecordTools({
               }}
             />
           )}
-        </DialogContent>
+        </PharmaDialogContent>
       </Dialog>
     </>
   );
@@ -262,6 +294,7 @@ function RecordEditor({
   save: (command: Command) => void;
 }) {
   const { t, state } = usePharma();
+  const fileInput = useRef<HTMLInputElement>(null);
   const [name, setName] = useState(record?.name ?? "");
   const template = record ?? recordsOf(state, kind)[0];
   const [fields, setFields] = useState<Fields>({ ...(template?.fields ?? {}) });
@@ -403,6 +436,8 @@ function RecordEditor({
       )}
       <Field label={t("ui.attachment")} hint={t("ui.metadataOnly")}>
         <input
+          ref={fileInput}
+          hidden
           type="file"
           accept=".pdf,.png,.jpg,.jpeg,.csv,.xlsx"
           onChange={(e) => {
@@ -414,6 +449,7 @@ function RecordEditor({
               ]);
           }}
         />
+        <Button onClick={() => fileInput.current?.click()}>{t("ui.chooseFile")}</Button>
       </Field>
       {files.map((f, i) => (
         <p key={`${i}:${f.name}`} className={css.file}>
@@ -469,7 +505,7 @@ export function ReasonAction({
         {t(`ui.${label}`)}
       </Button>
       <Dialog open={open} onOpenChange={setOpen}>
-        <DialogContent className={css.dialog} closeLabel={t("ui.cancel")}>
+        <PharmaDialogContent className={css.dialog} closeLabel={t("ui.cancel")}>
           <DialogTitle>{t(`ui.${label}`)}</DialogTitle>
           <DialogDescription>{t("ui.reviewReason")}</DialogDescription>
           <form
@@ -506,18 +542,18 @@ export function ReasonAction({
               </Button>
             </div>
           </form>
-        </DialogContent>
+        </PharmaDialogContent>
       </Dialog>
     </>
   );
 }
 export function ReviewActions({ record }: { record: PharmaRecord }) {
-  const { t, role } = usePharma();
+  const { t, role, number } = usePharma();
   return (
     <div className={css.reviewBar}>
       <Status record={record} />
       <span>
-        {t("ui.revision")} {record.revision}
+        {t("ui.revision")} {number(record.revision)}
       </span>
       {record.phase === "draft" && (
         <ReasonAction
@@ -748,7 +784,7 @@ export function RecordTable({
   kind: PharmaSlug;
   onSelect?: (id: string) => void;
 }) {
-  const { t, state } = usePharma();
+  const { t, state, locale, number } = usePharma();
   const [query, setQuery] = useState("");
   const [phase, setPhase] = useState("all");
   const [sort, setSort] = useState("asc");
@@ -758,11 +794,11 @@ export function RecordTable({
     .filter(
       (r) =>
         (r.id + " " + r.name)
-          .toLocaleLowerCase()
-          .includes(query.trim().toLocaleLowerCase()) &&
+          .toLocaleLowerCase(locale)
+          .includes(query.trim().toLocaleLowerCase(locale)) &&
         (phase === "all" || r.phase === phase),
     )
-    .sort((a, b) => (sort === "asc" ? 1 : -1) * a.name.localeCompare(b.name));
+    .sort((a, b) => (sort === "asc" ? 1 : -1) * a.name.localeCompare(b.name, locale));
   const current = Math.min(page, Math.max(0, Math.ceil(rows.length / 5) - 1));
   return (
     <div className={css.tableBlock}>
@@ -843,7 +879,7 @@ export function RecordTable({
                 <td>
                   <Status record={r} />
                 </td>
-                <td>{r.revision}</td>
+                <td>{number(r.revision)}</td>
                 <td>
                   {onSelect ? (
                     <Button onClick={() => onSelect(r.id)}>
@@ -864,7 +900,7 @@ export function RecordTable({
           {t("ui.previous")}
         </Button>
         <span>
-          {current + 1} / {Math.max(1, Math.ceil(rows.length / 5))}
+          {number(current + 1)} / {number(Math.max(1, Math.ceil(rows.length / 5)))}
         </span>
         <Button
           disabled={(current + 1) * 5 >= rows.length}

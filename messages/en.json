@@ -66430,6 +66430,7 @@
         "name": "Record name",
         "linkedRecords": "Linked records",
         "attachment": "Document reference",
+        "chooseFile": "Choose a document",
         "metadataOnly": "Attachment metadata only: PDF, PNG, JPG, CSV or XLSX, up to 2 MB each. File contents are not uploaded or stored.",
         "remove": "Remove reference",
         "save": "Save in demo session",

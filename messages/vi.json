@@ -724,6 +724,40 @@
             "governance": "Quản trị",
             "college-settings": "Cài đặt trường"
           }
+        },
+        "pharma": {
+          "title": "Quản lý dược phẩm",
+          "links": {
+            "sites-lines": "Cơ sở và dây chuyền",
+            "licences-supervisors": "Giấy phép và người giám sát",
+            "registrations": "Đăng ký sản phẩm",
+            "approved-sources": "Nguồn cung đã phê duyệt",
+            "quarantine-release": "Biệt trữ và cho phép xuất dùng",
+            "specifications": "Tiêu chuẩn chất lượng",
+            "retained-samples": "Mẫu lưu",
+            "master-formulas": "Công thức gốc",
+            "packaging-instructions": "Hướng dẫn đóng gói",
+            "batch-records": "Hồ sơ lô",
+            "equipment-cleaning": "Thiết bị và vệ sinh",
+            "distribution-genealogy": "Phân phối và truy xuất lô",
+            "recalls": "Thu hồi",
+            "deviations-oos": "Sai lệch và kết quả ngoài tiêu chuẩn (OOS)",
+            "gmp-capa": "Hành động khắc phục và phòng ngừa theo GMP (CAPA)",
+            "change-control": "Kiểm soát thay đổi",
+            "complaints": "Khiếu nại",
+            "product-quality-review": "Tổng kết chất lượng sản phẩm",
+            "stability": "Độ ổn định",
+            "environment-calibration": "Môi trường và hiệu chuẩn",
+            "validation-training": "Thẩm định và đào tạo",
+            "narcotics": "Thuốc gây nghiện",
+            "pharmacovigilance-export": "Cảnh giác dược và xuất khẩu",
+            "field-force": "Đội ngũ thị trường",
+            "samples-promotion": "Mẫu và xúc tiến",
+            "tenders-targets": "Đấu thầu và mục tiêu",
+            "market-incentives": "Thị trường và chính sách thưởng",
+            "signatures-audit-trail": "Chữ ký và dấu vết kiểm toán",
+            "pharma-settings": "Cài đặt dược phẩm"
+          }
         }
       },
       "mobileMenuLabel": "Bật/tắt menu"
@@ -66402,6 +66436,473 @@
         "cta": {
           "title": "Cùng chúng tôi thiết lập quầy thuốc của bạn",
           "body": "Chúng tôi sẽ trình bày thanh toán, quản lý lô và cảnh báo đặt hàng với một số loại thuốc của bạn."
+        }
+      }
+    },
+    "pharmaApp": {
+      "group": {
+        "manufacturing": "Sản xuất và quản lý pháp quy",
+        "quality": "Chất lượng và tuân thủ",
+        "commercial": "Kinh doanh và hoạt động thị trường",
+        "administration": "Quản trị và kiểm soát"
+      },
+      "role": {
+        "operator": "Nhân viên vận hành bản demo",
+        "reviewer": "Người xét duyệt bản demo",
+        "observer": "Người quan sát chỉ có quyền đọc"
+      },
+      "phase": {
+        "draft": "Bản nháp",
+        "review": "Chờ xét duyệt",
+        "approved": "Đã phê duyệt",
+        "quarantined": "Đang biệt trữ",
+        "released": "Đã cho phép xuất dùng",
+        "closed": "Đã đóng",
+        "archived": "Đã lưu trữ"
+      },
+      "ui": {
+        "pharma": "Quản lý dược phẩm",
+        "navigation": "Đường dẫn điều hướng",
+        "demoRole": "Vai trò trong phiên demo",
+        "print": "In không gian làm việc",
+        "reset": "Đặt lại bản demo",
+        "preview": "Demo tương tác · Các bản ghi DEMO là dữ liệu giả định. Thay đổi chỉ được giữ khi bạn điều hướng trong phiên này và sẽ bị xóa khi tải lại trang. Các vai trò được mô phỏng; không có kết nối cơ sở dữ liệu sản xuất hay thẩm định theo yêu cầu pháp quy.",
+        "sessionEvents": "Số sự kiện trong phiên: {count}",
+        "continue": "Không gian làm việc tiếp theo",
+        "exploreRelated": "Khám phá các phân hệ liên quan",
+        "manufacturing": "Sản xuất",
+        "inventory": "Tồn kho",
+        "integrationNote": "Các liên kết này mở trang sản phẩm hiện có; chưa kết nối đồng bộ dữ liệu bên ngoài.",
+        "resetConfirm": "Xóa toàn bộ thay đổi và sự kiện kiểm toán trong phiên demo này? Thao tác này không ảnh hưởng đến bản ghi sản xuất thực tế.",
+        "confirmReset": "Xóa phiên và bắt đầu lại",
+        "cancel": "Hủy",
+        "record": "Mã bản ghi",
+        "records": "Bản ghi",
+        "create": "Tạo bản ghi demo",
+        "edit": "Sửa bản nháp",
+        "demoForm": "Chỉ sử dụng thông tin giả định. Thao tác lưu cập nhật phiên trình duyệt này, không cập nhật hệ thống sản xuất thực tế.",
+        "name": "Tên bản ghi",
+        "linkedRecords": "Bản ghi liên kết",
+        "attachment": "Tham chiếu tài liệu",
+        "chooseFile": "Chọn tài liệu",
+        "metadataOnly": "Chỉ lưu siêu dữ liệu tệp đính kèm: PDF, PNG, JPG, CSV hoặc XLSX, tối đa 2 MB mỗi tệp. Nội dung tệp không được tải lên hay lưu trữ.",
+        "remove": "Xóa tham chiếu",
+        "save": "Lưu vào phiên demo",
+        "reviewReason": "Ghi lý do ngắn gọn. Thao tác này tạo sự kiện kiểm toán trong phiên, không phải chữ ký điện tử có giá trị ràng buộc pháp lý.",
+        "reason": "Lý do / ghi chú xét duyệt",
+        "confirmDemo": "Xác nhận thao tác demo",
+        "revision": "Phiên bản sửa đổi",
+        "observation": "Giá trị đo",
+        "capture": "Ghi nhận phép đo",
+        "trend": "Xu hướng đo lường",
+        "empty": "Không có bản ghi để hiển thị.",
+        "details": "Chi tiết bản ghi",
+        "maker": "Người lập",
+        "supersedes": "Sửa đổi bản ghi gốc",
+        "search": "Tìm bản ghi",
+        "status": "Trạng thái",
+        "all": "Tất cả",
+        "sort": "Sắp xếp theo tên",
+        "ascending": "Tên tăng dần",
+        "descending": "Tên giảm dần",
+        "export": "Xuất CSV",
+        "select": "Chọn",
+        "previous": "Trước",
+        "next": "Tiếp",
+        "yes": "Có",
+        "no": "Không",
+        "saved": "Đã lưu vào phiên demo này.",
+        "resetDone": "Đã đặt lại phiên demo.",
+        "amend": "Tạo phiên bản sửa đổi",
+        "submit": "Gửi xét duyệt",
+        "approve": "Phê duyệt bản ghi demo",
+        "archive": "Lưu trữ bản ghi",
+        "advance": "Chuyển bước quy trình",
+        "release": "Cho phép xuất dùng sau xét duyệt",
+        "close": "Đóng bản ghi",
+        "effectiveness": "Xác minh hiệu lực",
+        "available": "Số dư khả dụng",
+        "units": "đơn vị demo",
+        "recallHold": "Tạm giữ để thu hồi: đã chặn phân phối.",
+        "openWorkbench": "Mở không gian xét duyệt xuất dùng",
+        "openDossier": "Mở hồ sơ",
+        "openCase": "Mở ca",
+        "openInvestigation": "Tạo điều tra",
+        "viewInvestigation": "Xem điều tra",
+        "createCapa": "Tạo CAPA liên kết",
+        "openCapa": "Mở CAPA",
+        "complete": "Hoàn tất",
+        "loadScenario": "Tải kịch bản",
+        "direction": "Loại biến động",
+        "receipt": "Nhập",
+        "issue": "Xuất",
+        "reference": "Tham chiếu",
+        "recordMovement": "Ghi nhận biến động demo",
+        "referenceDate": "Ngày tham chiếu lập kế hoạch",
+        "viewDate": "Ngày tham chiếu xét duyệt",
+        "actor": "Người thực hiện",
+        "action": "Thao tác",
+        "timestamp": "Thời điểm ghi nhận",
+        "inspect": "Kiểm tra thay đổi",
+        "before": "Trước",
+        "after": "Sau",
+        "checkedOut": "Đã lấy ra",
+        "onShelf": "Trên kệ",
+        "checkoutSample": "Lấy mẫu ra",
+        "returnSample": "Trả mẫu",
+        "expired": "Đã hết hạn",
+        "inDate": "Còn hiệu lực",
+        "reviewSoon": "Sắp đến hạn xét duyệt",
+        "loading": "Đang tải không gian làm việc dược phẩm…",
+        "loadError": "Không thể tải không gian làm việc. Vui lòng thử lại.",
+        "retry": "Thử lại",
+        "clean": "Đã xác minh vệ sinh",
+        "needsCleaning": "Cần xét duyệt vệ sinh",
+        "pending": "Đang chờ",
+        "previewShort": "Demo theo phiên · Bản ghi giả định · Tải lại sẽ xóa thay đổi. Xem chi tiết"
+      },
+      "field": {
+        "quantity": "Số lượng",
+        "area": "Mã khu vực / dây chuyền",
+        "date": "Ngày đến hạn / hết hiệu lực",
+        "supervisor": "Tham chiếu người giám sát",
+        "market": "Tham chiếu thị trường",
+        "material": "Tham chiếu nguyên liệu",
+        "supplier": "Tham chiếu nhà cung cấp",
+        "lower": "Giới hạn dưới",
+        "upper": "Giới hạn trên",
+        "unit": "Đơn vị đo",
+        "checkedOut": "Mẫu đã được lấy ra",
+        "componentA": "Thành phần demo A (%)",
+        "componentB": "Thành phần demo B (%)",
+        "stage": "Chỉ số giai đoạn quy trình",
+        "clean": "Đã xác minh vệ sinh",
+        "customer": "Tham chiếu khách hàng",
+        "scope": "Tham chiếu phạm vi thu hồi",
+        "note": "Ghi chú / tóm tắt bằng chứng",
+        "effective": "Đã xác minh hiệu lực",
+        "snapshot": "Ảnh chụp dữ liệu xét duyệt trong phiên",
+        "staff": "Tham chiếu nhân viên",
+        "territory": "Mã địa bàn",
+        "stock": "Mức trần tồn kho demo",
+        "representative": "Tham chiếu trình dược viên",
+        "value": "Giá trị demo (BDT)",
+        "target": "Mục tiêu (BDT)",
+        "actual": "Thực tế (BDT)",
+        "rate": "Tỷ lệ thưởng (%)",
+        "cap": "Mức trần thưởng (BDT)"
+      },
+      "check": {
+        "lineClear": "Đã ghi nhận dọn quang dây chuyền",
+        "labels": "Đã kiểm tra phiên bản nhãn",
+        "reconciliation": "Đã hoàn tất đối chiếu vật liệu đóng gói",
+        "cleaning": "Đã hoàn tất vệ sinh",
+        "inspection": "Đã ghi nhận kiểm tra",
+        "log": "Đã xét duyệt nhật ký thiết bị",
+        "rootCause": "Đã lập hồ sơ nguyên nhân gốc",
+        "implementation": "Đã ghi nhận triển khai",
+        "impact": "Đã hoàn tất đánh giá tác động",
+        "documents": "Đã xét duyệt tài liệu hỗ trợ",
+        "market": "Đã kiểm tra thông tin thị trường",
+        "identity": "Đã xác minh nhận dạng sản phẩm",
+        "protocol": "Đã xét duyệt đề cương",
+        "evidence": "Đã ghi nhận bằng chứng đào tạo",
+        "competency": "Đã xét duyệt năng lực",
+        "triage": "Đã phân loại sơ bộ ca an toàn",
+        "verification": "Xác minh độc lập",
+        "batchQC": "Đã xét duyệt kiểm soát chất lượng trong quá trình",
+        "effectiveness": "Đã xác minh hiệu lực"
+      },
+      "error": {
+        "role": "Chuyển sang vai trò demo phù hợp để thực hiện thao tác này.",
+        "input": "Kiểm tra các trường bắt buộc, ngày và giá trị tham chiếu.",
+        "number": "Nhập các số hữu hạn trong phạm vi demo cho phép.",
+        "quantity": "Số lượng phải lớn hơn không.",
+        "limits": "Giới hạn dưới phải nhỏ hơn giới hạn trên.",
+        "formula": "Tổng tỷ lệ các thành phần demo phải bằng 100%.",
+        "stock": "Số lượng yêu cầu vượt quá số dư demo khả dụng.",
+        "missing": "Không tìm thấy bản ghi.",
+        "stale": "Bản ghi đã thay đổi. Hãy mở lại trước khi thử lần nữa.",
+        "locked": "Bản ghi được bảo vệ ở giai đoạn hiện tại. Hãy tạo phiên bản sửa đổi nếu được hỗ trợ.",
+        "workflow": "Hoàn thành các bước quy trình bắt buộc trước khi thực hiện thao tác này.",
+        "file": "Chọn tham chiếu tài liệu được hỗ trợ, tối đa 2 MB mỗi tệp.",
+        "reason": "Nhập lý do gồm ít nhất ba ký tự.",
+        "checks": "Hoàn thành các kiểm tra hoặc xác nhận bắt buộc trước.",
+        "review": "Thao tác này cần người xét duyệt demo độc lập ở đúng giai đoạn xét duyệt.",
+        "batch": "Liên kết lô đã được phép xuất xưởng và không thuộc diện thu hồi.",
+        "expired": "Bản ghi đã hết hiệu lực tính đến ngày tham chiếu lập kế hoạch.",
+        "relation": "Chọn các bản ghi liên kết bắt buộc.",
+        "duplicate": "Đã có phép đo được ghi nhận cho ngày này.",
+        "dependencies": "Bản ghi liên kết bắt buộc đang thiếu, hết hạn hoặc chưa được phê duyệt / cho phép xuất dùng.",
+        "quality": "Chưa đáp ứng đầy đủ yêu cầu về bằng chứng chất lượng, xét duyệt hoặc hiệu lực.",
+        "referenced": "Có bản ghi đang hoạt động khác tham chiếu đến bản ghi này; không thể lưu trữ."
+      },
+      "action": {
+        "create": "Đã tạo bản ghi",
+        "edit": "Đã sửa bản nháp",
+        "submit": "Đã gửi xét duyệt",
+        "approve": "Đã phê duyệt kết quả xét duyệt",
+        "amend": "Đã tạo phiên bản sửa đổi",
+        "archive": "Đã lưu trữ bản ghi",
+        "advance": "Đã chuyển bước quy trình",
+        "release": "Đã ghi nhận cho phép xuất dùng",
+        "close": "Đã đóng bản ghi",
+        "check": "Đã cập nhật danh sách kiểm tra",
+        "observe": "Đã ghi nhận phép đo",
+        "effectiveness": "Đã xác minh hiệu lực",
+        "custody": "Đã cập nhật thông tin quản lý mẫu",
+        "movement": "Đã ghi nhận biến động",
+        "settings": "Đã cập nhật cài đặt"
+      },
+      "batch": {
+        "stage0": "Chuẩn bị",
+        "stage1": "Cân chia nguyên liệu",
+        "stage2": "Chế biến",
+        "stage3": "Kiểm soát chất lượng trong quá trình",
+        "stage4": "Đóng gói",
+        "stage5": "Xét duyệt xuất xưởng"
+      },
+      "investigation": {
+        "stage0": "Tiếp nhận",
+        "stage1": "Đánh giá",
+        "stage2": "Điều tra",
+        "stage3": "Xét duyệt phương án xử lý"
+      },
+      "fieldStage": {
+        "stage0": "Đã lên kế hoạch",
+        "stage1": "Đã bắt đầu",
+        "stage2": "Đã ghi nhận chuyến thăm",
+        "stage3": "Theo dõi"
+      },
+      "tenderStage": {
+        "stage0": "Cơ hội",
+        "stage1": "Chuẩn bị",
+        "stage2": "Xét duyệt hồ sơ dự thầu",
+        "stage3": "Đã ghi nhận quyết định"
+      },
+      "copy": {
+        "facilityLayout": "Sơ đồ cơ sở và dây chuyền",
+        "lineProfile": "Hồ sơ dây chuyền",
+        "plannedCapacity": "Công suất demo theo kế hoạch",
+        "capacityNote": "Công suất chỉ mang tính minh họa; không đo mức sử dụng thực tế.",
+        "reviewCalendar": "Lịch xét duyệt",
+        "expiryTimeline": "Dòng thời gian hiệu lực",
+        "expiryNote": "So sánh các ngày với ngày xét duyệt đã chọn. Đây là tham chiếu giả định, không phải giấy phép đã được xác minh.",
+        "dossierIndex": "Danh mục hồ sơ đăng ký",
+        "dossierChecklist": "Danh sách kiểm tra xét duyệt hồ sơ",
+        "registrationNote": "Theo dõi mức độ sẵn sàng nội bộ tại đây. Không thực hiện nộp hồ sơ cho cơ quan quản lý hay đăng ký sản phẩm.",
+        "sourcingMatrix": "Ma trận đánh giá nhà cung cấp",
+        "sourceNote": "Chọn nhà cung cấp để kiểm tra hồ sơ đánh giá và các lần nhập nguyên liệu liên kết.",
+        "sourceReview": "Xét duyệt nguồn cung",
+        "downstreamLots": "Lô nguyên liệu liên kết",
+        "lotQueue": "Danh sách biệt trữ",
+        "quarantineNote": "Việc cho phép xuất dùng yêu cầu nguồn đã được phê duyệt và còn hiệu lực, tiêu chuẩn đã phê duyệt cùng các phép đo được ghi nhận đạt yêu cầu.",
+        "releaseBench": "Không gian xét duyệt xuất dùng nguyên liệu",
+        "acceptanceWindow": "Giới hạn tiêu chuẩn",
+        "limitsNote": "Mọi giới hạn và đơn vị đều là giá trị demo giả định, không phải tiêu chuẩn dược phẩm.",
+        "demonstrationRange": "Khoảng chấp nhận minh họa",
+        "sampleShelf": "Kệ mẫu lưu",
+        "custodyDesk": "Quản lý mẫu",
+        "retentionNote": "Ghi nhận mỗi lần lấy ra và trả lại. Ngày lưu mẫu là giá trị lập kế hoạch minh họa, không phải lịch theo quy định pháp luật.",
+        "sampleHistory": "Lịch sử quản lý mẫu",
+        "compositionStudio": "Thành phần công thức",
+        "scaleFormula": "Điều chỉnh quy mô công thức demo",
+        "plannedQuantity": "Sản lượng theo kế hoạch",
+        "formulaNote": "Thành phần A và B là các thành phần trơ dùng để minh họa. Đây không phải công thức thuốc thực tế hay hướng dẫn pha chế.",
+        "packLine": "Điểm kiểm tra đóng gói",
+        "packagingNote": "Ghi nhận dọn quang dây chuyền, xét duyệt nhãn và đối chiếu trước khi gửi hướng dẫn để xét duyệt.",
+        "batchLifecycle": "Vòng đời lô",
+        "batchNote": "Giai đoạn tiếp theo kiểm tra hồ sơ nguyên liệu, công thức và vệ sinh liên kết. Người xét duyệt phải ghi nhận kiểm soát chất lượng trước khi đóng gói và xuất xưởng cuối cùng.",
+        "cleaningTurnaround": "Chuẩn bị thiết bị cho lần sử dụng tiếp theo",
+        "equipmentLog": "Lịch sử vệ sinh và kiểm tra",
+        "genealogyTree": "Phả hệ lô",
+        "materialOrigin": "Nguồn gốc nguyên liệu",
+        "linkBatch": "Liên kết một lô sản xuất để xem chuỗi truy xuất của lô.",
+        "recallScope": "Phạm vi thu hồi",
+        "affectedShipments": "Lô hàng bị ảnh hưởng",
+        "acknowledged": "Đã xác nhận",
+        "recallNote": "Phê duyệt sẽ chặn phân phối tiếp lô liên kết. Để đóng, cần xác nhận từng lô hàng bị ảnh hưởng đã được phê duyệt; không gửi thông báo ra bên ngoài.",
+        "contactReconciliation": "Xác nhận lô hàng",
+        "investigationBoard": "Bảng điều tra",
+        "investigationDesk": "Không gian điều tra",
+        "deviationNote": "Tiến hành điều tra, lập hồ sơ kết quả và đóng CAPA liên kết trước khi đóng sai lệch.",
+        "causeToAction": "Từ nguyên nhân gốc đến hành động",
+        "effectivenessDesk": "Xét duyệt hiệu lực",
+        "capaNote": "Lập hồ sơ nguyên nhân và triển khai, gửi xét duyệt rồi yêu cầu người xét duyệt xác minh hiệu lực trước khi đóng.",
+        "impactReview": "Tác động của thay đổi",
+        "controlledChange": "Quy trình thay đổi có kiểm soát",
+        "changeNote": "Đánh giá tác động và tài liệu trước khi phê duyệt. Sau đó ghi nhận triển khai và xác minh độc lập trước khi đóng.",
+        "complaintInbox": "Hộp tiếp nhận khiếu nại",
+        "resolutionDesk": "Không gian xử lý",
+        "complaintNote": "Không nhập thông tin nhận dạng bệnh nhân vào bản demo công khai này. Liên kết điều tra khi cần và ghi nhận cách xử lý.",
+        "reviewLens": "Tổng quan xét duyệt sản phẩm",
+        "pqrNote": "Số liệu chỉ bao gồm phiên demo này. Ảnh chụp dữ liệu đã phê duyệt giữ lại các số liệu đó; đây không phải báo cáo tổng kết chất lượng sản phẩm đầy đủ theo lịch sử.",
+        "signalLedger": "Bản ghi chất lượng liên kết",
+        "freezeReview": "Ảnh chụp dữ liệu xét duyệt đã lưu",
+        "studySchedule": "Lịch nghiên cứu",
+        "stabilityTrend": "Xu hướng độ ổn định",
+        "stabilityNote": "Ghi nhận một phép đo cho mỗi ngày. Giá trị vượt giới hạn nghiên cứu minh họa có thể mở một điều tra liên kết.",
+        "outsideLimits": "Một giá trị đã ghi nhận nằm ngoài giới hạn demo.",
+        "environmentGrid": "Điểm giám sát",
+        "monitoringBench": "Số liệu môi trường",
+        "calibrationWindow": "Ngày xét duyệt hiệu chuẩn",
+        "calibrationNote": "Số liệu và ngày được nhập thủ công. Không kết nối cảm biến, thiết bị đo hay dịch vụ hiệu chuẩn.",
+        "competencyMatrix": "Ma trận đào tạo và năng lực",
+        "trainingEvidence": "Bằng chứng đào tạo",
+        "assessorReview": "Xét duyệt của người đánh giá",
+        "trainingNote": "Xét duyệt đề cương, bằng chứng và danh sách kiểm tra năng lực. Phê duyệt demo không phải chứng nhận chuyên môn hay thẩm định theo yêu cầu pháp quy.",
+        "controlledBalance": "Số dư nguyên liệu được kiểm soát",
+        "controlledNote": "Số dư đầu kỳ 100 đơn vị là giả định. Không đại diện cho giấy phép chất gây nghiện, giao dịch mua, đơn thuốc hay báo cáo pháp lý.",
+        "movementDesk": "Không gian nhập và xuất",
+        "appendOnlyLedger": "Sổ biến động trong phiên",
+        "safetyInbox": "Hộp tiếp nhận ca an toàn",
+        "pvNote": "Chỉ dùng tham chiếu ca giả định và ẩn danh. Bản demo không nộp báo cáo an toàn hay tài liệu xuất khẩu cho bất kỳ cơ quan nào.",
+        "exportReadiness": "Xét duyệt mức độ sẵn sàng xuất khẩu",
+        "territoryPlan": "Kế hoạch địa bàn",
+        "plannedCalls": "Chuyến thăm theo kế hoạch",
+        "visitJourney": "Quy trình chuyến thăm",
+        "visitNotes": "Ghi chú chuyến thăm",
+        "fieldNote": "Kế hoạch thăm viếng thủ công với mã địa bàn giả định. Không kết nối theo dõi GPS, dữ liệu nhân viên y tế hay nhắn tin bên ngoài.",
+        "allocationBalance": "Số dư phân bổ mẫu",
+        "samplesNote": "Các phân bổ dùng chung một quỹ giả định 100 đơn vị demo. Khi phê duyệt sẽ kiểm tra số dư còn lại; không thực hiện xuất kho thực tế.",
+        "promotionReview": "Xét duyệt phân bổ",
+        "bidPipeline": "Tiến trình đấu thầu",
+        "targetLens": "Mức hoàn thành so với mục tiêu",
+        "bidReview": "Xét duyệt quyết định đấu thầu",
+        "tenderNote": "Tiến hành quy trình dự thầu trước khi phê duyệt. Chỉ tính các lô hàng đã phê duyệt và được liên kết rõ ràng với gói thầu này vào mức hoàn thành.",
+        "incentiveSimulator": "Công cụ tính kịch bản thưởng",
+        "incentiveNote": "Mọi giá trị đều mang tính minh họa. Công cụ không ghi sổ lương, hoa hồng hay bút toán kế toán.",
+        "incentiveFormula": "Phần thực hiện vượt mục tiêu dương × tỷ lệ, tối đa bằng mức trần đã chọn.",
+        "savedScenario": "Kịch bản demo đã lưu",
+        "reviewAttestations": "Xác nhận xét duyệt và kiểm toán phiên",
+        "auditNote": "Các sự kiện chỉ được ghi thêm trong hệ thống demo này. Phiên trình duyệt không phải kho kiểm toán chống sửa đổi hay dịch vụ chữ ký điện tử.",
+        "eventTimeline": "Dòng thời gian hoạt động",
+        "revisionDifference": "So sánh trước và sau thay đổi",
+        "planningConfiguration": "Cấu hình lập kế hoạch",
+        "reviewDays": "Khoảng thời gian xét duyệt sắp tới (ngày)",
+        "retentionDays": "Khoảng thời gian lập kế hoạch lưu mẫu (ngày)",
+        "controlBoundaries": "Giới hạn kiểm soát của bản demo",
+        "settingsNote": "Các cài đặt chỉ ảnh hưởng đến lập kế hoạch trong phiên. Không thay đổi quy định pháp lý, chính sách lưu mẫu thực tế hay cấu hình sản xuất.",
+        "permissionsNote": "Có thể tự do chuyển đổi vai trò demo. Kiểm soát truy cập thực tế cần phân quyền phía máy chủ dựa trên xác thực.",
+        "validationNote": "Để dùng trong sản xuất thực tế, cần thiết kế riêng hệ thống phụ trợ, kiểm soát truy cập, bằng chứng thẩm định và đánh giá pháp quy được lập thành hồ sơ.",
+        "retentionHorizon": "Phạm vi thời gian lập kế hoạch"
+      },
+      "pages": {
+        "sites-lines": {
+          "title": "Cơ sở và dây chuyền",
+          "description": "Khám phá công suất cơ sở và xét duyệt từng dây chuyền sản xuất."
+        },
+        "licences-supervisors": {
+          "title": "Giấy phép và người giám sát",
+          "description": "Theo dõi ngày hiệu lực và tham chiếu người giám sát trên cùng một lịch xét duyệt."
+        },
+        "registrations": {
+          "title": "Đăng ký sản phẩm",
+          "description": "Sắp xếp hồ sơ sản phẩm và ghi nhận mức độ sẵn sàng đăng ký nội bộ."
+        },
+        "approved-sources": {
+          "title": "Nguồn cung đã phê duyệt",
+          "description": "Xét duyệt năng lực nhà cung cấp và truy xuất các lô nguyên liệu liên kết."
+        },
+        "quarantine-release": {
+          "title": "Biệt trữ và cho phép xuất dùng",
+          "description": "Liên kết phê duyệt nguồn cung, tiêu chuẩn và bằng chứng kiểm nghiệm trước khi cho phép xuất dùng nguyên liệu."
+        },
+        "specifications": {
+          "title": "Tiêu chuẩn chất lượng",
+          "description": "Duy trì các giới hạn được kiểm soát bằng quy trình sửa đổi và xét duyệt rõ ràng."
+        },
+        "retained-samples": {
+          "title": "Mẫu lưu",
+          "description": "Theo dõi quản lý mẫu, thời hạn lưu và lịch sử lấy mẫu ra."
+        },
+        "master-formulas": {
+          "title": "Công thức gốc",
+          "description": "Xét duyệt thành phần công thức và tìm hiểu cách điều chỉnh quy mô lô theo tỷ lệ."
+        },
+        "packaging-instructions": {
+          "title": "Hướng dẫn đóng gói",
+          "description": "Kết hợp dọn quang dây chuyền, kiểm tra nhãn và đối chiếu trong cùng một lần xét duyệt."
+        },
+        "batch-records": {
+          "title": "Hồ sơ lô",
+          "description": "Theo dõi quy trình sản xuất liên kết từ chuẩn bị đến xuất xưởng."
+        },
+        "equipment-cleaning": {
+          "title": "Thiết bị và vệ sinh",
+          "description": "Kiểm tra mức độ sẵn sàng của thiết bị và xét duyệt bằng chứng vệ sinh trước khi sử dụng."
+        },
+        "distribution-genealogy": {
+          "title": "Phân phối và truy xuất lô",
+          "description": "Truy xuất nguồn gốc nguyên liệu, lô sản xuất và lô hàng đã phê duyệt."
+        },
+        "recalls": {
+          "title": "Thu hồi",
+          "description": "Xác định lô hàng bị ảnh hưởng và đối chiếu các xác nhận thu hồi."
+        },
+        "deviations-oos": {
+          "title": "Sai lệch và kết quả ngoài tiêu chuẩn (OOS)",
+          "description": "Điều tra sai lệch và kết quả ngoài tiêu chuẩn cùng CAPA liên kết."
+        },
+        "gmp-capa": {
+          "title": "Hành động khắc phục và phòng ngừa theo GMP (CAPA)",
+          "description": "Liên kết nguyên nhân gốc, hành động khắc phục và xác minh hiệu lực."
+        },
+        "change-control": {
+          "title": "Kiểm soát thay đổi",
+          "description": "Đánh giá tác động, phê duyệt thay đổi và xác minh triển khai độc lập."
+        },
+        "complaints": {
+          "title": "Khiếu nại",
+          "description": "Xét duyệt khiếu nại sản phẩm cùng điều tra liên kết và ghi chú xử lý."
+        },
+        "product-quality-review": {
+          "title": "Tổng kết chất lượng sản phẩm",
+          "description": "Tổng hợp các tín hiệu chất lượng trong phiên vào ảnh chụp dữ liệu xét duyệt được lưu giữ."
+        },
+        "stability": {
+          "title": "Độ ổn định",
+          "description": "Ghi nhận số liệu theo lịch, xem xét xu hướng và điều tra các trường hợp vượt giới hạn."
+        },
+        "environment-calibration": {
+          "title": "Môi trường và hiệu chuẩn",
+          "description": "Xét duyệt số liệu giám sát cùng ngày lập kế hoạch hiệu chuẩn."
+        },
+        "validation-training": {
+          "title": "Thẩm định và đào tạo",
+          "description": "Sắp xếp đề cương, bằng chứng và xét duyệt năng lực nhân viên."
+        },
+        "narcotics": {
+          "title": "Thuốc gây nghiện",
+          "description": "Khám phá sổ nhập xuất nguyên liệu được kiểm soát bằng đơn vị giả định."
+        },
+        "pharmacovigilance-export": {
+          "title": "Cảnh giác dược và xuất khẩu",
+          "description": "Xét duyệt ca an toàn ẩn danh và mức độ sẵn sàng xuất khẩu nội bộ."
+        },
+        "field-force": {
+          "title": "Đội ngũ thị trường",
+          "description": "Lập kế hoạch thăm viếng địa bàn và ghi nhận theo dõi theo quy trình rõ ràng."
+        },
+        "samples-promotion": {
+          "title": "Mẫu và xúc tiến",
+          "description": "Xét duyệt phân bổ mẫu theo quỹ demo khả dụng."
+        },
+        "tenders-targets": {
+          "title": "Đấu thầu và mục tiêu",
+          "description": "Theo dõi quyết định dự thầu và mức hoàn thành của lô hàng liên kết so với mục tiêu."
+        },
+        "market-incentives": {
+          "title": "Thị trường và chính sách thưởng",
+          "description": "Khám phá các kịch bản minh bạch về mục tiêu, tỷ lệ và mức trần."
+        },
+        "signatures-audit-trail": {
+          "title": "Chữ ký và dấu vết kiểm toán",
+          "description": "Kiểm tra xác nhận xét duyệt trong phiên và bản ghi trước, sau thay đổi."
+        },
+        "pharma-settings": {
+          "title": "Cài đặt dược phẩm",
+          "description": "Đặt ngày lập kế hoạch trong phiên và kiểm tra phạm vi của bản demo."
         }
       }
     }

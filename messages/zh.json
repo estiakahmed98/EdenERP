@@ -725,6 +725,40 @@
             "governance": "治理",
             "college-settings": "学院设置"
           }
+        },
+        "pharma": {
+          "title": "制药管理",
+          "links": {
+            "sites-lines": "厂区与产线",
+            "licences-supervisors": "许可证与主管",
+            "registrations": "产品注册",
+            "approved-sources": "合格来源",
+            "quarantine-release": "隔离与放行",
+            "specifications": "质量标准",
+            "retained-samples": "留样管理",
+            "master-formulas": "主配方",
+            "packaging-instructions": "包装指令",
+            "batch-records": "批记录",
+            "equipment-cleaning": "设备与清洁",
+            "distribution-genealogy": "分销与批次追溯",
+            "recalls": "召回管理",
+            "deviations-oos": "偏差与超标结果（OOS）",
+            "gmp-capa": "GMP 纠正与预防措施（CAPA）",
+            "change-control": "变更控制",
+            "complaints": "投诉管理",
+            "product-quality-review": "产品质量回顾",
+            "stability": "稳定性研究",
+            "environment-calibration": "环境监测与校准",
+            "validation-training": "验证与培训",
+            "narcotics": "麻醉药品管理",
+            "pharmacovigilance-export": "药物警戒与出口",
+            "field-force": "外勤团队",
+            "samples-promotion": "样品与推广",
+            "tenders-targets": "招投标与目标",
+            "market-incentives": "市场与激励",
+            "signatures-audit-trail": "签名与审计追踪",
+            "pharma-settings": "制药设置"
+          }
         }
       },
       "mobileMenuLabel": "切换菜单"
@@ -67555,7 +67589,474 @@
           "body": "我们将用贵店的部分药品，演示收银开单、批号管理和补货预警。"
         }
       }
+    },
+  "pharmaApp": {
+    "group": {
+      "manufacturing": "生产与法规事务",
+      "quality": "质量与合规",
+      "commercial": "商务与外勤运营",
+      "administration": "管理与控制"
+    },
+    "role": {
+      "operator": "演示操作员",
+      "reviewer": "演示审核员",
+      "observer": "只读观察员"
+    },
+    "phase": {
+      "draft": "草稿",
+      "review": "待审核",
+      "approved": "已批准",
+      "quarantined": "已隔离",
+      "released": "已放行",
+      "closed": "已关闭",
+      "archived": "已归档"
+    },
+    "ui": {
+      "pharma": "制药管理",
+      "navigation": "面包屑导航",
+      "demoRole": "本次演示角色",
+      "print": "打印工作区",
+      "reset": "重置演示",
+      "preview": "交互演示 · 所有 DEMO 记录均为虚构。更改仅在本次会话导航期间保留，重新加载后即清除。角色为模拟设置，未连接生产数据库，也未经法规验证。",
+      "sessionEvents": "本次会话共 {count} 个事件",
+      "continue": "下一个工作区",
+      "exploreRelated": "查看相关模块",
+      "manufacturing": "生产管理",
+      "inventory": "库存管理",
+      "integrationNote": "这些链接打开现有产品页面，未连接外部数据同步服务。",
+      "resetConfirm": "是否清除此演示会话中的所有更改和审计事件？此操作不会影响任何生产记录。",
+      "confirmReset": "清除会话并重新开始",
+      "cancel": "取消",
+      "record": "记录编号",
+      "records": "记录列表",
+      "create": "创建演示记录",
+      "edit": "编辑草稿",
+      "demoForm": "请仅使用虚构信息。保存仅更新当前浏览器会话，不会更新生产系统。",
+      "name": "记录名称",
+      "linkedRecords": "关联记录",
+      "attachment": "文档引用",
+        "chooseFile": "选择文档",
+      "metadataOnly": "仅保留附件元数据：支持 PDF、PNG、JPG、CSV 或 XLSX，每个文件不超过 2 MB。文件内容不会上传或存储。",
+      "remove": "移除引用",
+      "save": "保存至演示会话",
+      "reviewReason": "请简要说明原因。此操作生成会话审计事件，不构成具有法律约束力的电子签名。",
+      "reason": "原因／审核说明",
+      "confirmDemo": "确认演示操作",
+      "revision": "修订版本",
+      "observation": "测量值",
+      "capture": "记录测量结果",
+      "trend": "测量趋势",
+      "empty": "暂无可显示的记录。",
+      "details": "记录详情",
+      "maker": "编制人",
+      "supersedes": "修订原始记录",
+      "search": "搜索记录",
+      "status": "状态",
+      "all": "全部",
+      "sort": "按名称排序",
+      "ascending": "名称升序",
+      "descending": "名称降序",
+      "export": "导出 CSV",
+      "select": "选择",
+      "previous": "上一页",
+      "next": "下一页",
+      "yes": "是",
+      "no": "否",
+      "saved": "已保存至本次演示会话。",
+      "resetDone": "演示会话已重置。",
+      "amend": "创建修订版本",
+      "submit": "提交审核",
+      "approve": "批准演示记录",
+      "archive": "归档记录",
+      "advance": "推进工作流程",
+      "release": "审核后放行",
+      "close": "关闭记录",
+      "effectiveness": "验证有效性",
+      "available": "可用余额",
+      "units": "演示单位",
+      "recallHold": "召回冻结：已禁止分销。",
+      "openWorkbench": "打开放行工作区",
+      "openDossier": "打开档案",
+      "openCase": "打开个案",
+      "openInvestigation": "创建调查",
+      "viewInvestigation": "查看调查",
+      "createCapa": "创建关联 CAPA",
+      "openCapa": "打开 CAPA",
+      "complete": "完成",
+      "loadScenario": "加载情景",
+      "direction": "出入库类型",
+      "receipt": "入库",
+      "issue": "出库",
+      "reference": "参考编号",
+      "recordMovement": "记录演示出入库",
+      "referenceDate": "计划基准日期",
+      "viewDate": "审核基准日期",
+      "actor": "操作人",
+      "action": "操作",
+      "timestamp": "记录时间",
+      "inspect": "查看变更",
+      "before": "变更前",
+      "after": "变更后",
+      "checkedOut": "已借出",
+      "onShelf": "在架",
+      "checkoutSample": "借出样品",
+      "returnSample": "归还样品",
+      "expired": "已过期",
+      "inDate": "有效期内",
+      "reviewSoon": "即将到期需审核",
+      "loading": "正在加载制药工作区…",
+      "loadError": "无法加载工作区，请重试。",
+      "retry": "重试",
+      "clean": "清洁已确认",
+      "needsCleaning": "需要清洁审核",
+      "pending": "待处理",
+      "previewShort": "会话演示 · 虚构记录 · 重新加载将清除更改。查看详情"
+    },
+    "field": {
+      "quantity": "数量",
+      "area": "区域／产线代码",
+      "date": "到期／有效日期",
+      "supervisor": "主管参考编号",
+      "market": "市场参考编号",
+      "material": "物料参考编号",
+      "supplier": "供应商参考编号",
+      "lower": "下限",
+      "upper": "上限",
+      "unit": "计量单位",
+      "checkedOut": "样品已借出",
+      "componentA": "演示组分 A（%）",
+      "componentB": "演示组分 B（%）",
+      "stage": "工作流程阶段序号",
+      "clean": "清洁已确认",
+      "customer": "客户参考编号",
+      "scope": "召回范围参考编号",
+      "note": "备注／证据摘要",
+      "effective": "有效性已验证",
+      "snapshot": "会话审核快照",
+      "staff": "员工参考编号",
+      "territory": "辖区代码",
+      "stock": "演示库存上限",
+      "representative": "代表参考编号",
+      "value": "演示金额（BDT）",
+      "target": "目标金额（BDT）",
+      "actual": "实际金额（BDT）",
+      "rate": "激励比例（%）",
+      "cap": "激励上限（BDT）"
+    },
+    "check": {
+      "lineClear": "清场已记录",
+      "labels": "标签版本已核对",
+      "reconciliation": "包装物料平衡已完成",
+      "cleaning": "清洁已完成",
+      "inspection": "检查已记录",
+      "log": "设备日志已审核",
+      "rootCause": "根本原因已记录",
+      "implementation": "实施情况已记录",
+      "impact": "影响评估已完成",
+      "documents": "支持文件已审核",
+      "market": "市场信息已核对",
+      "identity": "产品身份已核对",
+      "protocol": "方案已审核",
+      "evidence": "培训证据已记录",
+      "competency": "胜任能力已审核",
+      "triage": "安全性个案已分级评估",
+      "verification": "独立验证",
+      "batchQC": "过程质量控制已审核",
+      "effectiveness": "有效性已验证"
+    },
+    "error": {
+      "role": "请切换至适合执行此操作的演示角色。",
+      "input": "请检查必填字段、日期和参考值。",
+      "number": "请输入允许的演示范围内的有限数值。",
+      "quantity": "数量必须大于零。",
+      "limits": "下限必须小于上限。",
+      "formula": "演示组分的百分比总和必须为 100%。",
+      "stock": "申请数量超过可用演示余额。",
+      "missing": "找不到该记录。",
+      "stale": "记录已更改，请重新打开后再试。",
+      "locked": "该记录在当前阶段受保护，如支持修订，请创建修订版本。",
+      "workflow": "执行此操作前，请完成所需的工作流程步骤。",
+      "file": "请选择支持的文档引用，每个文件不超过 2 MB。",
+      "reason": "请输入至少三个字符的原因。",
+      "checks": "请先完成必要检查或确认。",
+      "review": "此操作需由独立的演示审核员在正确的审核阶段执行。",
+      "batch": "请关联已放行且未被召回的批次。",
+      "expired": "截至计划基准日期，该记录已过期。",
+      "relation": "请选择所需的关联记录。",
+      "duplicate": "此日期已记录过测量结果。",
+      "dependencies": "必要的关联记录缺失、已过期或尚未批准／放行。",
+      "quality": "质量证据、审核或有效性要求尚未满足。",
+      "referenced": "其他有效记录引用了此记录，无法归档。"
+    },
+    "action": {
+      "create": "记录已创建",
+      "edit": "草稿已编辑",
+      "submit": "已提交审核",
+      "approve": "审核已批准",
+      "amend": "修订版本已创建",
+      "archive": "记录已归档",
+      "advance": "工作流程已推进",
+      "release": "放行已记录",
+      "close": "记录已关闭",
+      "check": "检查清单已更新",
+      "observe": "测量结果已记录",
+      "effectiveness": "有效性已验证",
+      "custody": "样品保管信息已更新",
+      "movement": "出入库已记录",
+      "settings": "设置已更新"
+    },
+    "batch": {
+      "stage0": "准备",
+      "stage1": "称量配料",
+      "stage2": "生产加工",
+      "stage3": "过程质量控制",
+      "stage4": "包装",
+      "stage5": "放行审核"
+    },
+    "investigation": {
+      "stage0": "受理",
+      "stage1": "评估",
+      "stage2": "调查",
+      "stage3": "处理结果审核"
+    },
+    "fieldStage": {
+      "stage0": "已计划",
+      "stage1": "已开始",
+      "stage2": "拜访已记录",
+      "stage3": "跟进"
+    },
+    "tenderStage": {
+      "stage0": "商机",
+      "stage1": "准备",
+      "stage2": "投标审核",
+      "stage3": "决策已记录"
+    },
+    "copy": {
+      "facilityLayout": "厂区与产线布局",
+      "lineProfile": "产线概况",
+      "plannedCapacity": "计划演示产能",
+      "capacityNote": "产能仅供演示，不反映实时利用率。",
+      "reviewCalendar": "审核日历",
+      "expiryTimeline": "有效期时间轴",
+      "expiryNote": "请按所选审核日期比较各项日期。这些均为虚构引用，并非已验证的许可证。",
+      "dossierIndex": "注册档案索引",
+      "dossierChecklist": "档案审核清单",
+      "registrationNote": "在此跟踪内部准备情况，不会向监管机构提交申报或执行产品注册。",
+      "sourcingMatrix": "供应商资质矩阵",
+      "sourceNote": "请选择供应商以查看关联资质和物料接收记录。",
+      "sourceReview": "来源审核",
+      "downstreamLots": "关联物料批次",
+      "lotQueue": "待验隔离队列",
+      "quarantineNote": "放行须具备已批准且在有效期内的来源、已批准的质量标准，以及符合要求的测量记录。",
+      "releaseBench": "物料放行工作台",
+      "acceptanceWindow": "质量标准限值",
+      "limitsNote": "所有限值和单位均为虚构演示数据，不代表药品质量标准。",
+      "demonstrationRange": "示例可接受范围",
+      "sampleShelf": "留样存放架",
+      "custodyDesk": "样品保管",
+      "retentionNote": "请记录每次借出与归还。留样日期仅为计划示例，并非法定留样期限。",
+      "sampleHistory": "保管历史",
+      "compositionStudio": "配方组成",
+      "scaleFormula": "按比例调整演示配方",
+      "plannedQuantity": "计划产出数量",
+      "formulaNote": "组分 A 和 B 为惰性占位组分，不构成真实药品配方或调配指令。",
+      "packLine": "包装检查点",
+      "packagingNote": "提交指令审核前，请记录清场、标签审核和物料平衡情况。",
+      "batchLifecycle": "批次生命周期",
+      "batchNote": "下一阶段将检查关联物料、配方和清洁记录。包装及最终放行前，须由审核员记录质量控制结果。",
+      "cleaningTurnaround": "设备周转",
+      "equipmentLog": "清洁与检查历史",
+      "genealogyTree": "批次谱系",
+      "materialOrigin": "物料来源",
+      "linkBatch": "请关联生产批次以查看其追溯关系。",
+      "recallScope": "召回范围",
+      "affectedShipments": "受影响的发货记录",
+      "acknowledged": "已确认",
+      "recallNote": "批准后将阻止关联批次继续分销。关闭前，须确认每一笔已批准且受影响的发货记录；系统不会发送外部通知。",
+      "contactReconciliation": "发货确认",
+      "investigationBoard": "调查看板",
+      "investigationDesk": "调查工作区",
+      "deviationNote": "关闭偏差前，请推进调查、记录发现并关闭关联 CAPA。",
+      "causeToAction": "从根本原因到措施",
+      "effectivenessDesk": "有效性审核",
+      "capaNote": "请记录原因和实施情况，提交审核，并在关闭前由审核员验证有效性。",
+      "impactReview": "变更影响",
+      "controlledChange": "受控变更流程",
+      "changeNote": "批准前请评估影响并审核文档。之后记录实施情况，经独立验证后方可关闭。",
+      "complaintInbox": "投诉收件箱",
+      "resolutionDesk": "处理工作区",
+      "complaintNote": "请勿在此公开演示中填写可识别患者身份的信息。必要时关联调查，并记录处理结果。",
+      "reviewLens": "产品审核概览",
+      "pqrNote": "统计仅涵盖本次演示会话。已批准的快照会保留这些统计，但不构成完整的历史产品质量回顾。",
+      "signalLedger": "关联质量记录",
+      "freezeReview": "已保留的审核快照",
+      "studySchedule": "研究计划",
+      "stabilityTrend": "稳定性趋势",
+      "stabilityNote": "每个日期仅记录一次测量结果。超出研究示例限值的数值可用于发起关联调查。",
+      "outsideLimits": "已记录的数值超出演示限值。",
+      "environmentGrid": "监测点",
+      "monitoringBench": "环境监测读数",
+      "calibrationWindow": "校准审核日期",
+      "calibrationNote": "读数和日期均为手动录入，未连接传感器、仪器或校准服务。",
+      "competencyMatrix": "培训与胜任能力矩阵",
+      "trainingEvidence": "培训证据",
+      "assessorReview": "评估员审核",
+      "trainingNote": "请审核方案、证据和胜任能力清单。演示批准不构成专业认证或法规验证。",
+      "controlledBalance": "受控物料余额",
+      "controlledNote": "期初余额 100 单位为虚构数据，不代表麻醉药品许可证、采购、处方或法定报告。",
+      "movementDesk": "出入库工作台",
+      "appendOnlyLedger": "会话出入库台账",
+      "safetyInbox": "安全性个案收件箱",
+      "pvNote": "请仅使用匿名虚构个案编号。此演示不会向任何主管机构提交安全性报告或出口文件。",
+      "exportReadiness": "出口准备情况审核",
+      "territoryPlan": "辖区计划",
+      "plannedCalls": "计划拜访",
+      "visitJourney": "拜访流程",
+      "visitNotes": "拜访备注",
+      "fieldNote": "使用虚构辖区代码的手动拜访计划，未连接 GPS 跟踪、医务人员数据或外部消息服务。",
+      "allocationBalance": "样品分配余额",
+      "samplesNote": "所有分配共用虚构的 100 个演示单位。批准时检查剩余余额，不会实际出库。",
+      "promotionReview": "分配审核",
+      "bidPipeline": "招投标进度",
+      "targetLens": "目标完成情况",
+      "bidReview": "投标决策审核",
+      "tenderNote": "批准前请推进投标流程。目标完成量仅统计明确关联此招标的已批准发货记录。",
+      "incentiveSimulator": "激励情景计算器",
+      "incentiveNote": "所有数值仅供演示。此计算器不会生成薪资、佣金或会计凭证。",
+      "incentiveFormula": "超出目标的正向业绩 × 比例，最高不超过所选上限。",
+      "savedScenario": "已保存的演示情景",
+      "reviewAttestations": "审核确认与会话审计",
+      "auditNote": "此演示引擎中的事件仅可追加。本浏览器会话不构成防篡改审计存储或电子签名服务。",
+      "eventTimeline": "活动时间轴",
+      "revisionDifference": "变更前后对比",
+      "planningConfiguration": "计划配置",
+      "reviewDays": "即将到期审核窗口（天）",
+      "retentionDays": "留样计划窗口（天）",
+      "controlBoundaries": "演示控制边界",
+      "settingsNote": "这些设置仅影响会话计划，不会更改法规要求、实际留样政策或生产配置。",
+      "permissionsNote": "演示角色可自由切换。真实访问控制需要经过身份验证的服务端授权。",
+      "validationNote": "投入生产使用前，须单独设计后端、访问控制、验证证据和成文的法规评估。",
+      "retentionHorizon": "计划周期"
+    },
+    "pages": {
+      "sites-lines": {
+        "title": "厂区与产线",
+        "description": "查看设施产能并审核各条生产线。"
+      },
+      "licences-supervisors": {
+        "title": "许可证与主管",
+        "description": "在统一审核日历中跟踪有效期和主管参考信息。"
+      },
+      "registrations": {
+        "title": "产品注册",
+        "description": "整理产品档案并记录内部注册准备情况。"
+      },
+      "approved-sources": {
+        "title": "合格来源",
+        "description": "审核供应商资质并追溯关联物料批次。"
+      },
+      "quarantine-release": {
+        "title": "隔离与放行",
+        "description": "物料放行前，关联来源批准、质量标准及检验证据。"
+      },
+      "specifications": {
+        "title": "质量标准",
+        "description": "通过清晰的修订和审核流程维护受控限值。"
+      },
+      "retained-samples": {
+        "title": "留样管理",
+        "description": "跟踪样品保管、留样日期和借出历史。"
+      },
+      "master-formulas": {
+        "title": "主配方",
+        "description": "审核配方组成并查看按比例调整批量的结果。"
+      },
+      "packaging-instructions": {
+        "title": "包装指令",
+        "description": "统一审核清场、标签检查和物料平衡。"
+      },
+      "batch-records": {
+        "title": "批记录",
+        "description": "跟踪从准备到放行的完整生产流程。"
+      },
+      "equipment-cleaning": {
+        "title": "设备与清洁",
+        "description": "使用前检查设备就绪状态并审核清洁证据。"
+      },
+      "distribution-genealogy": {
+        "title": "分销与批次追溯",
+        "description": "追溯物料来源、生产批次和已批准的发货记录。"
+      },
+      "recalls": {
+        "title": "召回管理",
+        "description": "识别受影响的发货记录并核对召回确认情况。"
+      },
+      "deviations-oos": {
+        "title": "偏差与超标结果（OOS）",
+        "description": "结合关联 CAPA 调查偏差及不符合质量标准的检验结果。"
+      },
+      "gmp-capa": {
+        "title": "GMP 纠正与预防措施（CAPA）",
+        "description": "关联根本原因、纠正措施和有效性验证。"
+      },
+      "change-control": {
+        "title": "变更控制",
+        "description": "评估影响、批准变更并独立验证实施情况。"
+      },
+      "complaints": {
+        "title": "投诉管理",
+        "description": "结合关联调查和处理说明审核产品投诉。"
+      },
+      "product-quality-review": {
+        "title": "产品质量回顾",
+        "description": "将本次会话的质量信息汇总至保留的审核快照。"
+      },
+      "stability": {
+        "title": "稳定性研究",
+        "description": "按计划记录读数、分析趋势并调查超限情况。"
+      },
+      "environment-calibration": {
+        "title": "环境监测与校准",
+        "description": "结合校准计划日期审核监测读数。"
+      },
+      "validation-training": {
+        "title": "验证与培训",
+        "description": "整理方案、证据和员工胜任能力审核。"
+      },
+      "narcotics": {
+        "title": "麻醉药品管理",
+        "description": "使用虚构单位查看受控物料出入库台账。"
+      },
+      "pharmacovigilance-export": {
+        "title": "药物警戒与出口",
+        "description": "审核匿名安全性个案及内部出口准备情况。"
+      },
+      "field-force": {
+        "title": "外勤团队",
+        "description": "规划辖区拜访，并按清晰流程记录后续跟进。"
+      },
+      "samples-promotion": {
+        "title": "样品与推广",
+        "description": "根据可用演示总量审核样品分配。"
+      },
+      "tenders-targets": {
+        "title": "招投标与目标",
+        "description": "跟踪投标决策及关联发货的目标完成情况。"
+      },
+      "market-incentives": {
+        "title": "市场与激励",
+        "description": "查看清晰透明的目标、比例和上限情景。"
+      },
+      "signatures-audit-trail": {
+        "title": "签名与审计追踪",
+        "description": "查看会话审核确认及记录变更前后的内容。"
+      },
+      "pharma-settings": {
+        "title": "制药设置",
+        "description": "设置会话计划日期并查看演示的适用边界。"
+      }
     }
+  }
 },
   "admin": {
     "shell": {

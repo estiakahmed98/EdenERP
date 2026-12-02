@@ -725,6 +725,40 @@
             "governance": "Yönetişim",
             "college-settings": "Fakülte Ayarları"
           }
+        },
+        "pharma": {
+          "title": "İlaç Yönetimi",
+          "links": {
+            "sites-lines": "Tesisler ve Üretim Hatları",
+            "licences-supervisors": "Ruhsatlar ve Sorumlular",
+            "registrations": "Ruhsatlandırma",
+            "approved-sources": "Onaylı Kaynaklar",
+            "quarantine-release": "Karantina ve Serbest Bırakma",
+            "specifications": "Spesifikasyonlar",
+            "retained-samples": "Saklama Numuneleri",
+            "master-formulas": "Ana Formüller",
+            "packaging-instructions": "Ambalajlama Talimatları",
+            "batch-records": "Parti Kayıtları",
+            "equipment-cleaning": "Ekipman ve Temizlik",
+            "distribution-genealogy": "Dağıtım ve Parti İzlenebilirliği",
+            "recalls": "Geri Çekmeler",
+            "deviations-oos": "Sapmalar ve Spesifikasyon Dışı Sonuçlar (OOS)",
+            "gmp-capa": "GMP Düzeltici ve Önleyici Faaliyetler (CAPA)",
+            "change-control": "Değişiklik Kontrolü",
+            "complaints": "Şikâyetler",
+            "product-quality-review": "Ürün Kalite Gözden Geçirmesi",
+            "stability": "Stabilite",
+            "environment-calibration": "Çevre İzleme ve Kalibrasyon",
+            "validation-training": "Validasyon ve Eğitim",
+            "narcotics": "Uyuşturucu Maddeler",
+            "pharmacovigilance-export": "Farmakovijilans ve İhracat",
+            "field-force": "Saha Ekibi",
+            "samples-promotion": "Numuneler ve Tanıtım",
+            "tenders-targets": "İhaleler ve Hedefler",
+            "market-incentives": "Pazar ve Teşvikler",
+            "signatures-audit-trail": "İmzalar ve Denetim İzi",
+            "pharma-settings": "İlaç Yönetimi Ayarları"
+          }
         }
       },
       "mobileMenuLabel": "Menüyü aç/kapat"
@@ -63041,6 +63075,473 @@
         "cta": {
           "title": "Eczane tezgâhınızı birlikte kuralım",
           "body": "Kendi ilaçlarınızdan bir örnekle faturalama, parti takibi ve sipariş uyarılarını gösterelim."
+        }
+      }
+    },
+    "pharmaApp": {
+      "group": {
+        "manufacturing": "Üretim ve mevzuat",
+        "quality": "Kalite ve uyum",
+        "commercial": "Ticari faaliyetler ve saha operasyonları",
+        "administration": "Yönetim ve kontroller"
+      },
+      "role": {
+        "operator": "Demo operatörü",
+        "reviewer": "Demo inceleyicisi",
+        "observer": "Salt okunur gözlemci"
+      },
+      "phase": {
+        "draft": "Taslak",
+        "review": "İnceleme bekliyor",
+        "approved": "Onaylandı",
+        "quarantined": "Karantinada",
+        "released": "Serbest bırakıldı",
+        "closed": "Kapatıldı",
+        "archived": "Arşivlendi"
+      },
+      "ui": {
+        "pharma": "İlaç Yönetimi",
+        "navigation": "Gezinti yolu",
+        "demoRole": "Oturumdaki demo rolü",
+        "print": "Çalışma alanını yazdır",
+        "reset": "Demoyu sıfırla",
+        "preview": "Etkileşimli demo · DEMO kayıtları kurgusaldır. Değişiklikler yalnızca bu oturumda gezinirken korunur; sayfa yenilendiğinde silinir. Roller simüle edilir; üretim veritabanı bağlantısı veya mevzuata yönelik validasyon yoktur.",
+        "sessionEvents": "{count} oturum olayı",
+        "continue": "Sonraki çalışma alanı",
+        "exploreRelated": "İlgili modülleri incele",
+        "manufacturing": "Üretim",
+        "inventory": "Stok",
+        "integrationNote": "Bu bağlantılar mevcut ürün sayfalarını açar; harici veri senkronizasyonu bağlı değildir.",
+        "resetConfirm": "Bu demo oturumundaki tüm değişiklikler ve denetim olayları silinsin mi? Bu işlem üretim kayıtlarını etkilemez.",
+        "confirmReset": "Oturumu temizle ve yeniden başlat",
+        "cancel": "İptal",
+        "record": "Kayıt kimliği",
+        "records": "Kayıtlar",
+        "create": "Demo kaydı oluştur",
+        "edit": "Taslağı düzenle",
+        "demoForm": "Yalnızca kurgusal bilgiler kullanın. Kaydetme işlemi üretim sistemini değil, bu tarayıcı oturumunu günceller.",
+        "name": "Kayıt adı",
+        "linkedRecords": "İlişkili kayıtlar",
+        "attachment": "Belge referansı",
+        "chooseFile": "Belge seç",
+        "metadataOnly": "Yalnızca ek dosya üst verileri: PDF, PNG, JPG, CSV veya XLSX; dosya başına en fazla 2 MB. Dosya içerikleri yüklenmez veya saklanmaz.",
+        "remove": "Referansı kaldır",
+        "save": "Demo oturumuna kaydet",
+        "reviewReason": "Kısa bir gerekçe yazın. Bu işlem, hukuken bağlayıcı bir elektronik imza değil, oturuma ait bir denetim olayı oluşturur.",
+        "reason": "Gerekçe / inceleme notu",
+        "confirmDemo": "Demo işlemini onayla",
+        "revision": "Revizyon",
+        "observation": "Ölçülen değer",
+        "capture": "Ölçümü kaydet",
+        "trend": "Ölçüm eğilimi",
+        "empty": "Görüntülenecek kayıt yok.",
+        "details": "Kayıt ayrıntıları",
+        "maker": "Hazırlayan",
+        "supersedes": "Asıl kaydın revizyonu",
+        "search": "Kayıtlarda ara",
+        "status": "Durum",
+        "all": "Tümü",
+        "sort": "Ada göre sırala",
+        "ascending": "Ad: artan sıra",
+        "descending": "Ad: azalan sıra",
+        "export": "CSV olarak dışa aktar",
+        "select": "Seç",
+        "previous": "Önceki",
+        "next": "Sonraki",
+        "yes": "Evet",
+        "no": "Hayır",
+        "saved": "Bu demo oturumuna kaydedildi.",
+        "resetDone": "Demo oturumu sıfırlandı.",
+        "amend": "Revizyon oluştur",
+        "submit": "İncelemeye gönder",
+        "approve": "Demo kaydını onayla",
+        "archive": "Kaydı arşivle",
+        "advance": "İş akışını ilerlet",
+        "release": "İnceleme sonrası serbest bırak",
+        "close": "Kaydı kapat",
+        "effectiveness": "Etkinliği doğrula",
+        "available": "Kullanılabilir bakiye",
+        "units": "demo birimi",
+        "recallHold": "Geri çekme blokajı: dağıtım engellendi.",
+        "openWorkbench": "Serbest bırakma alanını aç",
+        "openDossier": "Dosyayı aç",
+        "openCase": "Vakayı aç",
+        "openInvestigation": "Araştırma oluştur",
+        "viewInvestigation": "Araştırmayı görüntüle",
+        "createCapa": "İlişkili CAPA oluştur",
+        "openCapa": "CAPA kaydını aç",
+        "complete": "Tamamlandı",
+        "loadScenario": "Senaryoyu yükle",
+        "direction": "Hareket türü",
+        "receipt": "Giriş",
+        "issue": "Çıkış",
+        "reference": "Referans",
+        "recordMovement": "Demo hareketini kaydet",
+        "referenceDate": "Planlama referans tarihi",
+        "viewDate": "İnceleme tarihi",
+        "actor": "İşlemi yapan",
+        "action": "İşlem",
+        "timestamp": "Kayıt zamanı",
+        "inspect": "Değişikliği incele",
+        "before": "Önce",
+        "after": "Sonra",
+        "checkedOut": "Teslim alındı",
+        "onShelf": "Rafta",
+        "checkoutSample": "Numuneyi teslim al",
+        "returnSample": "Numuneyi iade et",
+        "expired": "Süresi doldu",
+        "inDate": "Geçerlilik süresi içinde",
+        "reviewSoon": "İnceleme tarihi yaklaşıyor",
+        "loading": "İlaç çalışma alanı yükleniyor…",
+        "loadError": "Çalışma alanı yüklenemedi. Lütfen yeniden deneyin.",
+        "retry": "Yeniden dene",
+        "clean": "Temizlik doğrulandı",
+        "needsCleaning": "Temizlik incelemesi gerekli",
+        "pending": "Bekliyor",
+        "previewShort": "Oturum demosu · Kurgusal kayıtlar · Sayfa yenilendiğinde değişiklikler silinir. Ayrıntıları görüntüle"
+      },
+      "field": {
+        "quantity": "Miktar",
+        "area": "Alan / hat kodu",
+        "date": "Son tarih / geçerlilik tarihi",
+        "supervisor": "Sorumlu referansı",
+        "market": "Pazar referansı",
+        "material": "Malzeme referansı",
+        "supplier": "Tedarikçi referansı",
+        "lower": "Alt sınır",
+        "upper": "Üst sınır",
+        "unit": "Ölçü birimi",
+        "checkedOut": "Numune teslim alındı",
+        "componentA": "Demo bileşeni A (%)",
+        "componentB": "Demo bileşeni B (%)",
+        "stage": "İş akışı aşama numarası",
+        "clean": "Temizlik doğrulandı",
+        "customer": "Müşteri referansı",
+        "scope": "Geri çekme kapsamı referansı",
+        "note": "Notlar / kanıt özeti",
+        "effective": "Etkinlik doğrulandı",
+        "snapshot": "Oturum incelemesinin anlık görüntüsü",
+        "staff": "Personel referansı",
+        "territory": "Bölge kodu",
+        "stock": "Demo stok üst sınırı",
+        "representative": "Temsilci referansı",
+        "value": "Demo tutarı (BDT)",
+        "target": "Hedef (BDT)",
+        "actual": "Gerçekleşen (BDT)",
+        "rate": "Teşvik oranı (%)",
+        "cap": "Teşvik üst sınırı (BDT)"
+      },
+      "check": {
+        "lineClear": "Hat temizliği ve uygunluğu kaydedildi",
+        "labels": "Etiket sürümü kontrol edildi",
+        "reconciliation": "Ambalaj mutabakatı tamamlandı",
+        "cleaning": "Temizlik tamamlandı",
+        "inspection": "Kontrol kaydedildi",
+        "log": "Ekipman günlüğü incelendi",
+        "rootCause": "Kök neden belgelendi",
+        "implementation": "Uygulama kaydedildi",
+        "impact": "Etki değerlendirmesi tamamlandı",
+        "documents": "Destekleyici belgeler incelendi",
+        "market": "Pazar bilgileri kontrol edildi",
+        "identity": "Ürün kimliği kontrol edildi",
+        "protocol": "Protokol incelendi",
+        "evidence": "Eğitim kanıtı kaydedildi",
+        "competency": "Yetkinlik incelendi",
+        "triage": "Güvenlilik vakasının ön değerlendirmesi yapıldı",
+        "verification": "Bağımsız doğrulama",
+        "batchQC": "Proses içi kalite kontrol incelendi",
+        "effectiveness": "Etkinlik doğrulandı"
+      },
+      "error": {
+        "role": "Bu işlem için uygun demo rolüne geçin.",
+        "input": "Zorunlu alanları, tarihleri ve referans değerlerini kontrol edin.",
+        "number": "İzin verilen demo aralığında sonlu sayılar girin.",
+        "quantity": "Miktar sıfırdan büyük olmalıdır.",
+        "limits": "Alt sınır, üst sınırdan küçük olmalıdır.",
+        "formula": "Demo bileşenlerinin yüzdeleri toplamı %100 olmalıdır.",
+        "stock": "İstenen miktar kullanılabilir demo bakiyesini aşıyor.",
+        "missing": "Kayıt bulunamadı.",
+        "stale": "Kayıt değişti. Yeniden denemeden önce kaydı tekrar açın.",
+        "locked": "Bu kayıt mevcut aşamada koruma altındadır. Mümkünse bir revizyon oluşturun.",
+        "workflow": "Bu işlemden önce gerekli iş akışı adımlarını tamamlayın.",
+        "file": "Dosya başına en fazla 2 MB boyutunda, desteklenen bir belge referansı seçin.",
+        "reason": "En az üç karakterden oluşan bir gerekçe girin.",
+        "checks": "Önce gerekli kontrolleri veya teyitleri tamamlayın.",
+        "review": "Bu işlem, doğru inceleme aşamasında bağımsız bir demo inceleyicisi gerektirir.",
+        "batch": "Geri çekme kapsamında olmayan, serbest bırakılmış bir parti ilişkilendirin.",
+        "expired": "Bu kaydın geçerliliği planlama referans tarihi itibarıyla sona ermiş.",
+        "relation": "Gerekli ilişkili kayıtları seçin.",
+        "duplicate": "Bu tarih için bir ölçüm zaten kayıtlı.",
+        "dependencies": "Gerekli ilişkili kayıtlar eksik, süreleri dolmuş veya onaylanmamış/serbest bırakılmamış.",
+        "quality": "Kalite kanıtı, inceleme veya etkinlik gereklilikleri tamamlanmamış.",
+        "referenced": "Diğer etkin kayıtlar bu kayda referans veriyor; kayıt arşivlenemez."
+      },
+      "action": {
+        "create": "Kayıt oluşturuldu",
+        "edit": "Taslak düzenlendi",
+        "submit": "İncelemeye gönderildi",
+        "approve": "İnceleme onaylandı",
+        "amend": "Revizyon oluşturuldu",
+        "archive": "Kayıt arşivlendi",
+        "advance": "İş akışı ilerletildi",
+        "release": "Serbest bırakma kaydedildi",
+        "close": "Kayıt kapatıldı",
+        "check": "Kontrol listesi güncellendi",
+        "observe": "Ölçüm kaydedildi",
+        "effectiveness": "Etkinlik doğrulandı",
+        "custody": "Numune muhafaza bilgileri güncellendi",
+        "movement": "Hareket kaydedildi",
+        "settings": "Ayarlar güncellendi"
+      },
+      "batch": {
+        "stage0": "Hazırlık",
+        "stage1": "Tartım ve dağıtım",
+        "stage2": "İşleme",
+        "stage3": "Proses içi kalite kontrol",
+        "stage4": "Ambalajlama",
+        "stage5": "Serbest bırakma incelemesi"
+      },
+      "investigation": {
+        "stage0": "Kabul",
+        "stage1": "Değerlendirme",
+        "stage2": "Araştırma",
+        "stage3": "Çözüm incelemesi"
+      },
+      "fieldStage": {
+        "stage0": "Planlandı",
+        "stage1": "Başlatıldı",
+        "stage2": "Ziyaret kaydedildi",
+        "stage3": "Takip"
+      },
+      "tenderStage": {
+        "stage0": "Fırsat",
+        "stage1": "Hazırlık",
+        "stage2": "Teklif incelemesi",
+        "stage3": "Karar kaydedildi"
+      },
+      "copy": {
+        "facilityLayout": "Tesis ve hat haritası",
+        "lineProfile": "Hat profili",
+        "plannedCapacity": "Planlanan demo kapasitesi",
+        "capacityNote": "Kapasite yalnızca örnek amaçlıdır; canlı kullanım oranını ölçmez.",
+        "reviewCalendar": "İnceleme takvimi",
+        "expiryTimeline": "Geçerlilik zaman çizelgesi",
+        "expiryNote": "Tarihleri seçtiğiniz inceleme tarihiyle karşılaştırın. Bunlar doğrulanmış ruhsatlar değil, kurgusal referanslardır.",
+        "dossierIndex": "Ruhsat dosyası dizini",
+        "dossierChecklist": "Dosya inceleme kontrol listesi",
+        "registrationNote": "İç hazırlık durumunu burada izleyin. Düzenleyici makamlara başvuru veya ürün ruhsatlandırma işlemi yapılmaz.",
+        "sourcingMatrix": "Tedarikçi yeterlilik matrisi",
+        "sourceNote": "İlişkili yeterlilikleri ve malzeme girişlerini incelemek için bir tedarikçi seçin.",
+        "sourceReview": "Kaynak incelemesi",
+        "downstreamLots": "İlişkili malzeme partileri",
+        "lotQueue": "Karantina kuyruğu",
+        "quarantineNote": "Serbest bırakma için onaylı ve geçerli bir kaynak, onaylı bir spesifikasyon ve kabul edilebilir ölçüm kayıtları gerekir.",
+        "releaseBench": "Malzeme serbest bırakma alanı",
+        "acceptanceWindow": "Spesifikasyon sınırları",
+        "limitsNote": "Tüm sınırlar ve birimler kurgusal demo değerleridir; farmasötik spesifikasyonlar değildir.",
+        "demonstrationRange": "Örnek kabul aralığı",
+        "sampleShelf": "Saklama numunesi rafı",
+        "custodyDesk": "Numune muhafazası",
+        "retentionNote": "Her teslim alma ve iade işlemini kaydedin. Saklama tarihleri yasal bir takvim değil, örnek planlama değerleridir.",
+        "sampleHistory": "Muhafaza geçmişi",
+        "compositionStudio": "Formül bileşimi",
+        "scaleFormula": "Demo formülünü ölçeklendir",
+        "plannedQuantity": "Planlanan çıktı miktarı",
+        "formulaNote": "A ve B bileşenleri etkisiz yer tutuculardır. Bu, gerçek bir ilaç formülü veya hazırlama talimatı değildir.",
+        "packLine": "Ambalajlama kontrol noktaları",
+        "packagingNote": "Talimatı incelemeye göndermeden önce hat temizliği ve uygunluğunu, etiket incelemesini ve mutabakatı kaydedin.",
+        "batchLifecycle": "Parti yaşam döngüsü",
+        "batchNote": "Sonraki aşamada ilişkili malzeme, formül ve temizlik kayıtları kontrol edilir. İnceleyici, ambalajlama ve nihai serbest bırakma öncesinde kalite kontrolü kaydetmelidir.",
+        "cleaningTurnaround": "Ekipmanın yeniden kullanıma hazırlanması",
+        "equipmentLog": "Temizlik ve kontrol geçmişi",
+        "genealogyTree": "Parti soy ağacı",
+        "materialOrigin": "Malzeme kaynağı",
+        "linkBatch": "Soy ağacını görüntülemek için bir üretim partisi ilişkilendirin.",
+        "recallScope": "Geri çekme kapsamı",
+        "affectedShipments": "Etkilenen sevkiyatlar",
+        "acknowledged": "Teyit edildi",
+        "recallNote": "Onay, ilişkili partinin daha fazla dağıtımını engeller. Kapatma için onaylanmış ve etkilenen her sevkiyatın teyidi gerekir; harici bildirim gönderilmez.",
+        "contactReconciliation": "Sevkiyat teyitleri",
+        "investigationBoard": "Araştırma panosu",
+        "investigationDesk": "Araştırma çalışma alanı",
+        "deviationNote": "Sapmayı kapatmadan önce araştırmayı ilerletin, bulguları belgeleyin ve ilişkili CAPA kayıtlarını kapatın.",
+        "causeToAction": "Kök nedenden aksiyona",
+        "effectivenessDesk": "Etkinlik incelemesi",
+        "capaNote": "Nedeni ve uygulamayı belgeleyip incelemeye gönderin. Kapatmadan önce inceleyicinin etkinliği doğrulamasını sağlayın.",
+        "impactReview": "Değişiklik etkisi",
+        "controlledChange": "Kontrollü değişiklik iş akışı",
+        "changeNote": "Onaydan önce etkiyi ve belgeleri değerlendirin. Ardından uygulamayı kaydedin ve kapatmak için bağımsız doğrulama alın.",
+        "complaintInbox": "Şikâyet kutusu",
+        "resolutionDesk": "Çözüm çalışma alanı",
+        "complaintNote": "Bu herkese açık demoya hasta kimliğini belirleyebilecek bilgiler girmeyin. Gerektiğinde araştırma ilişkilendirin ve çözümü kaydedin.",
+        "reviewLens": "Ürün inceleme özeti",
+        "pqrNote": "Sayımlar yalnızca bu demo oturumunu kapsar. Onaylı anlık görüntü bu sayımları korur; geçmişe ait eksiksiz bir Ürün Kalite Gözden Geçirmesi değildir.",
+        "signalLedger": "İlişkili kalite kayıtları",
+        "freezeReview": "Korunan inceleme görüntüsü",
+        "studySchedule": "Çalışma takvimi",
+        "stabilityTrend": "Stabilite eğilimi",
+        "stabilityNote": "Her tarih için tek bir ölçüm kaydedin. Örnek çalışma sınırları dışındaki değerler için ilişkili bir araştırma açılabilir.",
+        "outsideLimits": "Kayıtlı bir değer demo sınırları dışında.",
+        "environmentGrid": "İzleme noktaları",
+        "monitoringBench": "Çevresel ölçümler",
+        "calibrationWindow": "Kalibrasyon inceleme tarihi",
+        "calibrationNote": "Ölçümler ve tarihler elle girilir. Bağlı bir sensör, cihaz veya kalibrasyon hizmeti yoktur.",
+        "competencyMatrix": "Eğitim ve yetkinlik matrisi",
+        "trainingEvidence": "Eğitim kanıtı",
+        "assessorReview": "Değerlendirici incelemesi",
+        "trainingNote": "Protokolü, kanıtları ve yetkinlik kontrol listesini inceleyin. Demo onayı, mesleki sertifika veya mevzuata yönelik validasyon değildir.",
+        "controlledBalance": "Kontrole tabi malzeme bakiyesi",
+        "controlledNote": "100 birimlik açılış bakiyesi kurgusaldır. Uyuşturucu madde ruhsatı, satın alma, reçete veya yasal bildirim işlemi temsil edilmez.",
+        "movementDesk": "Giriş ve çıkış alanı",
+        "appendOnlyLedger": "Oturum hareket defteri",
+        "safetyInbox": "Güvenlilik vakası kutusu",
+        "pvNote": "Yalnızca anonim, kurgusal vaka referansları kullanın. Bu demo hiçbir makama güvenlilik raporu veya ihracat belgesi göndermez.",
+        "exportReadiness": "İhracata hazırlık incelemesi",
+        "territoryPlan": "Bölge planı",
+        "plannedCalls": "Planlanan ziyaretler",
+        "visitJourney": "Ziyaret akışı",
+        "visitNotes": "Ziyaret notları",
+        "fieldNote": "Kurgusal bölge kodlarıyla hazırlanan manuel ziyaret planıdır. GPS takibi, sağlık çalışanı verisi veya harici mesajlaşma bağlı değildir.",
+        "allocationBalance": "Numune tahsis bakiyesi",
+        "samplesNote": "Tahsisler, kurgusal 100 demo birimlik ortak bir havuzu kullanır. Onay sırasında kalan bakiye kontrol edilir; fiziksel stok çıkışı yapılmaz.",
+        "promotionReview": "Tahsis incelemesi",
+        "bidPipeline": "İhale süreci",
+        "targetLens": "Hedefe göre gerçekleşme",
+        "bidReview": "İhale kararı incelemesi",
+        "tenderNote": "Onaydan önce teklif sürecini ilerletin. Gerçekleşme hesabına yalnızca bu ihaleyle açıkça ilişkilendirilmiş, onaylı sevkiyatlar dâhildir.",
+        "incentiveSimulator": "Teşvik senaryosu hesaplayıcısı",
+        "incentiveNote": "Tüm değerler örnek amaçlıdır. Bu hesaplayıcı bordro, komisyon veya muhasebe kaydı oluşturmaz.",
+        "incentiveFormula": "Hedef üzerindeki pozitif performans × oran; seçilen üst sınırla sınırlıdır.",
+        "savedScenario": "Kaydedilen demo senaryoları",
+        "reviewAttestations": "İnceleme beyanları ve oturum denetimi",
+        "auditNote": "Bu demo motorunda olaylar yalnızca eklenebilir. Bu tarayıcı oturumu, kurcalamaya karşı korumalı denetim deposu veya elektronik imza hizmeti değildir.",
+        "eventTimeline": "Etkinlik zaman çizelgesi",
+        "revisionDifference": "Değişiklik öncesi ve sonrası",
+        "planningConfiguration": "Planlama yapılandırması",
+        "reviewDays": "Yaklaşan inceleme aralığı (gün)",
+        "retentionDays": "Numune saklama planlama aralığı (gün)",
+        "controlBoundaries": "Demo kontrollerinin sınırları",
+        "settingsNote": "Bu ayarlar yalnızca oturum planlamasını etkiler. Mevzuat kurallarını, gerçek saklama politikalarını veya üretim yapılandırmasını değiştirmez.",
+        "permissionsNote": "Demo rolleri serbestçe değiştirilebilir. Gerçek erişim kontrolü, sunucu tarafında kimlik doğrulamasına dayalı yetkilendirme gerektirir.",
+        "validationNote": "Üretimde kullanım için ayrıca tasarlanmış bir arka uç, erişim kontrolleri, validasyon kanıtları ve belgelenmiş mevzuat değerlendirmesi gerekir.",
+        "retentionHorizon": "Planlama ufku"
+      },
+      "pages": {
+        "sites-lines": {
+          "title": "Tesisler ve Üretim Hatları",
+          "description": "Tesis kapasitesini inceleyin ve her üretim hattını değerlendirin."
+        },
+        "licences-supervisors": {
+          "title": "Ruhsatlar ve Sorumlular",
+          "description": "Geçerlilik tarihlerini ve sorumlu referanslarını tek bir inceleme takviminde izleyin."
+        },
+        "registrations": {
+          "title": "Ruhsatlandırma",
+          "description": "Ürün dosyalarını düzenleyin ve ruhsatlandırma için iç hazırlık durumunu belgeleyin."
+        },
+        "approved-sources": {
+          "title": "Onaylı Kaynaklar",
+          "description": "Tedarikçi yeterliliklerini inceleyin ve ilişkili malzeme partilerini izleyin."
+        },
+        "quarantine-release": {
+          "title": "Karantina ve Serbest Bırakma",
+          "description": "Malzeme serbest bırakılmadan önce kaynak onayını, spesifikasyonları ve test kanıtlarını ilişkilendirin."
+        },
+        "specifications": {
+          "title": "Spesifikasyonlar",
+          "description": "Kontrollü sınırları açık bir revizyon ve inceleme iş akışıyla yönetin."
+        },
+        "retained-samples": {
+          "title": "Saklama Numuneleri",
+          "description": "Numune muhafazasını, saklama tarihlerini ve teslim alma geçmişini izleyin."
+        },
+        "master-formulas": {
+          "title": "Ana Formüller",
+          "description": "Formül bileşimini inceleyin ve orantılı parti ölçeklendirmesini değerlendirin."
+        },
+        "packaging-instructions": {
+          "title": "Ambalajlama Talimatları",
+          "description": "Hat uygunluğunu, etiket kontrollerini ve mutabakatı tek incelemede birleştirin."
+        },
+        "batch-records": {
+          "title": "Parti Kayıtları",
+          "description": "Hazırlıktan serbest bırakmaya kadar bağlantılı üretim sürecini izleyin."
+        },
+        "equipment-cleaning": {
+          "title": "Ekipman ve Temizlik",
+          "description": "Kullanım öncesinde ekipman hazırlığını kontrol edin ve temizlik kanıtlarını inceleyin."
+        },
+        "distribution-genealogy": {
+          "title": "Dağıtım ve Parti İzlenebilirliği",
+          "description": "Malzeme kaynaklarını, üretim partilerini ve onaylı sevkiyatları izleyin."
+        },
+        "recalls": {
+          "title": "Geri Çekmeler",
+          "description": "Etkilenen sevkiyatları belirleyin ve geri çekme teyitlerinin mutabakatını sağlayın."
+        },
+        "deviations-oos": {
+          "title": "Sapmalar ve Spesifikasyon Dışı Sonuçlar (OOS)",
+          "description": "Sapmaları ve spesifikasyon dışı sonuçları ilişkili CAPA kayıtlarıyla araştırın."
+        },
+        "gmp-capa": {
+          "title": "GMP Düzeltici ve Önleyici Faaliyetler (CAPA)",
+          "description": "Kök nedeni, düzeltici faaliyetleri ve etkinlik doğrulamasını ilişkilendirin."
+        },
+        "change-control": {
+          "title": "Değişiklik Kontrolü",
+          "description": "Etkiyi değerlendirin, değişiklikleri onaylayın ve uygulamayı bağımsız olarak doğrulayın."
+        },
+        "complaints": {
+          "title": "Şikâyetler",
+          "description": "Ürün şikâyetlerini ilişkili araştırma ve çözüm notlarıyla inceleyin."
+        },
+        "product-quality-review": {
+          "title": "Ürün Kalite Gözden Geçirmesi",
+          "description": "Oturumdaki kalite göstergelerini korunan bir inceleme görüntüsünde birleştirin."
+        },
+        "stability": {
+          "title": "Stabilite",
+          "description": "Planlanan ölçümleri kaydedin, eğilimleri inceleyin ve sınır aşımlarını araştırın."
+        },
+        "environment-calibration": {
+          "title": "Çevre İzleme ve Kalibrasyon",
+          "description": "İzleme ölçümlerini kalibrasyon planlama tarihleriyle birlikte inceleyin."
+        },
+        "validation-training": {
+          "title": "Validasyon ve Eğitim",
+          "description": "Protokolleri, kanıtları ve personel yetkinlik incelemelerini düzenleyin."
+        },
+        "narcotics": {
+          "title": "Uyuşturucu Maddeler",
+          "description": "Kurgusal birimlerle kontrole tabi malzeme giriş ve çıkış defterini inceleyin."
+        },
+        "pharmacovigilance-export": {
+          "title": "Farmakovijilans ve İhracat",
+          "description": "Anonim güvenlilik vakalarını ve iç ihracat hazırlığını inceleyin."
+        },
+        "field-force": {
+          "title": "Saha Ekibi",
+          "description": "Bölge ziyaretlerini planlayın ve takip işlemlerini açık bir süreçle kaydedin."
+        },
+        "samples-promotion": {
+          "title": "Numuneler ve Tanıtım",
+          "description": "Numune tahsislerini kullanılabilir demo havuzuna göre inceleyin."
+        },
+        "tenders-targets": {
+          "title": "İhaleler ve Hedefler",
+          "description": "Teklif kararlarını ve ilişkili sevkiyatların hedefe göre gerçekleşmesini izleyin."
+        },
+        "market-incentives": {
+          "title": "Pazar ve Teşvikler",
+          "description": "Hedef, oran ve üst sınır senaryolarını şeffaf biçimde inceleyin."
+        },
+        "signatures-audit-trail": {
+          "title": "İmzalar ve Denetim İzi",
+          "description": "Oturum inceleme beyanlarını ve kayıtların değişiklik öncesi ve sonrası hâllerini inceleyin."
+        },
+        "pharma-settings": {
+          "title": "İlaç Yönetimi Ayarları",
+          "description": "Oturum planlama tarihlerini belirleyin ve bu demonun sınırlarını inceleyin."
         }
       }
     }

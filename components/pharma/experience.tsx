@@ -10,7 +10,6 @@ import {
 } from "lucide-react";
 import {
   Dialog,
-  DialogContent,
   DialogTitle,
   DialogDescription,
 } from "@/components/ui/dialog";
@@ -22,7 +21,7 @@ import {
   pharmaHref,
   type PharmaSlug,
 } from "./registry";
-import { usePharma, Button, css } from "./ui";
+import { usePharma, Button, PharmaDialogContent, css } from "./ui";
 import Workspace from "./workspaces";
 export default function PharmaExperience({ slug }: { slug: PharmaSlug }) {
   const { t, locale, state, role, setRole, notice, reset, number } =
@@ -129,7 +128,7 @@ export default function PharmaExperience({ slug }: { slug: PharmaSlug }) {
         </div>
       </div>
       <Dialog open={confirm} onOpenChange={setConfirm}>
-        <DialogContent className={css.dialog} closeLabel={t("ui.cancel")}>
+        <PharmaDialogContent className={css.dialog} closeLabel={t("ui.cancel")}>
           <DialogTitle>{t("ui.reset")}</DialogTitle>
           <DialogDescription>{t("ui.resetConfirm")}</DialogDescription>
           <div className={css.actions}>
@@ -144,7 +143,7 @@ export default function PharmaExperience({ slug }: { slug: PharmaSlug }) {
               {t("ui.confirmReset")}
             </Button>
           </div>
-        </DialogContent>
+        </PharmaDialogContent>
       </Dialog>
     </main>
   );

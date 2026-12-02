@@ -724,6 +724,40 @@
             "governance": "ガバナンス",
             "college-settings": "大学設定"
           }
+        },
+        "pharma": {
+          "title": "医薬品管理",
+          "links": {
+            "sites-lines": "施設・製造ライン",
+            "licences-supervisors": "許可・監督者",
+            "registrations": "製品登録",
+            "approved-sources": "承認済み供給元",
+            "quarantine-release": "隔離・使用判定",
+            "specifications": "規格",
+            "retained-samples": "保存試料",
+            "master-formulas": "マスター処方",
+            "packaging-instructions": "包装指図",
+            "batch-records": "バッチ記録",
+            "equipment-cleaning": "設備・洗浄",
+            "distribution-genealogy": "流通・バッチ追跡",
+            "recalls": "回収",
+            "deviations-oos": "逸脱・規格外試験結果（OOS）",
+            "gmp-capa": "GMP 是正措置・予防措置（CAPA）",
+            "change-control": "変更管理",
+            "complaints": "苦情",
+            "product-quality-review": "製品品質の照査",
+            "stability": "安定性",
+            "environment-calibration": "環境モニタリング・校正",
+            "validation-training": "バリデーション・教育訓練",
+            "narcotics": "麻薬管理",
+            "pharmacovigilance-export": "ファーマコビジランス・輸出",
+            "field-force": "フィールドチーム",
+            "samples-promotion": "試供品・販売促進",
+            "tenders-targets": "入札・目標",
+            "market-incentives": "市場・インセンティブ",
+            "signatures-audit-trail": "署名・監査証跡",
+            "pharma-settings": "医薬品管理設定"
+          }
         }
       },
       "mobileMenuLabel": "メニューを切り替え"
@@ -65996,6 +66030,473 @@
         "cta": {
           "title": "薬局の会計と在庫管理をデモで確認",
           "body": "貴店の医薬品の一部を使って、会計、ロット管理、発注アラートをご覧いただきます。"
+        }
+      }
+    },
+    "pharmaApp": {
+      "group": {
+        "manufacturing": "製造・薬事",
+        "quality": "品質・コンプライアンス",
+        "commercial": "営業・フィールド業務",
+        "administration": "管理・統制"
+      },
+      "role": {
+        "operator": "デモ操作担当者",
+        "reviewer": "デモレビュー担当者",
+        "observer": "閲覧専用ユーザー"
+      },
+      "phase": {
+        "draft": "下書き",
+        "review": "レビュー待ち",
+        "approved": "承認済み",
+        "quarantined": "隔離中",
+        "released": "出荷・使用可",
+        "closed": "完了",
+        "archived": "アーカイブ済み"
+      },
+      "ui": {
+        "pharma": "医薬品管理",
+        "navigation": "パンくずナビゲーション",
+        "demoRole": "セッションのデモロール",
+        "print": "ワークスペースを印刷",
+        "reset": "デモをリセット",
+        "preview": "対話型デモ · DEMO レコードは架空のデータです。変更はこのセッションで画面を移動する間のみ保持され、再読み込みすると消去されます。ロールはシミュレーションであり、本番データベースへの接続や規制上のバリデーションはありません。",
+        "sessionEvents": "セッション内のイベント数：{count}",
+        "continue": "次のワークスペース",
+        "exploreRelated": "関連モジュールを見る",
+        "manufacturing": "製造",
+        "inventory": "在庫",
+        "integrationNote": "これらのリンクは既存の製品ページを開きます。外部データとの同期は接続されていません。",
+        "resetConfirm": "このデモセッションの変更と監査イベントをすべて消去しますか？本番の記録には影響しません。",
+        "confirmReset": "セッションを消去して再開",
+        "cancel": "キャンセル",
+        "record": "レコード ID",
+        "records": "レコード一覧",
+        "create": "デモレコードを作成",
+        "edit": "下書きを編集",
+        "demoForm": "架空の情報のみを使用してください。保存先はこのブラウザーセッションであり、本番システムではありません。",
+        "name": "レコード名",
+        "linkedRecords": "関連レコード",
+        "attachment": "文書参照",
+        "chooseFile": "文書を選択",
+        "metadataOnly": "添付ファイルのメタデータのみを保持します。PDF、PNG、JPG、CSV、XLSX に対応し、各ファイルの上限は 2 MB です。ファイルの内容はアップロードも保存もされません。",
+        "remove": "参照を削除",
+        "save": "デモセッションに保存",
+        "reviewReason": "理由を簡潔に記入してください。セッション内の監査イベントが作成されますが、法的拘束力のある電子署名にはなりません。",
+        "reason": "理由／レビューコメント",
+        "confirmDemo": "デモ操作を確定",
+        "revision": "改訂版",
+        "observation": "測定値",
+        "capture": "測定結果を記録",
+        "trend": "測定値の推移",
+        "empty": "表示するレコードがありません。",
+        "details": "レコードの詳細",
+        "maker": "作成者",
+        "supersedes": "元のレコードの改訂",
+        "search": "レコードを検索",
+        "status": "ステータス",
+        "all": "すべて",
+        "sort": "名前で並べ替え",
+        "ascending": "名前の昇順",
+        "descending": "名前の降順",
+        "export": "CSV をエクスポート",
+        "select": "選択",
+        "previous": "前へ",
+        "next": "次へ",
+        "yes": "はい",
+        "no": "いいえ",
+        "saved": "このデモセッションに保存しました。",
+        "resetDone": "デモセッションをリセットしました。",
+        "amend": "改訂版を作成",
+        "submit": "レビューに提出",
+        "approve": "デモレコードを承認",
+        "archive": "レコードをアーカイブ",
+        "advance": "ワークフローを進める",
+        "release": "レビュー後に使用・出荷を許可",
+        "close": "レコードを完了",
+        "effectiveness": "有効性を確認",
+        "available": "利用可能残高",
+        "units": "デモ単位",
+        "recallHold": "回収による保留：流通がブロックされています。",
+        "openWorkbench": "使用・出荷判定画面を開く",
+        "openDossier": "申請資料を開く",
+        "openCase": "症例を開く",
+        "openInvestigation": "調査を作成",
+        "viewInvestigation": "調査を表示",
+        "createCapa": "関連 CAPA を作成",
+        "openCapa": "CAPA を開く",
+        "complete": "完了",
+        "loadScenario": "シナリオを読み込む",
+        "direction": "入出庫区分",
+        "receipt": "入庫",
+        "issue": "出庫",
+        "reference": "参照",
+        "recordMovement": "デモ入出庫を記録",
+        "referenceDate": "計画基準日",
+        "viewDate": "レビュー基準日",
+        "actor": "実行者",
+        "action": "操作",
+        "timestamp": "記録日時",
+        "inspect": "変更内容を確認",
+        "before": "変更前",
+        "after": "変更後",
+        "checkedOut": "持ち出し中",
+        "onShelf": "保管棚にあり",
+        "checkoutSample": "試料を持ち出す",
+        "returnSample": "試料を返却",
+        "expired": "期限切れ",
+        "inDate": "有効期間内",
+        "reviewSoon": "まもなくレビュー期限",
+        "loading": "医薬品ワークスペースを読み込み中…",
+        "loadError": "ワークスペースを読み込めませんでした。もう一度お試しください。",
+        "retry": "再試行",
+        "clean": "洗浄確認済み",
+        "needsCleaning": "洗浄レビューが必要",
+        "pending": "保留中",
+        "previewShort": "セッションデモ · 架空のレコード · 再読み込みすると変更が消去されます。詳細を表示"
+      },
+      "field": {
+        "quantity": "数量",
+        "area": "区域／ラインコード",
+        "date": "期限／有効期限",
+        "supervisor": "監督者参照",
+        "market": "市場参照",
+        "material": "原材料参照",
+        "supplier": "供給業者参照",
+        "lower": "下限",
+        "upper": "上限",
+        "unit": "測定単位",
+        "checkedOut": "試料持ち出し中",
+        "componentA": "デモ成分 A（%）",
+        "componentB": "デモ成分 B（%）",
+        "stage": "ワークフロー段階番号",
+        "clean": "洗浄確認済み",
+        "customer": "顧客参照",
+        "scope": "回収範囲参照",
+        "note": "備考／エビデンス要約",
+        "effective": "有効性確認済み",
+        "snapshot": "セッションレビューのスナップショット",
+        "staff": "職員参照",
+        "territory": "担当区域コード",
+        "stock": "デモ在庫上限",
+        "representative": "担当者参照",
+        "value": "デモ金額（BDT）",
+        "target": "目標（BDT）",
+        "actual": "実績（BDT）",
+        "rate": "インセンティブ率（%）",
+        "cap": "インセンティブ上限（BDT）"
+      },
+      "check": {
+        "lineClear": "ラインクリアランス記録済み",
+        "labels": "ラベルの版を確認済み",
+        "reconciliation": "包装資材の数量照合完了",
+        "cleaning": "洗浄完了",
+        "inspection": "点検記録済み",
+        "log": "設備ログレビュー済み",
+        "rootCause": "根本原因文書化済み",
+        "implementation": "実施内容記録済み",
+        "impact": "影響評価完了",
+        "documents": "関連文書レビュー済み",
+        "market": "市場情報確認済み",
+        "identity": "製品識別確認済み",
+        "protocol": "実施計画書レビュー済み",
+        "evidence": "教育訓練エビデンス記録済み",
+        "competency": "力量レビュー済み",
+        "triage": "安全性症例の一次評価済み",
+        "verification": "独立した検証",
+        "batchQC": "工程内品質管理レビュー済み",
+        "effectiveness": "有効性確認済み"
+      },
+      "error": {
+        "role": "この操作に適したデモロールに切り替えてください。",
+        "input": "必須項目、日付、参照値を確認してください。",
+        "number": "許容されるデモ範囲内の有限数を入力してください。",
+        "quantity": "数量はゼロより大きい値にしてください。",
+        "limits": "下限は上限未満にしてください。",
+        "formula": "デモ成分の比率の合計は 100% にしてください。",
+        "stock": "要求数量が利用可能なデモ残高を超えています。",
+        "missing": "レコードが見つかりませんでした。",
+        "stale": "レコードが変更されています。開き直してから再試行してください。",
+        "locked": "この段階ではレコードが保護されています。可能な場合は改訂版を作成してください。",
+        "workflow": "この操作の前に、必要なワークフローの手順を完了してください。",
+        "file": "対応する文書参照を選択してください。各ファイルの上限は 2 MB です。",
+        "reason": "理由を 3 文字以上で入力してください。",
+        "checks": "必要なチェックまたは受領確認を先に完了してください。",
+        "review": "この操作には、適切なレビュー段階で独立したデモレビュー担当者が必要です。",
+        "batch": "回収対象ではない、出荷可と判定されたバッチを関連付けてください。",
+        "expired": "このレコードは計画基準日時点で期限切れです。",
+        "relation": "必要な関連レコードを選択してください。",
+        "duplicate": "この日付の測定結果はすでに記録されています。",
+        "dependencies": "必要な関連レコードが未登録、期限切れ、または未承認・未判定です。",
+        "quality": "品質エビデンス、レビュー、または有効性の要件が満たされていません。",
+        "referenced": "他の有効なレコードがこのレコードを参照しているため、アーカイブできません。"
+      },
+      "action": {
+        "create": "レコードを作成しました",
+        "edit": "下書きを編集しました",
+        "submit": "レビューに提出しました",
+        "approve": "レビューを承認しました",
+        "amend": "改訂版を作成しました",
+        "archive": "レコードをアーカイブしました",
+        "advance": "ワークフローを進めました",
+        "release": "使用・出荷許可を記録しました",
+        "close": "レコードを完了しました",
+        "check": "チェックリストを更新しました",
+        "observe": "測定結果を記録しました",
+        "effectiveness": "有効性を確認しました",
+        "custody": "試料の保管・受け渡し情報を更新しました",
+        "movement": "入出庫を記録しました",
+        "settings": "設定を更新しました"
+      },
+      "batch": {
+        "stage0": "準備",
+        "stage1": "秤量・払出し",
+        "stage2": "製造工程",
+        "stage3": "工程内品質管理",
+        "stage4": "包装",
+        "stage5": "出荷判定レビュー"
+      },
+      "investigation": {
+        "stage0": "受付",
+        "stage1": "評価",
+        "stage2": "調査",
+        "stage3": "対応結果レビュー"
+      },
+      "fieldStage": {
+        "stage0": "計画済み",
+        "stage1": "開始済み",
+        "stage2": "訪問記録済み",
+        "stage3": "フォローアップ"
+      },
+      "tenderStage": {
+        "stage0": "案件",
+        "stage1": "準備",
+        "stage2": "入札レビュー",
+        "stage3": "判断記録済み"
+      },
+      "copy": {
+        "facilityLayout": "施設・ライン配置図",
+        "lineProfile": "ライン概要",
+        "plannedCapacity": "デモの計画生産能力",
+        "capacityNote": "生産能力は例示用であり、実際の稼働率を測定するものではありません。",
+        "reviewCalendar": "レビューカレンダー",
+        "expiryTimeline": "有効期間のタイムライン",
+        "expiryNote": "選択したレビュー基準日と各日付を比較してください。これらは架空の参照情報であり、確認済みの許可情報ではありません。",
+        "dossierIndex": "登録申請資料の索引",
+        "dossierChecklist": "申請資料レビューのチェックリスト",
+        "registrationNote": "社内の準備状況を管理します。規制当局への申請や製品登録は行いません。",
+        "sourcingMatrix": "供給業者の適格性マトリクス",
+        "sourceNote": "供給業者を選択すると、関連する適格性情報と原材料の入庫を確認できます。",
+        "sourceReview": "供給元レビュー",
+        "downstreamLots": "関連する原材料ロット",
+        "lotQueue": "隔離中の原材料一覧",
+        "quarantineNote": "使用許可には、有効期間内の承認済み供給元、承認済み規格、および許容範囲内の測定記録が必要です。",
+        "releaseBench": "原材料の使用判定",
+        "acceptanceWindow": "規格の限度値",
+        "limitsNote": "限度値と単位はすべて架空のデモ値であり、医薬品の規格ではありません。",
+        "demonstrationRange": "例示用の許容範囲",
+        "sampleShelf": "保存試料の保管棚",
+        "custodyDesk": "試料の保管・受け渡し",
+        "retentionNote": "持ち出しと返却をその都度記録してください。保存期限は例示用の計画値であり、法定の保存期間ではありません。",
+        "sampleHistory": "保管・受け渡し履歴",
+        "compositionStudio": "処方の組成",
+        "scaleFormula": "デモ処方を比例換算",
+        "plannedQuantity": "計画生産数量",
+        "formulaNote": "成分 A と B は不活性な仮の成分です。実際の医薬品の処方や調製指示ではありません。",
+        "packLine": "包装チェックポイント",
+        "packagingNote": "指図をレビューに提出する前に、ラインクリアランス、ラベルレビュー、および数量照合を記録してください。",
+        "batchLifecycle": "バッチのライフサイクル",
+        "batchNote": "次の段階では関連する原材料、処方、洗浄記録を確認します。包装と最終出荷判定の前に、レビュー担当者が品質管理の結果を記録する必要があります。",
+        "cleaningTurnaround": "設備の次回使用準備",
+        "equipmentLog": "洗浄・点検履歴",
+        "genealogyTree": "バッチの追跡関係",
+        "materialOrigin": "原材料の由来",
+        "linkBatch": "製造バッチを関連付けると、その追跡関係を表示できます。",
+        "recallScope": "回収範囲",
+        "affectedShipments": "対象となる出荷",
+        "acknowledged": "確認済み",
+        "recallNote": "承認すると、関連バッチの追加流通がブロックされます。完了には、承認済みの対象出荷すべての確認が必要です。外部への通知は送信されません。",
+        "contactReconciliation": "出荷の確認状況",
+        "investigationBoard": "調査ボード",
+        "investigationDesk": "調査ワークスペース",
+        "deviationNote": "逸脱を完了する前に、調査を進め、結果を文書化し、関連する CAPA を完了してください。",
+        "causeToAction": "根本原因から対策へ",
+        "effectivenessDesk": "有効性レビュー",
+        "capaNote": "原因と実施内容を文書化してレビューに提出し、完了前にレビュー担当者による有効性確認を受けてください。",
+        "impactReview": "変更の影響",
+        "controlledChange": "管理された変更ワークフロー",
+        "changeNote": "承認前に影響と文書を評価してください。その後に実施内容を記録し、独立した検証を受けてから完了してください。",
+        "complaintInbox": "苦情受付",
+        "resolutionDesk": "対応ワークスペース",
+        "complaintNote": "この公開デモには患者を特定できる情報を入力しないでください。必要に応じて調査を関連付け、対応結果を記録してください。",
+        "reviewLens": "製品レビューの概要",
+        "pqrNote": "集計対象はこのデモセッションのみです。承認済みスナップショットには集計値が保持されますが、過去の全期間を対象とする製品品質の照査ではありません。",
+        "signalLedger": "関連する品質記録",
+        "freezeReview": "保存されたレビュースナップショット",
+        "studySchedule": "試験スケジュール",
+        "stabilityTrend": "安定性の推移",
+        "stabilityNote": "日付ごとに 1 件の測定結果を記録してください。例示用の試験限度値を外れた場合、関連調査を開始できます。",
+        "outsideLimits": "記録された値がデモの限度値を外れています。",
+        "environmentGrid": "モニタリング地点",
+        "monitoringBench": "環境測定値",
+        "calibrationWindow": "校正レビュー日",
+        "calibrationNote": "測定値と日付は手動で入力します。センサー、測定機器、校正サービスには接続されていません。",
+        "competencyMatrix": "教育訓練・力量マトリクス",
+        "trainingEvidence": "教育訓練エビデンス",
+        "assessorReview": "評価者レビュー",
+        "trainingNote": "実施計画書、エビデンス、力量チェックリストをレビューしてください。デモの承認は専門資格の認定や規制上のバリデーションではありません。",
+        "controlledBalance": "管理対象物質の残高",
+        "controlledNote": "期首残高 100 単位は架空です。麻薬の許可、購入、処方、法定報告を示すものではありません。",
+        "movementDesk": "入出庫管理",
+        "appendOnlyLedger": "セッションの入出庫台帳",
+        "safetyInbox": "安全性症例の受付",
+        "pvNote": "匿名の架空症例の参照情報のみを使用してください。このデモは安全性報告や輸出書類を当局に提出しません。",
+        "exportReadiness": "輸出準備状況レビュー",
+        "territoryPlan": "担当区域計画",
+        "plannedCalls": "予定訪問",
+        "visitJourney": "訪問フロー",
+        "visitNotes": "訪問メモ",
+        "fieldNote": "架空の区域コードを使った手動の訪問計画です。GPS 追跡、医療従事者データ、外部メッセージには接続されていません。",
+        "allocationBalance": "試供品の割当残高",
+        "samplesNote": "割当には架空の共通残高 100 デモ単位を使用します。承認時に残高を確認しますが、実在庫の払出しは行いません。",
+        "promotionReview": "割当レビュー",
+        "bidPipeline": "入札の進捗",
+        "targetLens": "目標に対する達成状況",
+        "bidReview": "入札判断レビュー",
+        "tenderNote": "承認前に入札手続きを進めてください。達成状況には、この入札に明示的に関連付けられた承認済み出荷のみを集計します。",
+        "incentiveSimulator": "インセンティブのシナリオ計算",
+        "incentiveNote": "すべての値は例示用です。この計算機は給与、手数料、会計仕訳を登録しません。",
+        "incentiveFormula": "目標を上回る実績の正の差分 × 率。ただし、選択した上限を適用します。",
+        "savedScenario": "保存済みデモシナリオ",
+        "reviewAttestations": "レビュー確認・セッション監査",
+        "auditNote": "このデモエンジンではイベントは追記のみです。このブラウザーセッションは、改ざん防止監査ストアや電子署名サービスではありません。",
+        "eventTimeline": "活動タイムライン",
+        "revisionDifference": "変更前後の比較",
+        "planningConfiguration": "計画設定",
+        "reviewDays": "今後のレビュー対象期間（日）",
+        "retentionDays": "試料保存の計画期間（日）",
+        "controlBoundaries": "デモの管理範囲",
+        "settingsNote": "これらの設定はセッションの計画にのみ適用されます。規制上のルール、実際の保存方針、本番構成は変更しません。",
+        "permissionsNote": "デモロールは自由に切り替えられます。実際のアクセス制御には、サーバー側で認証に基づく認可が必要です。",
+        "validationNote": "本番利用には、別途設計したバックエンド、アクセス制御、バリデーションのエビデンス、文書化された規制評価が必要です。",
+        "retentionHorizon": "計画対象期間"
+      },
+      "pages": {
+        "sites-lines": {
+          "title": "施設・製造ライン",
+          "description": "施設の生産能力を確認し、各製造ラインをレビューします。"
+        },
+        "licences-supervisors": {
+          "title": "許可・監督者",
+          "description": "有効期限と監督者の参照情報を共通のレビューカレンダーで管理します。"
+        },
+        "registrations": {
+          "title": "製品登録",
+          "description": "製品の申請資料を整理し、登録に向けた社内準備状況を文書化します。"
+        },
+        "approved-sources": {
+          "title": "承認済み供給元",
+          "description": "供給業者の適格性をレビューし、関連する原材料ロットを追跡します。"
+        },
+        "quarantine-release": {
+          "title": "隔離・使用判定",
+          "description": "原材料の使用許可前に、供給元の承認、規格、試験エビデンスを関連付けます。"
+        },
+        "specifications": {
+          "title": "規格",
+          "description": "明確な改訂・レビューワークフローで管理対象の限度値を維持します。"
+        },
+        "retained-samples": {
+          "title": "保存試料",
+          "description": "試料の保管・受け渡し、保存期限、持ち出し履歴を確認します。"
+        },
+        "master-formulas": {
+          "title": "マスター処方",
+          "description": "処方の組成をレビューし、バッチの比例換算を確認します。"
+        },
+        "packaging-instructions": {
+          "title": "包装指図",
+          "description": "ラインクリアランス、ラベル確認、数量照合を一つのレビューにまとめます。"
+        },
+        "batch-records": {
+          "title": "バッチ記録",
+          "description": "準備から出荷判定まで、一連の製造工程を確認します。"
+        },
+        "equipment-cleaning": {
+          "title": "設備・洗浄",
+          "description": "使用前に設備の準備状況を確認し、洗浄エビデンスをレビューします。"
+        },
+        "distribution-genealogy": {
+          "title": "流通・バッチ追跡",
+          "description": "原材料の由来、製造バッチ、承認済み出荷を追跡します。"
+        },
+        "recalls": {
+          "title": "回収",
+          "description": "対象出荷を特定し、回収の確認状況を照合します。"
+        },
+        "deviations-oos": {
+          "title": "逸脱・規格外試験結果（OOS）",
+          "description": "関連 CAPA とともに逸脱および規格外試験結果を調査します。"
+        },
+        "gmp-capa": {
+          "title": "GMP 是正措置・予防措置（CAPA）",
+          "description": "根本原因、是正措置、有効性確認を関連付けます。"
+        },
+        "change-control": {
+          "title": "変更管理",
+          "description": "影響を評価し、変更を承認し、実施内容を独立して検証します。"
+        },
+        "complaints": {
+          "title": "苦情",
+          "description": "関連調査と対応メモを参照して製品苦情をレビューします。"
+        },
+        "product-quality-review": {
+          "title": "製品品質の照査",
+          "description": "セッション内の品質情報を、保持されるレビュースナップショットに集約します。"
+        },
+        "stability": {
+          "title": "安定性",
+          "description": "予定された測定値を記録し、推移を確認し、限度値からの逸脱を調査します。"
+        },
+        "environment-calibration": {
+          "title": "環境モニタリング・校正",
+          "description": "環境測定値と校正計画日を併せてレビューします。"
+        },
+        "validation-training": {
+          "title": "バリデーション・教育訓練",
+          "description": "実施計画書、エビデンス、職員の力量レビューを整理します。"
+        },
+        "narcotics": {
+          "title": "麻薬管理",
+          "description": "架空の単位を使用して、管理対象物質の入出庫台帳を確認します。"
+        },
+        "pharmacovigilance-export": {
+          "title": "ファーマコビジランス・輸出",
+          "description": "匿名の安全性症例と社内の輸出準備状況をレビューします。"
+        },
+        "field-force": {
+          "title": "フィールドチーム",
+          "description": "担当区域の訪問を計画し、明確な手順でフォローアップを記録します。"
+        },
+        "samples-promotion": {
+          "title": "試供品・販売促進",
+          "description": "利用可能なデモ残高に対して試供品の割当をレビューします。"
+        },
+        "tenders-targets": {
+          "title": "入札・目標",
+          "description": "入札判断と関連出荷の目標達成状況を確認します。"
+        },
+        "market-incentives": {
+          "title": "市場・インセンティブ",
+          "description": "目標、率、上限を明示したシナリオを確認します。"
+        },
+        "signatures-audit-trail": {
+          "title": "署名・監査証跡",
+          "description": "セッションのレビュー確認と、レコード変更前後の内容を確認します。"
+        },
+        "pharma-settings": {
+          "title": "医薬品管理設定",
+          "description": "セッションの計画日を設定し、デモの適用範囲を確認します。"
         }
       }
     }
