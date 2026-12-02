@@ -271,6 +271,7 @@
             "ecommerce-cross-border": "Thương mại điện tử và thương mại xuyên biên giới",
             "chemicals-dangerous-goods": "Hóa chất và hàng nguy hiểm"
           },
+          "logisticsManagement": "Quản lý logistics",
           "freightForwarding": "Giao nhận vận tải",
           "coreMedicineSystems": "Các hệ thống y học chính",
           "medicineSystems": {
@@ -66585,6 +66586,26 @@
       ]
     },
     "freightForwarding": {
+      "logistics": {
+        "intro": "Quản lý đặt chỗ, chứng từ xuất khẩu, các mốc vận chuyển và theo dõi thanh toán trong cùng một quy trình logistics.",
+        "title": "Từ đặt chỗ đến quyết toán",
+        "plan": {
+          "title": "Lập kế hoạch và đặt chỗ",
+          "detail": "Xác nhận thông tin người mua, chi tiết hàng hóa, cảng và thời gian khởi hành trước khi đặt chỗ."
+        },
+        "document": {
+          "title": "Chuẩn bị chứng từ",
+          "detail": "Kiểm tra hóa đơn thương mại, phiếu đóng gói và hồ sơ xuất khẩu trước khi gửi hàng."
+        },
+        "ship": {
+          "title": "Theo dõi lô hàng",
+          "detail": "Theo dõi các mốc xếp hàng, khởi hành và đến nơi theo lịch đặt chỗ, rồi chia sẻ cập nhật với nhóm."
+        },
+        "reconcile": {
+          "title": "Đối chiếu thanh toán",
+          "detail": "Đối chiếu mã lô hàng và hóa đơn với thư tín dụng hoặc chuyển khoản và theo dõi khoản còn thiếu."
+        }
+      },
       "title": "Giao nhận vận tải",
       "description": "Kết nối hợp đồng xuất khẩu, thư tín dụng, chuyển tiền, lô hàng và chứng từ xuất khẩu Bangladesh trong một quy trình.",
       "groups": {

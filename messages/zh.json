@@ -272,6 +272,7 @@
             "ecommerce-cross-border": "电子商务与跨境贸易",
             "chemicals-dangerous-goods": "化学品与危险品"
           },
+          "logisticsManagement": "物流管理",
           "freightForwarding": "货运代理",
           "coreMedicineSystems": "核心医药体系",
           "medicineSystems": {
@@ -67736,6 +67737,26 @@
     ]
   },
   "freightForwarding": {
+    "logistics": {
+      "intro": "在同一物流流程中管理订舱、出口文件、运输进度和付款跟进。",
+      "title": "从订舱到结算",
+      "plan": {
+        "title": "规划与订舱",
+        "detail": "订舱前确认买方参考信息、货物详情、港口及出运时间。"
+      },
+      "document": {
+        "title": "准备单据",
+        "detail": "发运前集中审核商业发票、装箱单及出口文件。"
+      },
+      "ship": {
+        "title": "跟踪运输",
+        "detail": "依据订舱信息跟踪装载、启运和到达，并与团队共享最新状态。"
+      },
+      "reconcile": {
+        "title": "核对付款",
+        "detail": "将货运和发票编号与信用证或银行转账匹配，并跟进未付金额。"
+      }
+    },
     "title": "货运代理",
     "description": "在统一流程中衔接出口合同、信用证、汇款、装运和孟加拉国出口单据。",
     "groups": {

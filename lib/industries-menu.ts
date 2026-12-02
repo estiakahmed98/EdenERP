@@ -306,3 +306,14 @@ export const industriesMegaMenu: MegaMenuColumn[] = [
     ],
   },
 ];
+
+// Freight sector pages are discoverable through the directory and landing page.
+export const industriesHeaderMenu = industriesMegaMenu.map((column) =>
+  column.titleKey === "menu.industries.freightForwarding"
+    ? {
+        ...column,
+        titleKey: "menu.industries.logisticsManagement",
+        links: column.links.filter((link) => link.href === "/industries/freight-forwarding"),
+      }
+    : column,
+);

@@ -271,6 +271,7 @@
             "ecommerce-cross-border": "E-commerce & Cross-Border Trade",
             "chemicals-dangerous-goods": "Chemicals & Dangerous Goods"
           },
+          "logisticsManagement": "Logistics Management",
           "freightForwarding": "Freight Forwarding",
           "coreMedicineSystems": "Core Medicine Systems",
           "medicineSystems": {
@@ -66532,6 +66533,26 @@
       ]
     },
     "freightForwarding": {
+      "logistics": {
+        "intro": "Bring booking, export paperwork, shipment milestones and payment follow-up into one logistics workflow.",
+        "title": "From booking to settlement",
+        "plan": {
+          "title": "Plan & book",
+          "detail": "Confirm buyer references, cargo details, ports and departure windows before booking the shipment."
+        },
+        "document": {
+          "title": "Prepare documents",
+          "detail": "Keep commercial invoices, packing lists and export papers together for review before dispatch."
+        },
+        "ship": {
+          "title": "Track shipment",
+          "detail": "Follow loading, departure and arrival milestones against the booking and share the latest status with your team."
+        },
+        "reconcile": {
+          "title": "Reconcile payment",
+          "detail": "Match shipment and invoice references to letters of credit or bank transfers and follow up on outstanding amounts."
+        }
+      },
       "title": "Freight Forwarding",
       "description": "Connect export contracts, letters of credit, remittances, shipments and Bangladesh export documents in one workflow.",
       "groups": {

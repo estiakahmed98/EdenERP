@@ -271,6 +271,7 @@
             "ecommerce-cross-border": "電子商取引・越境貿易",
             "chemicals-dangerous-goods": "化学品・危険物"
           },
+          "logisticsManagement": "物流管理",
           "freightForwarding": "貨物輸送手配",
           "coreMedicineSystems": "主な医薬体系",
           "medicineSystems": {
@@ -66179,6 +66180,26 @@
       ]
     },
     "freightForwarding": {
+      "logistics": {
+        "intro": "予約、輸出書類、輸送の進捗、入金確認を一つの物流フローで管理します。",
+        "title": "予約から決済まで",
+        "plan": {
+          "title": "計画と予約",
+          "detail": "輸送を予約する前に、買主参照情報、貨物の詳細、港、出発予定を確認します。"
+        },
+        "document": {
+          "title": "書類の準備",
+          "detail": "出荷前に商業送り状、梱包明細書、輸出書類をまとめて確認します。"
+        },
+        "ship": {
+          "title": "輸送の追跡",
+          "detail": "予約に基づいて積み込み、出発、到着を追跡し、最新状況をチームと共有します。"
+        },
+        "reconcile": {
+          "title": "入金の照合",
+          "detail": "輸送と請求書の参照番号を信用状または銀行振込と照合し、未払い額を確認します。"
+        }
+      },
       "title": "貨物輸送手配",
       "description": "輸出契約、信用状、送金、出荷、バングラデシュの輸出書類を一つの業務フローでつなぎます。",
       "groups": {

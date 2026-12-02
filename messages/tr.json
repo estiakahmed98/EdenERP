@@ -271,6 +271,7 @@
             "ecommerce-cross-border": "E-ticaret ve Sınır Ötesi Ticaret",
             "chemicals-dangerous-goods": "Kimyasallar ve Tehlikeli Maddeler"
           },
+          "logisticsManagement": "Lojistik Yönetimi",
           "freightForwarding": "Yük Taşımacılığı Organizasyonu",
           "coreMedicineSystems": "Temel Tıp Sistemleri",
           "medicineSystems": {
@@ -63225,6 +63226,26 @@
       ]
     },
     "freightForwarding": {
+      "logistics": {
+        "intro": "Rezervasyonu, ihracat evraklarını, sevkiyat aşamalarını ve ödeme takibini tek lojistik akışında birleştirin.",
+        "title": "Rezervasyondan ödemeye",
+        "plan": {
+          "title": "Planlama ve rezervasyon",
+          "detail": "Rezervasyondan önce alıcı referanslarını, yük bilgilerini, limanları ve kalkış aralığını doğrulayın."
+        },
+        "document": {
+          "title": "Belgeleri hazırlayın",
+          "detail": "Sevk öncesi ticari faturaları, paketleme listelerini ve ihracat belgelerini birlikte inceleyin."
+        },
+        "ship": {
+          "title": "Sevkiyatı takip edin",
+          "detail": "Yükleme, kalkış ve varış aşamalarını rezervasyonla karşılaştırın ve ekibinizle paylaşın."
+        },
+        "reconcile": {
+          "title": "Ödemeyi eşleştirin",
+          "detail": "Sevkiyat ve fatura referanslarını akreditif ya da banka havalesiyle eşleştirip açık tutarları takip edin."
+        }
+      },
       "title": "Yük Taşımacılığı Organizasyonu",
       "description": "İhracat sözleşmelerini, akreditifleri, havaleleri, sevkiyatları ve Bangladeş ihracat belgelerini tek iş akışında birleştirin.",
       "groups": {
