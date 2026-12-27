@@ -752,6 +752,66 @@
             "college-settings": "大学設定"
           }
         },
+        "feedMill": {
+          "title": "飼料工場",
+          "links": {
+            "intake": "原料受入",
+            "lots-trace": "ロット追跡",
+            "ingredients-prices": "原料と価格",
+            "feeds-formulas": "飼料と配合",
+            "batches": "製造バッチ",
+            "dealers": "販売店",
+            "feed-setup": "飼料設定"
+          },
+          "headlines": {
+            "intake": "入荷ごとに原料を確認。",
+            "lots-trace": "ロットの履歴を追跡。",
+            "ingredients-prices": "原料コストを把握。",
+            "feeds-formulas": "飼料の配合を比較。",
+            "batches": "バッチごとに製造状況を確認。",
+            "dealers": "販売店の注文を一覧で確認。",
+            "feed-setup": "工場の基本項目を設定。"
+          },
+          "steps": {
+            "intake": [
+              "仕入先",
+              "計量",
+              "受入"
+            ],
+            "lots-trace": [
+              "原料ロット",
+              "製造バッチ",
+              "出荷"
+            ],
+            "ingredients-prices": [
+              "原料",
+              "単価",
+              "適用開始日"
+            ],
+            "feeds-formulas": [
+              "飼料の種類",
+              "配合バージョン",
+              "確認"
+            ],
+            "batches": [
+              "バッチ番号",
+              "混合",
+              "包装"
+            ],
+            "dealers": [
+              "販売店情報",
+              "注文",
+              "納品"
+            ],
+            "feed-setup": [
+              "単位",
+              "保管場所",
+              "バッチ採番"
+            ]
+          },
+          "checklist": "デモ用チェックリスト",
+          "reset": "リセット"
+        },
         "freightForwarding": {
           "title": "フォワーディング",
           "links": {

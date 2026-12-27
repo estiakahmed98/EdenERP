@@ -753,6 +753,66 @@
             "college-settings": "学院设置"
           }
         },
+        "feedMill": {
+          "title": "饲料厂",
+          "links": {
+            "intake": "原料接收",
+            "lots-trace": "批次追溯",
+            "ingredients-prices": "原料与价格",
+            "feeds-formulas": "饲料与配方",
+            "batches": "生产批次",
+            "dealers": "经销商",
+            "feed-setup": "饲料设置"
+          },
+          "headlines": {
+            "intake": "核验每批来料。",
+            "lots-trace": "追溯每批原料。",
+            "ingredients-prices": "掌握原料成本。",
+            "feeds-formulas": "比较饲料配方。",
+            "batches": "跟踪每个生产批次。",
+            "dealers": "随时查看经销商订单。",
+            "feed-setup": "配置饲料厂参数。"
+          },
+          "steps": {
+            "intake": [
+              "供应商",
+              "称重",
+              "收货"
+            ],
+            "lots-trace": [
+              "来源批次",
+              "生产批次",
+              "发货"
+            ],
+            "ingredients-prices": [
+              "原料",
+              "单价",
+              "生效日期"
+            ],
+            "feeds-formulas": [
+              "饲料类型",
+              "配方版本",
+              "审核"
+            ],
+            "batches": [
+              "批次号",
+              "混合",
+              "包装"
+            ],
+            "dealers": [
+              "经销商资料",
+              "订单",
+              "交付"
+            ],
+            "feed-setup": [
+              "计量单位",
+              "库位",
+              "批次编号"
+            ]
+          },
+          "checklist": "演示清单",
+          "reset": "重置"
+        },
         "freightForwarding": {
           "title": "货运代理",
           "links": {

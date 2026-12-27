@@ -1,3 +1,4 @@
+import { millPages, millHref } from "../components/feed-mill/registry";
 import { freightPages, freightHref } from "../components/freight/registry";
 import { hospitalPages } from "../components/hospital/registry";
 import { collegePages } from "../components/medical-college/registry";
@@ -1193,6 +1194,15 @@ export const appsMegaMenu: MegaMenuColumn[] = [
     links: freightPages.map((slug) => ({
       labelKey: `modules.freightForwarding.links.${slug}`,
       href: freightHref(slug),
+    })),
+  },
+  {
+    titleKey: "modules.feedMill.title",
+    accentClass: "text-emerald-600",
+    underlineClass: "bg-emerald-200",
+    links: millPages.map((slug) => ({
+      labelKey: `modules.feedMill.links.${slug}`,
+      href: millHref(slug),
     })),
   },
   {

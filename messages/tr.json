@@ -753,6 +753,66 @@
             "college-settings": "Fakülte Ayarları"
           }
         },
+        "feedMill": {
+          "title": "Yem Fabrikası",
+          "links": {
+            "intake": "Mal Kabul",
+            "lots-trace": "Parti Takibi",
+            "ingredients-prices": "Hammaddeler ve Fiyatlar",
+            "feeds-formulas": "Yemler ve Formüller",
+            "batches": "Partiler",
+            "dealers": "Bayiler",
+            "feed-setup": "Yem Ayarları"
+          },
+          "headlines": {
+            "intake": "Her teslimatı kontrol edin.",
+            "lots-trace": "Her partinin izini sürün.",
+            "ingredients-prices": "Hammadde maliyetlerini görün.",
+            "feeds-formulas": "Yem formüllerini karşılaştırın.",
+            "batches": "Üretim partilerini izleyin.",
+            "dealers": "Bayi siparişlerini takip edin.",
+            "feed-setup": "Fabrika ayarlarını belirleyin."
+          },
+          "steps": {
+            "intake": [
+              "Tedarikçi",
+              "Tartım",
+              "Mal kabul"
+            ],
+            "lots-trace": [
+              "Kaynak parti",
+              "Üretim partisi",
+              "Sevkiyat"
+            ],
+            "ingredients-prices": [
+              "Hammadde",
+              "Birim fiyat",
+              "Geçerlilik tarihi"
+            ],
+            "feeds-formulas": [
+              "Yem türü",
+              "Formül sürümü",
+              "İnceleme"
+            ],
+            "batches": [
+              "Parti numarası",
+              "Karıştırma",
+              "Paketleme"
+            ],
+            "dealers": [
+              "Bayi profili",
+              "Sipariş",
+              "Teslimat"
+            ],
+            "feed-setup": [
+              "Birimler",
+              "Depolama yerleri",
+              "Parti numaralandırma"
+            ]
+          },
+          "checklist": "Demo kontrol listesi",
+          "reset": "Sıfırla"
+        },
         "freightForwarding": {
           "title": "Taşıma Organizasyonu",
           "links": {

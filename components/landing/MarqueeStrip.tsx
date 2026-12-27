@@ -18,6 +18,7 @@ import {
   PiggyBank,
   Plug,
   School,
+  Wheat,
   Ship,
   Shirt,
   ShieldCheck,
@@ -40,6 +41,7 @@ import {
 
 // Icon per header mega-menu column (keyed by the column's titleKey).
 export const MODULE_ICONS: Record<string, LucideIcon> = {
+  "modules.feedMill.title": Wheat,
   "modules.freightForwarding.title": Ship,
   "modules.medicalCollege.title": GraduationCap,
   "modules.hospital.title": Stethoscope,

@@ -752,6 +752,66 @@
             "college-settings": "Cài đặt trường"
           }
         },
+        "feedMill": {
+          "title": "Nhà máy thức ăn chăn nuôi",
+          "links": {
+            "intake": "Tiếp nhận",
+            "lots-trace": "Truy xuất lô",
+            "ingredients-prices": "Nguyên liệu và giá",
+            "feeds-formulas": "Thức ăn và công thức",
+            "batches": "Mẻ sản xuất",
+            "dealers": "Đại lý",
+            "feed-setup": "Thiết lập nhà máy"
+          },
+          "headlines": {
+            "intake": "Kiểm tra từng chuyến hàng.",
+            "lots-trace": "Truy xuất từng lô nguyên liệu.",
+            "ingredients-prices": "Nắm rõ chi phí nguyên liệu.",
+            "feeds-formulas": "So sánh công thức thức ăn.",
+            "batches": "Theo dõi từng mẻ sản xuất.",
+            "dealers": "Theo dõi đơn hàng đại lý.",
+            "feed-setup": "Cấu hình nhà máy."
+          },
+          "steps": {
+            "intake": [
+              "Nhà cung cấp",
+              "Cân hàng",
+              "Nhập kho"
+            ],
+            "lots-trace": [
+              "Lô nguyên liệu",
+              "Mẻ sản xuất",
+              "Xuất hàng"
+            ],
+            "ingredients-prices": [
+              "Nguyên liệu",
+              "Đơn giá",
+              "Ngày hiệu lực"
+            ],
+            "feeds-formulas": [
+              "Loại thức ăn",
+              "Phiên bản công thức",
+              "Kiểm tra"
+            ],
+            "batches": [
+              "Mã mẻ",
+              "Phối trộn",
+              "Đóng gói"
+            ],
+            "dealers": [
+              "Hồ sơ đại lý",
+              "Đơn hàng",
+              "Giao hàng"
+            ],
+            "feed-setup": [
+              "Đơn vị",
+              "Vị trí lưu kho",
+              "Đánh số mẻ"
+            ]
+          },
+          "checklist": "Danh sách kiểm tra mẫu",
+          "reset": "Đặt lại"
+        },
         "freightForwarding": {
           "title": "Giao nhận vận tải",
           "links": {

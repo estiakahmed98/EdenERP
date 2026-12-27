@@ -752,6 +752,66 @@
             "college-settings": "College Settings"
           }
         },
+        "feedMill": {
+          "title": "Feed Mill",
+          "links": {
+            "intake": "Intake",
+            "lots-trace": "Lots & Trace",
+            "ingredients-prices": "Ingredients & Prices",
+            "feeds-formulas": "Feeds & Formulas",
+            "batches": "Batches",
+            "dealers": "Dealers",
+            "feed-setup": "Feed Setup"
+          },
+          "headlines": {
+            "intake": "Check every delivery.",
+            "lots-trace": "Follow every lot.",
+            "ingredients-prices": "Know your ingredient costs.",
+            "feeds-formulas": "Compare feed formulas.",
+            "batches": "Track each production batch.",
+            "dealers": "Keep dealer orders in view.",
+            "feed-setup": "Define your mill settings."
+          },
+          "steps": {
+            "intake": [
+              "Supplier",
+              "Weigh-in",
+              "Goods receipt"
+            ],
+            "lots-trace": [
+              "Source lot",
+              "Production batch",
+              "Dispatch"
+            ],
+            "ingredients-prices": [
+              "Ingredient",
+              "Unit price",
+              "Effective date"
+            ],
+            "feeds-formulas": [
+              "Feed type",
+              "Formula version",
+              "Review"
+            ],
+            "batches": [
+              "Batch number",
+              "Mixing",
+              "Packing"
+            ],
+            "dealers": [
+              "Dealer profile",
+              "Order",
+              "Delivery"
+            ],
+            "feed-setup": [
+              "Units",
+              "Storage locations",
+              "Batch numbering"
+            ]
+          },
+          "checklist": "Demo checklist",
+          "reset": "Reset"
+        },
         "freightForwarding": {
           "title": "Freight Forwarding",
           "links": {

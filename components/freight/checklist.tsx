@@ -5,8 +5,8 @@ import { useFormatter, useTranslations } from "next-intl";
 import { Check, RotateCcw } from "lucide-react";
 import s from "./freight.module.css";
 
-export default function Checklist({ items, children }: { items: string[]; children: ReactNode }) {
-  const t = useTranslations("layout.header.modules.freightForwarding");
+export default function Checklist({ items, children, module = "freightForwarding" }: { items: string[]; children: ReactNode; module?: "feedMill" | "freightForwarding" }) {
+  const t = useTranslations(`layout.header.modules.${module}`);
   const format = useFormatter();
   const [checked, setChecked] = useState<number[]>([]);
   const next = items.findIndex((_, i) => !checked.includes(i));

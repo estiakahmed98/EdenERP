@@ -1,0 +1,27 @@
+.mill[data-page] {
+  --wash: color-mix(in srgb, #13ac86 10%, var(--card));
+  background: radial-gradient(ellipse at 84% 32%,var(--wash),var(--card) 70%);
+}
+.mill h1 {color:var(--ink)}
+.mill h1::after {
+  content:"";
+  display:block;
+  margin-top:18px;
+  width:105px;
+  height:6px;
+  border-radius:90% 12%;
+  background:linear-gradient(90deg,#21a816,#13ac86);
+}
+.art {width:100%;display:block;filter:drop-shadow(0 16px 15px #00318019)}
+@media(min-width:801px){
+  .mill:is([data-page="lots-trace"],[data-page="batches"],[data-page="dealers"]) {
+    grid-template-columns:1.15fr 1fr;
+    background:linear-gradient(65deg,var(--wash),var(--card) 72%);
+  }
+  .mill:is([data-page="lots-trace"],[data-page="batches"],[data-page="dealers"]) > div:first-of-type {grid-area:1/1}
+  .mill[data-page="feeds-formulas"] {background:linear-gradient(130deg,var(--card) 45%,var(--wash) 45%)}
+}
+@media(prefers-reduced-motion:no-preference){
+  .flow {animation:trace 6s linear infinite}
+  @keyframes trace {to{stroke-dashoffset:-96}}
+}
