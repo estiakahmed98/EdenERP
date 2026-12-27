@@ -19,8 +19,8 @@ export default function Directory() {
   const [job, selectJob] = useState(0);
   const jobs = [
     values,
-    ["Delta Foods", "SEA-09", "SGSIN · Singapore", "VND-12"],
-    ["River Trading", "SEA-04", "AEJEA · Dubai", "VND-07"],
+    ["Delta Foods", "SEA-09", "SGSIN · " + c.t("cities.singapore"), "VND-12"],
+    ["River Trading", "SEA-04", "AEJEA · " + c.t("cities.dubai"), "VND-07"],
   ];
   const records = jobs
     .flatMap((row, j) => row.map((value, i) => ({ value, i, j })))

@@ -46,7 +46,7 @@ function MetricValue({
     return () => cancelAnimationFrame(frame);
   }, [value]);
   const label = (n: number) =>
-    (currency ? "USD " : "") + format.number(n, { numberingSystem: "latn" });
+    (currency ? "USD " : "") + format.number(n);
   return (
     <output>
       <span aria-hidden>{label(display)}</span>
@@ -71,7 +71,7 @@ export default function Reports() {
   const total = (i: number, m = month) =>
     datasets[m][i].reduce((sum, n) => sum + n, 0);
   const amount = (n: number, i: number) =>
-    (i ? "USD " : "") + format.number(n, { numberingSystem: "latn" });
+    (i ? "USD " : "") + format.number(n);
   const period = (i: number) => c.t.raw("periods")[i];
   const peak = Math.max(...series[metric]);
   return (
@@ -109,7 +109,7 @@ export default function Reports() {
               <button
                 key={i}
                 aria-label={
-                  c.t("week") + " " + (i + 1) + " · " + amount(value, metric)
+                  c.t("week") + " " + format.number(i + 1) + " · " + amount(value, metric)
                 }
                 aria-pressed={week === i}
                 onClick={() => inspect(i === week ? null : i)}
@@ -120,7 +120,7 @@ export default function Reports() {
                     animationDelay: i * 70 + "ms",
                   }}
                 />
-                {c.t("week")} {i + 1}
+                {c.t("week")} {format.number(i + 1)}
               </button>
             ))}
           </div>
@@ -198,7 +198,7 @@ export default function Reports() {
           {series[0].map((_, w) => (
             <article key={w}>
               <h3>
-                {c.t("week")} {w + 1}
+                {c.t("week")} {format.number(w + 1)}
               </h3>
               <dl>
                 {[0, 3, 1, 2].map((i) => (
@@ -233,7 +233,7 @@ export default function Reports() {
             {labels.map((label, i) => (
               <div key={label}>
                 <dt>{label}</dt>
-                <dd>{month && i < 3 ? c.values[i] : amount(total(i), i)}</dd>
+                <dd>{amount(total(i), i)}</dd>
               </div>
             ))}
           </dl>

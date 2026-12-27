@@ -66,7 +66,7 @@ export default async function MillPage({ slug }: { slug: MillSlug }) {
             <LiveDemoButton />
           </div>
         </header>
-        <Checklist key={slug} items={steps}>
+        <Checklist module="feedMill" key={slug} items={steps}>
           <Scene slug={slug} />
         </Checklist>
       </section>

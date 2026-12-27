@@ -5,13 +5,15 @@ import LiveDemoButton from "@/components/live-demo-button";
 import { Breadcrumb, Modules, NextLink, useCopy } from "./elements";
 import Checklist from "./checklist";
 import s from "./experience.module.css";
+import { useFormatter } from "next-intl";
 import { Truck } from "lucide-react";
 
 export default function Trucking() {
   const c = useCopy("trucking");
   const [stop, drive] = useState(0);
   const [unit, dispatch] = useState(0);
-  const stops = ["Tejgaon", "Banani", "Airport cargo gate"];
+  const stops = c.t.raw("cities.stops") as string[];
+  const format = useFormatter();
   return <main className={s.page}>
     <Breadcrumb slug="trucking"/>
     <section className={s.highway}>
@@ -22,9 +24,9 @@ export default function Trucking() {
       <article>
         <h2>{c.workflow}</h2>
         <div className={s.units}>
-          {[0,1].map(i=><button key={i} aria-pressed={unit===i} onClick={()=>{dispatch(i);drive(i)}}><Truck/> VAN {i+1}</button>)}
+          {[0,1].map(i=><button key={i} aria-pressed={unit===i} onClick={()=>{dispatch(i);drive(i)}}><Truck/> {c.t("cities.van")} {format.number(i+1)}</button>)}
         </div>
-        <output key={unit+"-"+stop}>VAN {unit+1} · {stops[stop]} {stop===2?"✓":"→"}</output>
+        <output key={unit+"-"+stop}>{c.t("cities.van")} {format.number(unit+1)} · {stops[stop]} {stop===2?"✓":"→"}</output>
         {c.steps.map((step,i)=><div className={s.spec} key={step}>
           <h3>{step}</h3><strong>{c.values[i]}</strong><p>{c.descriptions[i]}</p>
         </div>)}

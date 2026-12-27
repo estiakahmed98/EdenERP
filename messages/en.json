@@ -975,6 +975,20 @@
           "reset": "Reset"
         },
         "freightForwarding": {
+          "cities": {
+            "dhaka": "Dhaka",
+            "doha": "Doha",
+            "dac": "Hazrat Shahjalal International Airport",
+            "doh": "Hamad International Airport",
+            "stops": [
+              "Tejgaon",
+              "Banani",
+              "Airport cargo gate"
+            ],
+            "van": "Van",
+            "singapore": "Singapore",
+            "dubai": "Dubai"
+          },
           "search": "Search records",
           "byJob": "Records by job",
           "compare": "Monthly comparison",

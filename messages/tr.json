@@ -976,6 +976,152 @@
           "reset": "Sıfırla"
         },
         "freightForwarding": {
+          "cities": {
+            "dhaka": "Dakka",
+            "doha": "Doha",
+            "dac": "Hazrat Şah Celal Uluslararası Havalimanı",
+            "doh": "Hamad Uluslararası Havalimanı",
+            "stops": [
+              "Tejgaon",
+              "Banani",
+              "Havalimanı kargo kapısı"
+            ],
+            "van": "Kamyonet",
+            "singapore": "Singapur",
+            "dubai": "Dubai"
+          },
+          "sample": "Örnek kayıt",
+          "related": "İlgili modüller",
+          "guide": {
+            "freight-jobs": {
+              "workflow": "Rezervasyondan teslimata",
+              "descriptions": [
+                "İş açmadan önce gönderici, alıcı ve sefer tarihini kaydedin.",
+                "Çeki listesini ve taşıma belgesini rezervasyonla eşleştirin.",
+                "Muhasebeye iletmeden önce imzalı teslim belgesini kontrol edin."
+              ],
+              "record": "İhracat dosyası",
+              "values": [
+                "Chattogram → Singapur",
+                "2 adet 40 fitlik konteyner",
+                "Varışta imzalandı"
+              ],
+              "handoff": "Teslimat sonrası kâr",
+              "detail": "Raporlarda faturalanan navlunu taşıma ve elleçleme maliyetleriyle karşılaştırın."
+            },
+            "masters": {
+              "workflow": "Taşıma rehberini oluşturun",
+              "descriptions": [
+                "Her müşterinin fatura adresini ve sevkiyat yetkilisini kaydedin.",
+                "Taşıyıcı kodunu ve operasyon yetkilisini girin.",
+                "Teklif, rezervasyon ve belgelerde aynı liman kodlarını kullanın."
+              ],
+              "record": "Rehber kaydı",
+              "values": [
+                "Bay Textiles Ltd.",
+                "Deniz taşıyıcısı · SEA-04",
+                "BDCGP · Chattogram"
+              ],
+              "handoff": "Kayıtları kullanın",
+              "detail": "Yeni işte doğrulanmış müşteri, taşıyıcı ve liman kayıtlarını seçin."
+            },
+            "freight-reports": {
+              "workflow": "Kârı oluşturan kalemler",
+              "descriptions": [
+                "Sevkiyat sayılarını güzergâh ve taşıma türüne göre karşılaştırın.",
+                "Aynı işlerin taşıyıcı faturalarını ve yerel giderlerini inceleyin.",
+                "Brüt kâr için giderleri faturalanan gelirden çıkarın."
+              ],
+              "record": "Haziran hat analizi",
+              "values": [
+                "12 ihracat işi",
+                "18.400 USD",
+                "3.600 USD brüt kâr"
+              ],
+              "handoff": "Farkın kaynağını bulun",
+              "detail": "İlgili işin rezervasyon ve teslim belgelerini inceleyin."
+            },
+            "airline-agency": {
+              "workflow": "Hava kargosunu hazırlayın",
+              "descriptions": [
+                "Kalkış tarihini ve havalimanlarını göndericinin süresine göre doğrulayın.",
+                "İstenen ağırlığı ayrılan kapasiteyle karşılaştırın.",
+                "Belgeyi düzenlemeden önce rotayı ve ücretlendirilecek ağırlığı kontrol edin."
+              ],
+              "record": "Uçuş rezervasyonu",
+              "values": [
+                "Dakka → Doha",
+                "680 kg ayrıldı",
+                "1 ana hava konşimentosu"
+              ],
+              "handoff": "Depoya bilgi verin",
+              "detail": "Uçuş numarasını, parça sayısını ve son kabul saatini depoya iletin."
+            },
+            "warehouse": {
+              "workflow": "Depodaki yükü izleyin",
+              "descriptions": [
+                "Gelen parçaları sayın ve hasarı kaydedin.",
+                "Toplama sırasında partiyi bulmak için raf atayın.",
+                "Rampada miktarı çıkış belgesiyle karşılaştırın."
+              ],
+              "record": "Yük hareket fişi",
+              "values": [
+                "18 koli alındı",
+                "B bölgesi · Raf 04",
+                "Rampa 2 · Teslime hazır"
+              ],
+              "handoff": "Teslim almayı planlayın",
+              "detail": "Çıkış belgesini ve rampa konumunu nakliye ekibiyle paylaşın."
+            },
+            "trucking": {
+              "workflow": "Yük alımını planlayın",
+              "descriptions": [
+                "Yüke ve teslimat yerine uygun aracı seçin.",
+                "Sürücü atayın ve alım saatini doğrulayın.",
+                "Hareketten önce durak sırasını ve giriş talimatlarını paylaşın."
+              ],
+              "record": "Sevk formu",
+              "values": [
+                "Kapalı kasa · 5 ton",
+                "Sabah vardiyası",
+                "Tejgaon → Havalimanı kargo kapısı"
+              ],
+              "handoff": "Yük çıkışını doğrulayın",
+              "detail": "Sevk öncesi depoyla rampa ve çıkış miktarını kontrol edin."
+            },
+            "removals": {
+              "workflow": "Taşınma hazırlığı",
+              "descriptions": [
+                "İki adresteki erişim kısıtlarını kaydedin.",
+                "Eşyaları odalara göre ayırıp kırılacakları işaretleyin.",
+                "Yükleme ve varış saatini müşteriyle belirleyin."
+              ],
+              "record": "Taşınma planı",
+              "values": [
+                "İki yatak odalı daire",
+                "34 koli · 3 kırılabilir",
+                "18 Haziran · Sabah"
+              ],
+              "handoff": "Araç ayırtın",
+              "detail": "Keşif ve koli sayısına göre kamyon seçip alımı planlayın."
+            },
+            "freight-setup": {
+              "workflow": "Yeni iş için varsayılanlar",
+              "descriptions": [
+                "Şube ve yılı gösteren numara biçimini seçin.",
+                "Giderlerin temel para birimini ayarlayın.",
+                "Navlun, elleçleme ve teslimata ayrı kodlar verin."
+              ],
+              "record": "Şube ayarları",
+              "values": [
+                "CGP-26-0001",
+                "BDT",
+                "OCF · Deniz navlunu"
+              ],
+              "handoff": "İlk rezervasyonu kontrol edin",
+              "detail": "İş numarasını, para birimini ve ücret kodlarını birlikte inceleyin."
+            }
+          },
           "search": "Kayıt ara",
           "byJob": "İş bazında kayıtlar",
           "compare": "Aylık karşılaştırma",

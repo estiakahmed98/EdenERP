@@ -975,6 +975,152 @@
           "reset": "Đặt lại"
         },
         "freightForwarding": {
+          "cities": {
+            "dhaka": "Dhaka",
+            "doha": "Doha",
+            "dac": "Sân bay quốc tế Hazrat Shahjalal",
+            "doh": "Sân bay quốc tế Hamad",
+            "stops": [
+              "Tejgaon",
+              "Banani",
+              "Cổng hàng hóa sân bay"
+            ],
+            "van": "Xe tải",
+            "singapore": "Singapore",
+            "dubai": "Dubai"
+          },
+          "sample": "Hồ sơ mẫu",
+          "related": "Phân hệ liên quan",
+          "guide": {
+            "freight-jobs": {
+              "workflow": "Từ đặt chỗ đến giao hàng",
+              "descriptions": [
+                "Ghi người gửi, người nhận và lịch tàu trước khi mở hồ sơ.",
+                "Đối chiếu phiếu đóng gói và chứng từ vận tải với mã đặt chỗ.",
+                "Kiểm tra biên nhận đã ký trước khi chuyển cho kế toán."
+              ],
+              "record": "Hồ sơ xuất khẩu",
+              "values": [
+                "Chattogram → Singapore",
+                "2 container 40 feet",
+                "Đã ký tại điểm đến"
+              ],
+              "handoff": "Kiểm tra lãi sau giao hàng",
+              "detail": "So sánh cước đã xuất hóa đơn với chi phí vận chuyển và xếp dỡ trong báo cáo."
+            },
+            "masters": {
+              "workflow": "Lập danh mục vận tải",
+              "descriptions": [
+                "Lưu địa chỉ xuất hóa đơn và đầu mối giao hàng của khách.",
+                "Ghi mã hãng vận tải và đầu mối đặt chỗ.",
+                "Dùng cùng mã cảng trên báo giá, đặt chỗ và chứng từ."
+              ],
+              "record": "Bản ghi danh mục",
+              "values": [
+                "Bay Textiles Ltd.",
+                "Hãng tàu · SEA-04",
+                "BDCGP · Chattogram"
+              ],
+              "handoff": "Sử dụng danh mục",
+              "detail": "Chọn khách hàng, hãng vận tải và cảng đã xác nhận khi mở hồ sơ."
+            },
+            "freight-reports": {
+              "workflow": "Phân tích lợi nhuận",
+              "descriptions": [
+                "So sánh số lô theo tuyến và phương thức vận tải.",
+                "Kiểm tra hóa đơn của hãng và phí địa phương cho cùng lô hàng.",
+                "Lấy doanh thu đã lập hóa đơn trừ chi phí để tính lãi gộp."
+              ],
+              "record": "Tuyến vận tải tháng 6",
+              "values": [
+                "12 lô xuất khẩu",
+                "18.400 USD",
+                "Lãi gộp 3.600 USD"
+              ],
+              "handoff": "Tìm nguyên nhân chênh lệch",
+              "detail": "Mở hồ sơ liên quan để kiểm tra chứng từ đặt chỗ và giao hàng."
+            },
+            "airline-agency": {
+              "workflow": "Chuẩn bị hàng lên máy bay",
+              "descriptions": [
+                "Đối chiếu ngày bay và hai sân bay với thời hạn của người gửi.",
+                "So sánh trọng lượng yêu cầu với tải trọng được cấp.",
+                "Kiểm tra tuyến và trọng lượng tính cước trước khi phát hành vận đơn."
+              ],
+              "record": "Phiếu đặt chỗ hàng không",
+              "values": [
+                "Dhaka → Doha",
+                "Đã cấp 680 kg",
+                "1 vận đơn chủ"
+              ],
+              "handoff": "Bàn giao cho kho",
+              "detail": "Gửi mã chuyến bay, số kiện và hạn nhận hàng cho kho."
+            },
+            "warehouse": {
+              "workflow": "Theo dõi hàng trong kho",
+              "descriptions": [
+                "Đếm kiện và ghi nhận hư hỏng khi nhập kho.",
+                "Chỉ định vị trí để tìm đúng lô khi lấy hàng.",
+                "Đối chiếu số lượng với phiếu xuất tại cửa kho."
+              ],
+              "record": "Phiếu luân chuyển",
+              "values": [
+                "Đã nhận 18 thùng",
+                "Khu B · Ô 04",
+                "Cửa 2 · Sẵn sàng giao"
+              ],
+              "handoff": "Phối hợp lấy hàng",
+              "detail": "Gửi phiếu xuất và vị trí cửa kho cho đội xe."
+            },
+            "trucking": {
+              "workflow": "Lên kế hoạch lấy hàng",
+              "descriptions": [
+                "Chọn xe phù hợp với tải trọng và nơi giao.",
+                "Phân công tài xế và xác nhận giờ lấy hàng.",
+                "Sắp thứ tự điểm dừng và hướng dẫn vào cổng trước khi đi."
+              ],
+              "record": "Phiếu điều xe",
+              "values": [
+                "Xe thùng kín · 5 tấn",
+                "Ca sáng",
+                "Tejgaon → Cổng hàng hóa sân bay"
+              ],
+              "handoff": "Xác nhận xuất hàng",
+              "detail": "Kiểm tra cửa kho và số lượng xuất với đội kho trước khi điều xe."
+            },
+            "removals": {
+              "workflow": "Chuẩn bị chuyển đồ",
+              "descriptions": [
+                "Khảo sát lối ra vào ở cả hai địa chỉ.",
+                "Phân loại theo phòng và đánh dấu đồ dễ vỡ.",
+                "Thống nhất giờ bốc hàng và giờ đến với khách."
+              ],
+              "record": "Kế hoạch chuyển đồ",
+              "values": [
+                "Căn hộ hai phòng ngủ",
+                "34 thùng · 3 thùng dễ vỡ",
+                "Sáng 18 tháng 6"
+              ],
+              "handoff": "Đặt xe chuyển đồ",
+              "detail": "Dựa vào khảo sát và số thùng để chọn xe và hẹn lấy đồ."
+            },
+            "freight-setup": {
+              "workflow": "Thiết lập hồ sơ mới",
+              "descriptions": [
+                "Chọn mẫu số có mã chi nhánh và năm.",
+                "Đặt đồng tiền cơ sở cho chi phí.",
+                "Tạo mã riêng cho cước vận tải, xếp dỡ và giao hàng."
+              ],
+              "record": "Cấu hình chi nhánh",
+              "values": [
+                "CGP-26-0001",
+                "BDT",
+                "OCF · Cước biển"
+              ],
+              "handoff": "Kiểm tra lần đặt chỗ đầu tiên",
+              "detail": "Mở hồ sơ để kiểm tra số, loại tiền và mã phí."
+            }
+          },
           "search": "Tìm hồ sơ",
           "byJob": "Hồ sơ theo lô hàng",
           "compare": "So sánh theo tháng",

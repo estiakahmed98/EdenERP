@@ -19,12 +19,12 @@ export default function Aviation() {
     <section className={s.terminal}>
       <small>{c.sample} · {c.record}</small>
       <div className={s.flight} dir="ltr">
-        <button aria-pressed={!airport} onClick={()=>select(0)}>DAC <span>Dhaka</span></button>
+        <button aria-pressed={!airport} onClick={()=>select(0)}>DAC <span>{c.t("cities.dhaka")}</span></button>
         <div><svg viewBox="0 0 300 70" aria-hidden><path d="M0 64 Q150 -32 300 64" strokeDasharray="4 4" stroke="currentColor" fill="none"/></svg>
           <Plane style={{offsetDistance:airport?"98%":"2%"}}/></div>
-        <button aria-pressed={!!airport} onClick={()=>select(1)}>DOH <span>Doha</span></button>
+        <button aria-pressed={!!airport} onClick={()=>select(1)}>DOH <span>{c.t("cities.doha")}</span></button>
       </div>
-      <output key={airport}>{airport?<PlaneLanding/>:<PlaneTakeoff/>}{airport?"Hamad International Airport":"Hazrat Shahjalal International Airport"}</output>
+      <output key={airport}>{airport?<PlaneLanding/>:<PlaneTakeoff/>}{c.t(airport ? "cities.doh" : "cities.dac")}</output>
       <h2>{c.workflow}</h2>
       <div className={s.departures}>
         <div>{c.steps.map((step,i)=><button key={step} aria-pressed={row===i} onClick={()=>show(i)}>

@@ -5,8 +5,8 @@ import { useFormatter, useLocale, useTranslations } from "next-intl";
 import { Check, RotateCcw } from "lucide-react";
 import s from "./freight.module.css";
 
-export default function Checklist({ items, children }: { items: string[]; children?: ReactNode }) {
-  const t = useTranslations("layout.header.modules.freightForwarding");
+export default function Checklist({ items, children, module = "freightForwarding" }: { items: string[]; children?: ReactNode; module?: "freightForwarding" | "feedMill" }) {
+  const t = useTranslations("layout.header.modules." + module);
   const format = useFormatter();
   const locale = useLocale();
   const count = (value: number, minimumIntegerDigits = 1) =>
