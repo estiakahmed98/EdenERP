@@ -1,27 +1,240 @@
 .mill[data-page] {
-  --wash: color-mix(in srgb, #13ac86 10%, var(--card));
-  background: radial-gradient(ellipse at 84% 32%,var(--wash),var(--card) 70%);
+  --accent: #098362;
+  --wash: color-mix(in srgb, var(--accent) 10%, var(--card));
+  --ink: color-mix(in srgb, var(--accent) 72%, var(--foreground));
+  background:
+    radial-gradient(ellipse at 85% 20%, #79ccff30, transparent 65%), var(--card);
 }
-.mill h1 {color:var(--ink)}
-.mill h1::after {
-  content:"";
-  display:block;
-  margin-top:18px;
-  width:105px;
-  height:6px;
-  border-radius:90% 12%;
-  background:linear-gradient(90deg,#21a816,#13ac86);
+.mill h1 {
+  color: var(--ink);
 }
-.art {width:100%;display:block;filter:drop-shadow(0 16px 15px #00318019)}
-@media(min-width:801px){
-  .mill:is([data-page="lots-trace"],[data-page="batches"],[data-page="dealers"]) {
-    grid-template-columns:1.15fr 1fr;
-    background:linear-gradient(65deg,var(--wash),var(--card) 72%);
+.mill header > div:first-child {
+  background: var(--wash);
+  padding: 8px 15px;
+  border-radius: 30px;
+  width: fit-content;
+}
+.art {
+  width: 100%;
+  display: block;
+  filter: drop-shadow(0 12px 10px #00318019);
+}
+.mill[data-page="intake"] .art {
+  border-radius: 48% 48% 16% 16%;
+}
+.mill[data-page="lots-trace"] {
+  --accent: #0366bb;
+  background: linear-gradient(115deg, var(--wash), var(--card) 75%);
+}
+.mill[data-page="lots-trace"] .art {
+  background: radial-gradient(#4388ba40 1.5px, transparent 1.6px) 0 0/18px 18px;
+  border: 2px dashed #4388ba48;
+  border-radius: 24px;
+}
+.mill[data-page="ingredients-prices"] {
+  --accent: #ad570d;
+  background: linear-gradient(155deg, var(--card) 52%, var(--wash) 52%);
+}
+.mill[data-page="feeds-formulas"] {
+  --accent: #7042bd;
+  background: radial-gradient(circle at 50% 45%, var(--wash), var(--card) 80%);
+}
+.mill[data-page="batches"] {
+  --accent: #b45113;
+  background: linear-gradient(0deg, var(--wash), var(--card));
+}
+.mill[data-page="batches"] .art {
+  background: linear-gradient(150deg, #174372, #071d3b);
+  border-radius: 22px;
+  border-bottom: 8px solid #f3b54a;
+}
+.mill[data-page="dealers"] {
+  --accent: #007974;
+  background: linear-gradient(55deg, var(--wash), var(--card) 70%);
+}
+.mill[data-page="dealers"] .art {
+  background:
+    repeating-linear-gradient(40deg, transparent 0 55px, #ffffff88 56px 64px),
+    #c5ebd8;
+  border-radius: 100px 28px;
+}
+.mill[data-page="feed-setup"] {
+  --accent: #335dc6;
+  background:
+    linear-gradient(90deg, #4480d410 1px, transparent 1px),
+    linear-gradient(#4480d410 1px, transparent 1px), var(--card);
+  background-size: 28px 28px;
+}
+@media (min-width: 801px) {
+  .mill:is([data-page="lots-trace"], [data-page="dealers"]) > div {
+    grid-area: 1/1;
   }
-  .mill:is([data-page="lots-trace"],[data-page="batches"],[data-page="dealers"]) > div:first-of-type {grid-area:1/1}
-  .mill[data-page="feeds-formulas"] {background:linear-gradient(130deg,var(--card) 45%,var(--wash) 45%)}
+  .mill[data-page="dealers"] {
+    grid-template-columns: 1.3fr 1fr;
+  }
+  .mill:is([data-page="ingredients-prices"], [data-page="feed-setup"])
+    fieldset {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    grid-column: 1;
+  }
+  .mill[data-page="ingredients-prices"] > div {
+    grid-area: 1/2/3/3;
+  }
+  .mill[data-page="feed-setup"] header {
+    grid-column: 1/-1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+  .mill[data-page="feed-setup"] h1 {
+    font-size: clamp(30px, 3vw, 46px);
+  }
+  .mill[data-page="feed-setup"] fieldset {
+    grid-column: 2;
+  }
+  .mill[data-page="feeds-formulas"] header {
+    grid-column: 1/-1;
+    text-align: center;
+  }
+  .mill[data-page="feeds-formulas"] header > div {
+    margin-inline: auto;
+    justify-content: center;
+  }
+  .mill[data-page="feeds-formulas"] > div {
+    grid-column: 1/-1;
+    width: min(100%, 500px);
+    justify-self: center;
+  }
+  .mill[data-page="batches"] > div {
+    grid-area: 1/1;
+  }
+  .mill[data-page="batches"] fieldset {
+    border-radius: 6px;
+    border-top: 3px solid var(--accent);
+  }
 }
-@media(prefers-reduced-motion:no-preference){
-  .flow {animation:trace 6s linear infinite}
-  @keyframes trace {to{stroke-dashoffset:-96}}
+@media (prefers-reduced-motion: no-preference) {
+  .flow {
+    animation: trace 4s linear infinite;
+  }
+  .arrive {
+    animation: arrival 7s ease-in-out infinite;
+  }
+  .scan {
+    animation: scan 2s ease-in-out infinite alternate;
+  }
+  .balance {
+    transform-origin: 292px 105px;
+    animation: weigh 4s ease-in-out infinite alternate;
+  }
+  .gear,
+  .recipe {
+    transform-origin: 404px 218px;
+    animation: spin 16s linear infinite;
+  }
+  .recipe {
+    transform-origin: 290px 181px;
+    animation-duration: 32s;
+  }
+  .mix {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: mix 1.6s linear infinite;
+  }
+  .pack {
+    animation: pack 3s ease-in-out infinite;
+  }
+  .pin {
+    animation: bounce 1.8s ease-in-out infinite;
+  }
+  .deliver {
+    animation: delivery 6s ease-in-out infinite;
+  }
+  @keyframes trace {
+    to {
+      stroke-dashoffset: -96;
+    }
+  }
+  @keyframes arrival {
+    0%,
+    100% {
+      translate: -300px;
+      opacity: 0;
+    }
+    12%,
+    75% {
+      opacity: 1;
+    }
+    36%,
+    75% {
+      translate: 65px;
+    }
+    95% {
+      translate: 570px;
+      opacity: 0;
+    }
+  }
+  @keyframes scan {
+    to {
+      translate: 0 70px;
+    }
+  }
+  @keyframes weigh {
+    to {
+      rotate: 14deg;
+    }
+  }
+  @keyframes spin {
+    to {
+      rotate: 360deg;
+    }
+  }
+  @keyframes mix {
+    50% {
+      scale: -1 1;
+    }
+  }
+  @keyframes pack {
+    0%,
+    100% {
+      translate: -47px;
+      opacity: 0;
+    }
+    25%,
+    65% {
+      translate: 0;
+      opacity: 1;
+    }
+    94% {
+      translate: 90px;
+      opacity: 0;
+    }
+  }
+  @keyframes bounce {
+    50% {
+      translate: 0 -15px;
+    }
+  }
+  @keyframes delivery {
+    0%,
+    100% {
+      translate: -300px;
+      opacity: 0;
+    }
+    20%,
+    78% {
+      opacity: 1;
+    }
+    48%,
+    75% {
+      translate: 165px;
+    }
+    96% {
+      translate: 560px;
+      opacity: 0;
+    }
+  }
 }

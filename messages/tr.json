@@ -754,6 +754,168 @@
           }
         },
         "feedMill": {
+          "guide": {
+            "labels": [
+              "İş akışı",
+              "Örnek hesaplama",
+              "Sık sorulan sorular",
+              "Yem fabrikası modülleri"
+            ],
+            "intake": {
+              "title": "Teslimattan depoya",
+              "steps": [
+                "Tedarikçiyi ve plakayı irsaliyeyle karşılaştırın.",
+                "Kamyonun dolu ve boş ağırlığını ayrı kaydedin.",
+                "Net ağırlığı, parti kodunu ve depo yerini birlikte kaydedin."
+              ],
+              "calc": "Ne kadar mal geldi?",
+              "input": "Dolu kamyon (kg)",
+              "hint": "Boş kamyonun ağırlığı olan 3.000 kg düşülür.",
+              "result": "Net ağırlık (kg)",
+              "faq": [
+                [
+                  "Ağırlıklar tutmazsa ne yapmalıyım?",
+                  "Birimi ve darayı kontrol edin. Tekrar tartıp farkı kaydedin."
+                ],
+                [
+                  "Tedarikçiyi nasıl bulurum?",
+                  "Tedarikçinin parti kodunu mal kabul fişine yazın."
+                ]
+              ]
+            },
+            "lots-trace": {
+              "title": "Partinin izini sürün",
+              "steps": [
+                "Hammadde partisinden kabul fişini bulun.",
+                "Her üretim partisinde kullanılan miktarı kontrol edin.",
+                "Üretim kodundan sevk irsaliyesine ulaşın."
+              ],
+              "calc": "Ne kadar kaldı?",
+              "input": "Kullanılan miktar (kg)",
+              "hint": "Başlangıç miktarı 2.000 kg.",
+              "result": "Kalan miktar (kg)",
+              "faq": [
+                [
+                  "Aynı hammadde farklı partilerde kullanılırsa ne olur?",
+                  "Tüm kullanımları toplayıp başlangıç miktarından çıkarın."
+                ],
+                [
+                  "Sevkiyattan kaynağa nasıl dönerim?",
+                  "İrsaliyedeki parti koduyla üretim kaydını bulun. Hammadde kodlarından kabul fişlerine ulaşın."
+                ]
+              ]
+            },
+            "ingredients-prices": {
+              "title": "Hammadde maliyetlerini karşılaştırın",
+              "steps": [
+                "Aynı kaliteyi ve ölçü birimini seçin.",
+                "Çuval fiyatını net ağırlığa bölün.",
+                "Birim fiyatları geçerlilik tarihine göre karşılaştırın."
+              ],
+              "calc": "Mısır ne kadar tutar?",
+              "input": "Miktar (kg)",
+              "hint": "Örnekte mısırın kilosu 32 Bangladeş takasıdır.",
+              "result": "Toplam maliyet (BDT)",
+              "faq": [
+                [
+                  "Farklı çuvalları nasıl karşılaştırırım?",
+                  "Kilogram başına fiyatları karşılaştırın."
+                ],
+                [
+                  "Eski fiyatları neden saklamalıyım?",
+                  "Geçmiş partilerin maliyetlerini doğrulamak için."
+                ]
+              ]
+            },
+            "feeds-formulas": {
+              "title": "Formülü inceleyin",
+              "steps": [
+                "Yem türünü seçin.",
+                "Sürümler arasındaki hammadde oranlarını karşılaştırın.",
+                "Oranların toplamının %100 olduğunu kontrol edin."
+              ],
+              "calc": "Orandan ağırlığa",
+              "input": "Hammadde oranı (%)",
+              "hint": "Örnekte toplam karışım 500 kg.",
+              "result": "Hammadde ağırlığı (kg)",
+              "faq": [
+                [
+                  "Parti büyürse ne değişir?",
+                  "Oranları koruyup ağırlıkları yeni toplama göre hesaplayın."
+                ],
+                [
+                  "Sürümleri neden saklamalıyım?",
+                  "Her partide kullanılan oranları sonradan görebilirsiniz."
+                ]
+              ]
+            },
+            "batches": {
+              "title": "Karışımdan paketlemeye",
+              "steps": [
+                "Parti numarasını formülle eşleştirin.",
+                "Her partiden alınan hammaddeyi tartın.",
+                "Dolu çuvalları ve artan yemi ayrı kaydedin."
+              ],
+              "calc": "Kaç çuval dolar?",
+              "input": "Üretim (kg)",
+              "hint": "Her çuval 50 kg alır.",
+              "result": "Dolu çuval sayısı",
+              "faq": [
+                [
+                  "Ağırlığı nasıl doğrularım?",
+                  "Paketli ve açık yemin toplamını mikser çıkışıyla karşılaştırın."
+                ],
+                [
+                  "Çuvala ne yazılır?",
+                  "Yem adı, parti numarası, net ağırlık ve üretim tarihi."
+                ]
+              ]
+            },
+            "dealers": {
+              "title": "Siparişten teslimata",
+              "steps": [
+                "Bayinin telefonunu ve teslimat adresini doğrulayın.",
+                "Çuval sayısını yem türüne göre belirleyin.",
+                "Sevk edilen miktarı siparişten düşün."
+              ],
+              "calc": "Kaç çuval kaldı?",
+              "input": "Sevk edilen çuval",
+              "hint": "Örnek sipariş 200 çuvaldır.",
+              "result": "Kalan çuval",
+              "faq": [
+                [
+                  "Kısmi sevkiyatları nasıl hesaplarım?",
+                  "Aynı siparişin tüm sevkiyatlarını toplayıp sipariş miktarından çıkarın."
+                ],
+                [
+                  "Bayi hangi partiyi aldı?",
+                  "İrsaliyedeki parti numaralarını ve çuval sayılarını kontrol edin."
+                ]
+              ]
+            },
+            "feed-setup": {
+              "title": "Fabrikayı hazırlayın",
+              "steps": [
+                "Çuval başına ağırlığı tanımlayın.",
+                "Her depoya ve siloya ayrı kod verin.",
+                "Fabrika kodu, tarih ve sıra numarasını birleştirin."
+              ],
+              "calc": "Çuvaldan kilograma",
+              "input": "Çuval ağırlığı (kg)",
+              "hint": "Stokta eşit ağırlıkta 100 çuval var.",
+              "result": "Toplam stok (kg)",
+              "faq": [
+                [
+                  "Her çuval için aynı katsayı mı kullanılır?",
+                  "25 ve 50 kg gibi farklı boyutlara ayrı katsayılar tanımlayın."
+                ],
+                [
+                  "Parti kodu nasıl okunur?",
+                  "FM01-20261227-003, 01 numaralı fabrikanın 27 Aralık 2026 tarihli üçüncü partisidir."
+                ]
+              ]
+            }
+          },
           "title": "Yem Fabrikası",
           "links": {
             "intake": "Mal Kabul",

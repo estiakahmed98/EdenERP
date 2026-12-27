@@ -753,6 +753,168 @@
           }
         },
         "feedMill": {
+          "guide": {
+            "labels": [
+              "Quy trình",
+              "Ví dụ tính toán",
+              "Câu hỏi thường gặp",
+              "Các phân hệ của nhà máy"
+            ],
+            "intake": {
+              "title": "Từ nhận hàng đến nhập kho",
+              "steps": [
+                "Đối chiếu nhà cung cấp và biển số xe với phiếu giao hàng.",
+                "Ghi riêng khối lượng xe có hàng và xe rỗng.",
+                "Ghi khối lượng tịnh, mã lô và vị trí lưu kho."
+              ],
+              "calc": "Đã nhận bao nhiêu hàng?",
+              "input": "Xe có hàng (kg)",
+              "hint": "Trừ khối lượng xe rỗng là 3.000 kg.",
+              "result": "Khối lượng tịnh (kg)",
+              "faq": [
+                [
+                  "Nếu số cân không khớp thì sao?",
+                  "Kiểm tra đơn vị và khối lượng bì. Cân lại và ghi phần chênh lệch."
+                ],
+                [
+                  "Làm sao tìm lại nhà cung cấp?",
+                  "Ghi mã lô của nhà cung cấp trên phiếu nhập kho."
+                ]
+              ]
+            },
+            "lots-trace": {
+              "title": "Theo dõi đường đi của lô",
+              "steps": [
+                "Tìm phiếu nhập theo mã lô nguyên liệu.",
+                "Kiểm tra lượng đã dùng trong từng mẻ.",
+                "Tra phiếu xuất theo mã mẻ."
+              ],
+              "calc": "Lô còn lại bao nhiêu?",
+              "input": "Đã dùng (kg)",
+              "hint": "Lô ban đầu có 2.000 kg.",
+              "result": "Còn lại (kg)",
+              "faq": [
+                [
+                  "Nếu một lô dùng cho nhiều mẻ thì sao?",
+                  "Cộng lượng đã dùng của các mẻ rồi trừ khỏi lượng ban đầu."
+                ],
+                [
+                  "Làm sao truy nguồn từ phiếu xuất?",
+                  "Tra hồ sơ mẻ theo phiếu xuất, sau đó tìm phiếu nhập của từng lô nguyên liệu."
+                ]
+              ]
+            },
+            "ingredients-prices": {
+              "title": "So sánh chi phí nguyên liệu",
+              "steps": [
+                "Chọn cùng cấp chất lượng và đơn vị.",
+                "Chia giá mỗi bao cho khối lượng tịnh.",
+                "So sánh đơn giá theo ngày áp dụng."
+              ],
+              "calc": "Mua ngô hết bao nhiêu?",
+              "input": "Khối lượng (kg)",
+              "hint": "Ví dụ dùng giá 32 taka Bangladesh mỗi kg ngô.",
+              "result": "Tổng chi phí (BDT)",
+              "faq": [
+                [
+                  "So sánh các bao khác cỡ thế nào?",
+                  "Quy đổi về giá mỗi kg trước khi so sánh."
+                ],
+                [
+                  "Vì sao cần giữ giá cũ?",
+                  "Để kiểm tra chi phí của các mẻ trước."
+                ]
+              ]
+            },
+            "feeds-formulas": {
+              "title": "Kiểm tra công thức",
+              "steps": [
+                "Chọn loại thức ăn.",
+                "So sánh tỷ lệ nguyên liệu giữa các phiên bản.",
+                "Kiểm tra tổng tỷ lệ bằng 100%."
+              ],
+              "calc": "Đổi tỷ lệ sang khối lượng",
+              "input": "Tỷ lệ nguyên liệu (%)",
+              "hint": "Ví dụ dùng hỗn hợp nặng 500 kg.",
+              "result": "Khối lượng nguyên liệu (kg)",
+              "faq": [
+                [
+                  "Nếu tăng quy mô mẻ thì sao?",
+                  "Giữ nguyên tỷ lệ và tính lại từng lượng theo tổng khối lượng mới."
+                ],
+                [
+                  "Vì sao cần lưu phiên bản?",
+                  "Để xác định tỷ lệ thực tế đã dùng cho từng mẻ."
+                ]
+              ]
+            },
+            "batches": {
+              "title": "Từ phối trộn đến đóng bao",
+              "steps": [
+                "Gắn mã mẻ với công thức.",
+                "Kiểm tra khối lượng lấy từ mỗi lô.",
+                "Ghi riêng số bao đầy và lượng dư."
+              ],
+              "calc": "Đóng được bao nhiêu bao đầy?",
+              "input": "Sản lượng (kg)",
+              "hint": "Mỗi bao chứa 50 kg.",
+              "result": "Số bao đầy",
+              "faq": [
+                [
+                  "Đối chiếu khối lượng thế nào?",
+                  "Cộng lượng đóng bao và lượng dư rồi so với lượng ra khỏi máy trộn."
+                ],
+                [
+                  "Ghi gì trên bao?",
+                  "Tên thức ăn, mã mẻ, khối lượng tịnh và ngày sản xuất."
+                ]
+              ]
+            },
+            "dealers": {
+              "title": "Từ đặt hàng đến giao hàng",
+              "steps": [
+                "Xác nhận số điện thoại và địa chỉ nhận hàng của đại lý.",
+                "Đếm số bao đặt theo loại thức ăn.",
+                "Trừ số đã giao để biết số còn thiếu."
+              ],
+              "calc": "Còn phải giao bao nhiêu bao?",
+              "input": "Số bao đã giao",
+              "hint": "Đơn hàng mẫu gồm 200 bao.",
+              "result": "Số bao còn lại",
+              "faq": [
+                [
+                  "Nếu giao nhiều đợt thì tính thế nào?",
+                  "Cộng số đã giao của cùng đơn hàng rồi trừ khỏi số đã đặt."
+                ],
+                [
+                  "Đại lý nhận mẻ nào?",
+                  "Đối chiếu mã mẻ và số bao trên phiếu giao hàng."
+                ]
+              ]
+            },
+            "feed-setup": {
+              "title": "Chuẩn bị vận hành",
+              "steps": [
+                "Đặt hệ số quy đổi từ bao sang kg.",
+                "Đặt mã riêng cho từng kho và silo.",
+                "Ghép mã nhà máy, ngày và số thứ tự."
+              ],
+              "calc": "Đổi số bao sang kg",
+              "input": "Khối lượng mỗi bao (kg)",
+              "hint": "Ví dụ có 100 bao cùng khối lượng.",
+              "result": "Tổng tồn kho (kg)",
+              "faq": [
+                [
+                  "Mọi bao đều dùng cùng hệ số sao?",
+                  "Đặt hệ số riêng cho từng cỡ như 25 kg và 50 kg."
+                ],
+                [
+                  "Đọc mã mẻ thế nào?",
+                  "FM01-20261227-003 là mẻ thứ ba ngày 27 tháng 12 năm 2026 tại nhà máy 01."
+                ]
+              ]
+            }
+          },
           "title": "Nhà máy thức ăn chăn nuôi",
           "links": {
             "intake": "Tiếp nhận",

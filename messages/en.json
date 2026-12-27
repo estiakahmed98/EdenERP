@@ -753,6 +753,168 @@
           }
         },
         "feedMill": {
+          "guide": {
+            "labels": [
+              "Workflow",
+              "Sample calculation",
+              "Common questions",
+              "Feed mill modules"
+            ],
+            "intake": {
+              "title": "From arrival to storage",
+              "steps": [
+                "Match the supplier and vehicle to the delivery note.",
+                "Record the loaded and empty truck weights separately.",
+                "Keep the net weight, lot and storage location together."
+              ],
+              "calc": "How much arrived?",
+              "input": "Loaded truck (kg)",
+              "hint": "Subtract the empty truck weight of 3,000 kg.",
+              "result": "Net weight (kg)",
+              "faq": [
+                [
+                  "What if the weights differ?",
+                  "Check the units and tare weight. Weigh again and record the difference."
+                ],
+                [
+                  "How do I find the supplier later?",
+                  "Keep the supplier lot number with the receipt."
+                ]
+              ]
+            },
+            "lots-trace": {
+              "title": "Follow a lot",
+              "steps": [
+                "Match the supplier lot to its receipt.",
+                "Find the quantity used in each batch.",
+                "Trace each batch to its dispatch note."
+              ],
+              "calc": "How much remains?",
+              "input": "Used (kg)",
+              "hint": "The starting lot contains 2,000 kg.",
+              "result": "Remaining (kg)",
+              "faq": [
+                [
+                  "What if a lot supplies several batches?",
+                  "Sum the quantities used across batches and deduct that total once."
+                ],
+                [
+                  "How do I trace a dispatch back?",
+                  "Find the batch on the dispatch note and follow its input lots to their receipts."
+                ]
+              ]
+            },
+            "ingredients-prices": {
+              "title": "Compare ingredient costs",
+              "steps": [
+                "Choose the same grade and unit.",
+                "Divide the bag price by its net weight.",
+                "Compare rates by effective date."
+              ],
+              "calc": "What will maize cost?",
+              "input": "Quantity (kg)",
+              "hint": "This example uses 32 BDT per kg.",
+              "result": "Total (BDT)",
+              "faq": [
+                [
+                  "How do I compare different bag sizes?",
+                  "Compare the prices per kilogram."
+                ],
+                [
+                  "Why keep the previous rate?",
+                  "It helps verify the cost of earlier batches."
+                ]
+              ]
+            },
+            "feeds-formulas": {
+              "title": "Review a formula",
+              "steps": [
+                "Choose the feed type for the mix.",
+                "Compare ingredient shares across versions.",
+                "Check that all shares total 100%."
+              ],
+              "calc": "Convert a share to weight",
+              "input": "Ingredient share (%)",
+              "hint": "This arithmetic example uses a 500 kg mix.",
+              "result": "Ingredient weight (kg)",
+              "faq": [
+                [
+                  "What changes for a larger batch?",
+                  "Keep the shares constant and recalculate weights using the new total."
+                ],
+                [
+                  "Why keep versions?",
+                  "They identify the exact proportions used for each batch."
+                ]
+              ]
+            },
+            "batches": {
+              "title": "From mixer to bags",
+              "steps": [
+                "Link the batch number to its formula.",
+                "Check the weight drawn from each lot.",
+                "Count full bags and loose feed separately."
+              ],
+              "calc": "How many bags?",
+              "input": "Output (kg)",
+              "hint": "Each bag holds 50 kg.",
+              "result": "Full bags",
+              "faq": [
+                [
+                  "How do I reconcile the weights?",
+                  "Add loose feed to the packed weight and compare with mixer output."
+                ],
+                [
+                  "What identifies each bag?",
+                  "Record the feed name, batch number, net weight and production date."
+                ]
+              ]
+            },
+            "dealers": {
+              "title": "From order to delivery",
+              "steps": [
+                "Check the dealer’s phone and delivery address.",
+                "Count ordered bags by feed type.",
+                "Deduct dispatched quantities to find the balance."
+              ],
+              "calc": "How many bags are pending?",
+              "input": "Delivered bags",
+              "hint": "The sample order contains 200 bags.",
+              "result": "Pending bags",
+              "faq": [
+                [
+                  "How do I handle partial shipments?",
+                  "Deduct all shipments for the same order from its original quantity."
+                ],
+                [
+                  "Which batch reached the dealer?",
+                  "Match batch numbers and bag counts on the dispatch note."
+                ]
+              ]
+            },
+            "feed-setup": {
+              "title": "Prepare the mill",
+              "steps": [
+                "Define the conversion between bags and kilograms.",
+                "Assign each silo and warehouse a unique code.",
+                "Combine the mill code, date and sequence number."
+              ],
+              "calc": "Convert bags to kilograms",
+              "input": "Weight per bag (kg)",
+              "hint": "The sample stock has 100 identical bags.",
+              "result": "Total stock (kg)",
+              "faq": [
+                [
+                  "Can every bag use the same conversion?",
+                  "Set separate factors for different sizes such as 25 and 50 kg."
+                ],
+                [
+                  "What does a batch code look like?",
+                  "FM01-20261227-003 identifies mill 01 and the third batch on 27 December 2026."
+                ]
+              ]
+            }
+          },
           "title": "Feed Mill",
           "links": {
             "intake": "Intake",
