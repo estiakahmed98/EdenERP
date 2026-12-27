@@ -813,6 +813,146 @@
           "reset": "Reset"
         },
         "freightForwarding": {
+          "periods": ["May 2026","June 2026"],
+          "vendor": "Vendor",
+          "vendorDetail": "Connect the service provider to the job alongside its carrier and port.",
+          "revenue": "Revenue",
+          "period": "Period",
+          "week": "Week",
+          "preview": "Preview report",
+          "scan": "Scan barcode",
+          "sample": "Example record",
+          "related": "Explore freight modules",
+          "guide": {
+            "freight-jobs": {
+              "workflow": "From booking to delivery",
+              "descriptions": [
+                "Record the shipper, consignee and agreed sailing before opening the job.",
+                "Match the packing list and transport document to the booking reference.",
+                "Review the signed receipt before handing the job to accounts."
+              ],
+              "record": "Export job file",
+              "values": [
+                "Chattogram → Singapore",
+                "2 × 40 ft containers",
+                "Signed at destination"
+              ],
+              "handoff": "Review the margin after delivery",
+              "detail": "Compare the invoiced freight with carrier and handling costs in Freight Reports."
+            },
+            "masters": {
+              "workflow": "Build a reliable freight directory",
+              "descriptions": [
+                "Keep billing addresses and shipment contacts against each customer.",
+                "Record the carrier code and operating contact used on bookings.",
+                "Use consistent port codes on quotes, bookings and documents."
+              ],
+              "record": "Directory entry",
+              "values": [
+                "Bay Textiles Ltd.",
+                "Ocean carrier · SEA-04",
+                "BDCGP · Chattogram"
+              ],
+              "handoff": "Put the directory to work",
+              "detail": "Use the agreed customer, carrier and port records when opening a freight job."
+            },
+            "freight-reports": {
+              "workflow": "Read the story behind a margin",
+              "descriptions": [
+                "Compare shipment counts by route and transport mode.",
+                "Review carrier invoices and local charges for the same jobs.",
+                "Deduct recorded costs from billed revenue to see the gross margin."
+              ],
+              "record": "Lane review · June",
+              "values": [
+                "12 export jobs",
+                "USD 18,400",
+                "USD 3,600 gross margin"
+              ],
+              "handoff": "Trace a variance to its job",
+              "detail": "Open the underlying freight job to review its booking and delivery documents."
+            },
+            "airline-agency": {
+              "workflow": "Prepare cargo for uplift",
+              "descriptions": [
+                "Match the departure date and airport pair to the shipper’s deadline.",
+                "Compare the requested weight with the space allocated on the flight.",
+                "Check the routing and chargeable weight before issuing the document."
+              ],
+              "record": "Air booking sheet",
+              "values": [
+                "Dhaka → Doha",
+                "680 kg allocated",
+                "1 master AWB"
+              ],
+              "handoff": "Prepare the warehouse handoff",
+              "detail": "Pass the flight reference, piece count and acceptance deadline to the warehouse team."
+            },
+            "warehouse": {
+              "workflow": "Follow cargo through the warehouse",
+              "descriptions": [
+                "Count incoming pieces and note any damage at the receiving bay.",
+                "Assign a bin so the team can find the same lot at picking time.",
+                "Check the picked quantity against the release note at the dock."
+              ],
+              "record": "Cargo movement slip",
+              "values": [
+                "18 cartons received",
+                "Zone B · Bin 04",
+                "Dock 2 · Ready for pickup"
+              ],
+              "handoff": "Coordinate the pickup",
+              "detail": "Share the release note and dock location with the trucking team."
+            },
+            "trucking": {
+              "workflow": "Plan a pickup run",
+              "descriptions": [
+                "Choose a vehicle that fits the load and the delivery site.",
+                "Assign a driver and confirm the collection window.",
+                "Order the stops and share gate instructions before departure."
+              ],
+              "record": "Dispatch sheet",
+              "values": [
+                "Covered van · 5 t",
+                "Morning shift",
+                "Tejgaon → Airport cargo gate"
+              ],
+              "handoff": "Confirm cargo release",
+              "detail": "Check the dock assignment and release quantity with the warehouse team before dispatch."
+            },
+            "removals": {
+              "workflow": "Prepare for moving day",
+              "descriptions": [
+                "Walk through the property and record access limits at both addresses.",
+                "Group items by room and flag fragile pieces for special handling.",
+                "Agree the loading window and arrival time with the customer."
+              ],
+              "record": "Move plan",
+              "values": [
+                "Two-bedroom apartment",
+                "34 cartons · 3 fragile",
+                "18 June · Morning slot"
+              ],
+              "handoff": "Book the moving vehicle",
+              "detail": "Use the survey and packing count to choose the truck and plan the pickup."
+            },
+            "freight-setup": {
+              "workflow": "Set the defaults for a new job",
+              "descriptions": [
+                "Choose a numbering pattern that identifies the branch and year.",
+                "Set the base currency used when entering job charges.",
+                "Define distinct codes for freight, handling and delivery fees."
+              ],
+              "record": "Branch configuration",
+              "values": [
+                "CGP-26-0001",
+                "BDT",
+                "OCF · Ocean freight"
+              ],
+              "handoff": "Check the first booking",
+              "detail": "Open a freight job and review the number, currency and charge codes together."
+            }
+          },
           "title": "Freight Forwarding",
           "links": {
             "freight-jobs": "Freight Jobs",

@@ -813,6 +813,14 @@
           "reset": "Đặt lại"
         },
         "freightForwarding": {
+          "periods": ["Tháng 5 2026","Tháng 6 2026"],
+          "vendor": "Nhà cung cấp",
+          "vendorDetail": "Liên kết nhà cung cấp dịch vụ với lô hàng cùng hãng vận chuyển và cảng.",
+          "revenue": "Doanh thu",
+          "period": "Kỳ",
+          "week": "Tuần",
+          "preview": "Xem báo cáo",
+          "scan": "Quét mã vạch",
           "title": "Giao nhận vận tải",
           "links": {
             "freight-jobs": "Lô hàng",

@@ -4,8 +4,19 @@
   border-top: 1px solid var(--border);
 }
 .wrap {
+  position: relative;
+  isolation: isolate;
   width: min(1320px, calc(100% - 80px));
   margin-inline: auto;
+}
+.wrap::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: url("/adon-erp-watermark.svg?v=2") center bottom / 100% auto no-repeat;
+  opacity: 0.045;
 }
 .footer :is(a, button):focus-visible {
   outline: 2px solid var(--primary);
@@ -235,6 +246,10 @@
   }
 }
 @media (max-width: 520px) {
+  .wrap::before {
+    bottom: 12px;
+    opacity: 0.08;
+  }
   .top {
     gap: 29px;
     padding-block: 30px 27px;

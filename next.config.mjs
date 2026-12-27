@@ -1,7 +1,8 @@
-import createNextIntlPlugin from "next-intl/plugin";
+import path from "node:path";
 import { getDevAllowedOrigins } from "./lib/dev-origins.mjs";
 
-const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
+// Set the request-config alias directly so startup doesn't load next-intl's SWC extractor.
+const intlRequestConfig = "./i18n/request.ts";
 
 const securityHeaders = [
   { key: "X-Content-Type-Options", value: "nosniff" },
@@ -21,6 +22,13 @@ const securityHeaders = [
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  turbopack: {
+    resolveAlias: { "next-intl/config": intlRequestConfig },
+  },
+  webpack(config) {
+    config.resolve.alias["next-intl/config"] = path.resolve(config.context, intlRequestConfig);
+    return config;
+  },
   // Custom domains and explicitly configured tunnel hosts need HMR access.
   allowedDevOrigins: getDevAllowedOrigins(),
   env: {
@@ -80,4 +88,4 @@ const nextConfig = {
   },
 };
 
-export default withNextIntl(nextConfig);
+export default nextConfig;

@@ -814,6 +814,14 @@
           "reset": "Sıfırla"
         },
         "freightForwarding": {
+          "periods": ["Mayıs 2026","Haziran 2026"],
+          "vendor": "Tedarikçi",
+          "vendorDetail": "Hizmet sağlayıcıyı taşıyıcı ve limanla birlikte işe bağlayın.",
+          "revenue": "Gelir",
+          "period": "Dönem",
+          "week": "Hafta",
+          "preview": "Raporu önizle",
+          "scan": "Barkodu tara",
           "title": "Taşıma Organizasyonu",
           "links": {
             "freight-jobs": "Taşıma İşleri",

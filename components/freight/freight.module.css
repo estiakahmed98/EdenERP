@@ -67,3 +67,260 @@
   .ticket {font-size:12px}
   .hero[data-page="airline-agency"] .ticket {inset-inline-end:5%}
 }
+
+.guide {
+  --accent: #1458ae;
+  --tint: color-mix(in srgb, var(--accent) 8%, var(--card));
+  --line: color-mix(in srgb, var(--accent) 19%, var(--card));
+  --ink: color-mix(in srgb, var(--accent) 72%, var(--foreground));
+  --pad: clamp(1.25rem, 3vw, 2.5rem);
+  margin-top: clamp(3rem, 7vw, 6rem);
+  overflow-wrap: anywhere;
+}
+:global(.dark) .guide { --ink: color-mix(in srgb, var(--accent) 35%, white); }
+.guide h2 {
+  font-size: clamp(1.8rem, 3.4vw, 2.85rem);
+  letter-spacing: -.035em;
+  font-weight: 600;
+  line-height: 1.22;
+  text-wrap: balance;
+}
+.guide h2:not(:lang(en)) { letter-spacing: normal; line-height: 1.4; }
+.board { margin-top: 2rem; }
+.label, .handoff a, .related a { display: flex; align-items: center; gap: .8rem; }
+.label {
+  flex-wrap: wrap;
+  color: var(--ink);
+  font-size: .9rem;
+  padding-bottom: 1.25rem;
+}
+.label strong { border-inline-start: 1px solid currentColor; padding-inline-start: .8rem; }
+.stages {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.1rem;
+}
+.stages li {
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: .65rem;
+  padding: var(--pad);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--card);
+}
+.marker {
+  display: grid;
+  place-items: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: 15px;
+  background: var(--tint);
+  color: var(--ink);
+  margin-bottom: .75rem;
+}
+.stages h3 { font-weight: 600; font-size: 1.24rem; }
+.stages strong { color: var(--ink); font-size: 1rem; font-weight: 600; }
+.guide p { color: var(--muted-foreground); line-height: 1.7; max-width: 62ch; }
+
+/* Shipment milestone rail */
+.guide[data-module="freight-jobs"] {
+  .board { background: var(--tint); padding: var(--pad); border-radius: 24px; }
+  .stages { gap: 0; }
+  .stages li { background: transparent; border: none; padding: 1rem 1.5rem 0 0; }
+  .marker { background: var(--accent); color: white; border-radius: 50%; z-index: 1; }
+  li:last-child .marker { background: #087960; }
+  li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    inset-inline-start: 3.8rem;
+    top: 2.6rem;
+    width: calc(100% - 4.4rem);
+    border-top: 2px dashed var(--line);
+  }
+}
+
+/* Directory */
+.guide[data-module="masters"] {
+  --accent: #6444b5;
+  .board { display: grid; grid-template-columns: 1fr 2.4fr; gap: 1rem; }
+  .label {
+    display: grid;
+    align-content: end;
+    background: radial-gradient(circle at 90% 0%, #a78bfa, transparent 62%), #392570;
+    color: white;
+    padding: var(--pad);
+    border-radius: 20px;
+  }
+  .label svg { width: 4rem; height: 4rem; stroke-width: 1.2; margin-bottom: 2rem; }
+  .label strong { border: none; padding: 0; font-size: 1.8rem; }
+  .stages { grid-template-columns: 1fr; gap: .75rem; }
+  li { grid-template-columns: auto 1fr auto; padding: 1.35rem; column-gap: 1.25rem; }
+  .marker { grid-row: span 2; align-self: center; margin: 0; border-radius: 50%; }
+  p { grid-column: 2 / -1; }
+}
+
+/* Lane metrics */
+.guide[data-module="freight-reports"] {
+  --accent: #087b6c;
+  .board { background: #092638; border-radius: 24px; padding: var(--pad); }
+  .label, h3 { color: #d7e8f4; }
+  .stages { gap: 0; }
+  li { background: none; border: none; border-radius: 0; padding: 1rem var(--pad); }
+  li + li { border-inline-start: 1px solid #ffffff30; }
+  .marker { background: #ffffff10; color: #84edd1; }
+  h3 { font-size: 1rem; font-weight: 500; }
+  li strong { font-size: clamp(1.5rem, 2.3vw, 2.1rem); color: white; line-height: 1.25; }
+  li:last-child strong { color: #84edd1; }
+  p { color: #bbd2df; }
+}
+
+/* Air waybill with a detachable stub */
+.guide[data-module="airline-agency"] {
+  --accent: #026da5;
+  .board { border-radius: 22px; overflow: hidden; box-shadow: 0 16px 45px #00318012; border: 1px solid var(--line); }
+  .label { padding: 1.25rem var(--pad); background: #084788; color: white; }
+  .stages { gap: 0; }
+  li { border: none; border-radius: 0; }
+  li:first-child strong { font-size: 1.6rem; }
+  li:last-child { border-inline-start: 2px dashed var(--line); background: var(--tint); }
+  li:last-child .marker {
+    width: 100%;
+    background: repeating-linear-gradient(90deg,currentColor 0 2px, transparent 2px 6px,currentColor 6px 7px,transparent 7px 9px,currentColor 9px 13px, transparent 13px 16px);
+    border-radius: 0;
+  }
+  li:last-child svg { display: none; }
+}
+
+/* Storage bays */
+.guide[data-module="warehouse"] {
+  --accent: #b4550d;
+  .stages {
+    background: linear-gradient(var(--line) 1px,transparent 1px), linear-gradient(90deg,var(--line) 1px,transparent 1px), var(--tint);
+    background-size: 26px 26px;
+    border-radius: 18px;
+    padding: var(--pad);
+    gap: .5rem;
+  }
+  li { border-radius: 6px; border-bottom: 6px solid var(--accent); }
+  li:nth-child(2) { border-bottom-color: #29486b; }
+  .marker { border-radius: 6px; }
+  li strong { font-family: monospace; padding: .4rem .7rem; background: var(--tint); justify-self: start; }
+}
+
+/* Dispatch sheet */
+.guide[data-module="trucking"] {
+  --accent: #146959;
+  .stages { grid-template-columns: 1fr 1.35fr; }
+  li { grid-template-columns: auto 1fr; column-gap: 1.2rem; padding: 1.5rem; }
+  .marker { grid-row: span 2; margin: 0; }
+  li p { grid-column: 1/-1; }
+  li:last-child {
+    grid-area: 1/2/3/3;
+    grid-template-columns: 1fr;
+    background: linear-gradient(140deg,#0a3236,#126451);
+    color: white;
+    align-content: center;
+    padding: var(--pad);
+    overflow: hidden;
+  }
+  li:last-child::after {
+    content: "";
+    position: absolute;
+    width: 19rem;
+    height: 19rem;
+    border-radius: 50%;
+    border: 3px dashed #ffffff38;
+    box-shadow: 0 0 0 20px #ffffff09, inset 0 0 0 20px #ffffff09;
+    right: -9rem;
+    top: -11rem;
+  }
+  li:last-child strong { font-size: 1.8rem; color: #a7f3d0; }
+  li:last-child p { color: #def5ee; }
+}
+
+/* Moving plan */
+.guide[data-module="removals"] {
+  --accent: #ae414c;
+  .stages { align-items: start; }
+  li { background: var(--tint); border: none; border-radius: 32px 32px 32px 4px; }
+  .marker { background: var(--card); border-radius: 50%; }
+  li:nth-child(2) { margin-top: 2rem; --accent: #a35a09; --tint: color-mix(in srgb, #f9af31 12%, var(--card)); }
+  li:last-child { margin-top: 4rem; background: #813448; color: white; }
+  li:last-child strong { color: #ffdfb8; font-size: 1.35rem; }
+  li:last-child p { color: #ffeaf1; }
+}
+
+/* Configuration summary */
+.guide[data-module="freight-setup"] {
+  --accent: #4854b8;
+  .board { border: 1px solid var(--line); border-radius: 18px; overflow: hidden; }
+  .label { background: var(--tint); padding: 1.25rem var(--pad); }
+  .stages { grid-template-columns: 1fr; gap: 0; }
+  li { grid-template-columns: auto 1fr minmax(25%,auto); padding: 1.6rem var(--pad); border: none; border-radius: 0; column-gap: 1.5rem; }
+  li + li { border-top: 1px solid var(--line); }
+  .marker { grid-row: span 2; margin: 0; }
+  li strong { grid-area: 1/3/3/4; align-self: center; background: var(--tint); border: 1px solid var(--line); padding: .8rem 1rem; border-radius: 9px; font-family: monospace; }
+}
+
+.handoff {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-top: 2rem;
+  padding: var(--pad);
+  background: var(--tint);
+  border-radius: 20px;
+}
+.handoff h2 { font-size: clamp(1.35rem, 2.2vw, 1.9rem); margin-bottom: .6rem; }
+.handoff a {
+  flex-shrink: 0;
+  padding: 1rem 1.35rem;
+  background: var(--accent);
+  color: white;
+  border-radius: 12px;
+  font-weight: 600;
+}
+.handoff a:hover { filter: brightness(.9); }
+.related { margin-top: clamp(3rem, 6vw, 5rem); }
+.related nav { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.6rem; }
+.related a {
+  flex: 1 1 16rem;
+  padding: 1.25rem;
+  font-weight: 500;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  transition: background .2s, border-color .2s;
+}
+.related svg { color: var(--ink); flex: none; }
+.related svg:last-child { margin-inline-start: auto; }
+.related a:hover { background: var(--tint); border-color: var(--line); }
+
+@media (max-width: 850px) {
+  .guide[data-module] {
+    .board, .stages, .stages li { grid-template-columns: minmax(0,1fr); }
+    .stages li, .stages li > * { grid-area: auto; }
+    .stages li { margin-top: 0; }
+    .handoff { flex-direction: column; align-items: start; }
+    .handoff a { max-width: 100%; }
+  }
+  .guide[data-module="freight-jobs"] {
+    .stages li { padding: 1rem 0; padding-inline-start: 4.5rem; }
+    .marker { position: absolute; inset-inline-start: 0; top: 1rem; }
+    li:not(:last-child)::after {
+      inset-inline-start: 1.6rem;
+      top: 4.7rem;
+      height: calc(100% - 4.2rem);
+      border-inline-start: 2px dashed var(--line);
+      border-top: none;
+      width: 0;
+    }
+  }
+  .guide[data-module="masters"] .label { display: flex; }
+  .guide[data-module="masters"] .label svg { width: 24px; height: 24px; margin: 0; }
+  .guide[data-module="freight-reports"] li { padding: 1.4rem 0; }
+  .guide[data-module="freight-reports"] li + li { border: none; border-top: 1px solid #ffffff30; }
+  .guide[data-module="airline-agency"] li:last-child { border: none; border-top: 2px dashed var(--line); }
+}

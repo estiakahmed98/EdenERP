@@ -1,35 +1,38 @@
 "use client";
 
 import { useState, type ReactNode } from "react";
-import { useFormatter, useTranslations } from "next-intl";
+import { useFormatter, useLocale, useTranslations } from "next-intl";
 import { Check, RotateCcw } from "lucide-react";
 import s from "./freight.module.css";
 
-export default function Checklist({ items, children, module = "freightForwarding" }: { items: string[]; children: ReactNode; module?: "feedMill" | "freightForwarding" }) {
-  const t = useTranslations(`layout.header.modules.${module}`);
+export default function Checklist({ items, children }: { items: string[]; children?: ReactNode }) {
+  const t = useTranslations("layout.header.modules.freightForwarding");
   const format = useFormatter();
+  const locale = useLocale();
+  const count = (value: number, minimumIntegerDigits = 1) =>
+    format.number(value, { minimumIntegerDigits, numberingSystem: locale === "ne" ? "deva" : undefined });
   const [checked, setChecked] = useState<number[]>([]);
   const next = items.findIndex((_, i) => !checked.includes(i));
   return <>
-    <div className={s.figure}>
+    {children && <div className={s.figure}>
       {children}
       <div className={s.ticket} aria-hidden="true">
-        <span>{next < 0 ? <Check size={19}/> : format.number(next + 1, {minimumIntegerDigits: 2})}</span>
+        <span>{next < 0 ? <Check size={19}/> : count(next + 1, 2)}</span>
         {next < 0 ? t("checklist") : items[next]}
       </div>
-    </div>
+    </div>}
     <fieldset className={s.strip}>
       <legend className="sr-only">{t("checklist")}</legend>
       <div className={s.meter}>
         <strong>{t("checklist")}</strong>
-        <output>{format.number(checked.length)} / {format.number(items.length)}</output>
+        <output>{count(checked.length)} / {count(items.length)}</output>
         <progress aria-label={t("checklist")} max={items.length} value={checked.length} />
       </div>
       {items.map((item, i) => (
         <label key={item} className={s.step}>
           <input type="checkbox" className="sr-only" checked={checked.includes(i)}
             onChange={() => setChecked(prev => prev.includes(i) ? prev.filter(n => n !== i) : [...prev, i])} />
-          <span aria-hidden>{checked.includes(i) ? <Check size={18}/> : format.number(i+1,{minimumIntegerDigits:2})}</span>
+          <span aria-hidden>{checked.includes(i) ? <Check size={18}/> : count(i+1, 2)}</span>
           {item}
         </label>
       ))}

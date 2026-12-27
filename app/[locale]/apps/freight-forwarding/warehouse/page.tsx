@@ -1,7 +1,5 @@
-import FreightPage, { freightMetadata } from "@/components/freight/page";
+import { freightMetadata } from "@/components/freight/page";
 
 export const generateMetadata = () => freightMetadata("warehouse");
 
-export default function Page() {
-  return <FreightPage slug="warehouse" />;
-}
+export { default } from "@/components/freight/warehouse";

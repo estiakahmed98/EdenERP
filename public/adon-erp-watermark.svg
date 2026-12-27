@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180">
+  <linearGradient id="brand">
+    <stop stop-color="#0053ad"/>
+    <stop offset=".47" stop-color="#0084ea"/>
+    <stop offset=".68" stop-color="#009e79"/>
+    <stop offset="1" stop-color="#19a511"/>
+  </linearGradient>
+  <text x="600" y="196" text-anchor="middle" textLength="1180" lengthAdjust="spacingAndGlyphs"
+        font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="218"
+        fill="url(#brand)">ADON ERP</text>
+</svg>

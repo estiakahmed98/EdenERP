@@ -813,6 +813,14 @@
           "reset": "リセット"
         },
         "freightForwarding": {
+          "periods": ["2026年5月","2026年6月"],
+          "vendor": "仕入先",
+          "vendorDetail": "運送会社や港とともにサービス提供者を案件に紐付けます。",
+          "revenue": "売上",
+          "period": "期間",
+          "week": "週",
+          "preview": "レポートを表示",
+          "scan": "バーコードをスキャン",
           "title": "フォワーディング",
           "links": {
             "freight-jobs": "輸送案件",
