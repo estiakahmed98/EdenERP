@@ -750,6 +750,73 @@
             "college-settings": "Fakülte Ayarları"
           }
         },
+        "freightForwarding": {
+          "title": "Taşıma Organizasyonu",
+          "links": {
+            "freight-jobs": "Taşıma İşleri",
+            "masters": "Ana Veriler",
+            "freight-reports": "Taşıma Raporları",
+            "airline-agency": "Havayolu Acenteliği",
+            "warehouse": "Depo",
+            "trucking": "Kara Taşımacılığı",
+            "removals": "Ev ve Ofis Taşıma",
+            "freight-setup": "Taşıma Ayarları"
+          },
+          "headlines": {
+            "freight-jobs": "Her sevkiyatı izleyin,<em>rezervasyondan teslimata.</em>",
+            "masters": "Tüm taşıma bilgileri<em>tek bir dizinde.</em>",
+            "freight-reports": "Her işin kârını<em>ayrı ayrı görün.</em>",
+            "airline-agency": "Uçuş tarifesinden<em>hava konşimentosuna.</em>",
+            "warehouse": "Yükünüzün depodaki yerini<em>kolayca bulun.</em>",
+            "trucking": "Her yük için<em>doğru aracı seçin.</em>",
+            "removals": "Paketlemeden önce<em>taşınmayı planlayın.</em>",
+            "freight-setup": "Taşıma kurallarını<em>önceden belirleyin.</em>"
+          },
+          "checklist": "Demo kontrol listesi",
+          "reset": "Sıfırla",
+          "steps": {
+            "freight-jobs": [
+              "Rezervasyon",
+              "Taşıma belgeleri",
+              "Teslimat belgesi"
+            ],
+            "masters": [
+              "Müşteriler",
+              "Taşıyıcılar",
+              "Limanlar"
+            ],
+            "freight-reports": [
+              "Sevkiyat hacmi",
+              "Taşıma maliyetleri",
+              "İş bazında kârlılık"
+            ],
+            "airline-agency": [
+              "Uçuş tarifesi",
+              "Kargo kapasitesi",
+              "Hava konşimentosu"
+            ],
+            "warehouse": [
+              "Mal kabul",
+              "Depo konumu",
+              "Sevkiyat"
+            ],
+            "trucking": [
+              "Araç",
+              "Sürücü",
+              "Yük alım rotası"
+            ],
+            "removals": [
+              "Yerinde keşif",
+              "Çeki listesi",
+              "Taşınma tarihi"
+            ],
+            "freight-setup": [
+              "İş numaralandırma",
+              "Varsayılan para birimi",
+              "Ücret kodları"
+            ]
+          }
+        },
         "pharma": {
           "title": "İlaç Yönetimi",
           "links": {

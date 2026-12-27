@@ -749,6 +749,73 @@
             "college-settings": "Cài đặt trường"
           }
         },
+        "freightForwarding": {
+          "title": "Giao nhận vận tải",
+          "links": {
+            "freight-jobs": "Lô hàng",
+            "masters": "Danh mục dùng chung",
+            "freight-reports": "Báo cáo vận tải",
+            "airline-agency": "Đại lý hàng không",
+            "warehouse": "Kho hàng",
+            "trucking": "Vận tải đường bộ",
+            "removals": "Chuyển nhà và văn phòng",
+            "freight-setup": "Thiết lập vận tải"
+          },
+          "headlines": {
+            "freight-jobs": "Theo dõi từng lô hàng<em>từ đặt chỗ đến giao nhận.</em>",
+            "masters": "Dữ liệu vận tải<em>tập trung tại một nơi.</em>",
+            "freight-reports": "Xem lợi nhuận<em>của từng lô hàng.</em>",
+            "airline-agency": "Từ lịch bay<em>đến vận đơn hàng không.</em>",
+            "warehouse": "Xác định vị trí hàng<em>trong kho.</em>",
+            "trucking": "Chọn đúng xe<em>cho từng chuyến lấy hàng.</em>",
+            "removals": "Lên kế hoạch chuyển nhà<em>trước khi đóng gói.</em>",
+            "freight-setup": "Thiết lập quy tắc<em>cho từng lô hàng.</em>"
+          },
+          "checklist": "Danh sách kiểm tra mẫu",
+          "reset": "Đặt lại",
+          "steps": {
+            "freight-jobs": [
+              "Đặt chỗ",
+              "Chứng từ vận chuyển",
+              "Bằng chứng giao hàng"
+            ],
+            "masters": [
+              "Khách hàng",
+              "Đơn vị vận chuyển",
+              "Cảng"
+            ],
+            "freight-reports": [
+              "Khối lượng hàng",
+              "Chi phí vận chuyển",
+              "Lợi nhuận theo lô hàng"
+            ],
+            "airline-agency": [
+              "Lịch bay",
+              "Tải trọng hàng hóa",
+              "Vận đơn hàng không"
+            ],
+            "warehouse": [
+              "Nhập kho",
+              "Vị trí lưu kho",
+              "Xuất kho"
+            ],
+            "trucking": [
+              "Xe",
+              "Tài xế",
+              "Tuyến lấy hàng"
+            ],
+            "removals": [
+              "Khảo sát địa điểm",
+              "Phiếu đóng gói",
+              "Ngày chuyển"
+            ],
+            "freight-setup": [
+              "Đánh số lô hàng",
+              "Tiền tệ mặc định",
+              "Mã phí"
+            ]
+          }
+        },
         "pharma": {
           "title": "Quản lý dược phẩm",
           "links": {

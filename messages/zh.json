@@ -750,6 +750,73 @@
             "college-settings": "学院设置"
           }
         },
+        "freightForwarding": {
+          "title": "货运代理",
+          "links": {
+            "freight-jobs": "货运业务",
+            "masters": "基础资料",
+            "freight-reports": "货运报表",
+            "airline-agency": "航空代理",
+            "warehouse": "仓库",
+            "trucking": "公路运输",
+            "removals": "搬迁服务",
+            "freight-setup": "货运设置"
+          },
+          "headlines": {
+            "freight-jobs": "从订舱到交付，<em>掌握每票货物的进度。</em>",
+            "masters": "货运基础资料，<em>集中管理。</em>",
+            "freight-reports": "每票货物的利润，<em>一目了然。</em>",
+            "airline-agency": "从航班时刻<em>到航空运单。</em>",
+            "warehouse": "仓库里的货物，<em>定位更轻松。</em>",
+            "trucking": "为每次提货<em>安排合适的车辆。</em>",
+            "removals": "打包之前，<em>先规划搬迁。</em>",
+            "freight-setup": "统一设置<em>货运业务规则。</em>"
+          },
+          "checklist": "演示清单",
+          "reset": "重置",
+          "steps": {
+            "freight-jobs": [
+              "订舱",
+              "运输单据",
+              "签收凭证"
+            ],
+            "masters": [
+              "客户",
+              "承运人",
+              "港口"
+            ],
+            "freight-reports": [
+              "货运量",
+              "运输成本",
+              "单票利润"
+            ],
+            "airline-agency": [
+              "航班时刻",
+              "舱位",
+              "航空运单"
+            ],
+            "warehouse": [
+              "收货",
+              "库位",
+              "发货"
+            ],
+            "trucking": [
+              "车辆",
+              "司机",
+              "提货路线"
+            ],
+            "removals": [
+              "现场勘察",
+              "装箱单",
+              "搬迁日期"
+            ],
+            "freight-setup": [
+              "业务编号",
+              "默认货币",
+              "费用代码"
+            ]
+          }
+        },
         "pharma": {
           "title": "制药管理",
           "links": {

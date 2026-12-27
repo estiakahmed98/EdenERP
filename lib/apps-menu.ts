@@ -1,3 +1,4 @@
+import { freightPages, freightHref } from "../components/freight/registry";
 import { hospitalPages } from "../components/hospital/registry";
 import { collegePages } from "../components/medical-college/registry";
 import { pharmaPages } from "../components/pharma/registry";
@@ -1183,6 +1184,15 @@ export const appsMegaMenu: MegaMenuColumn[] = [
     links: pharmaPages.map((page) => ({
       labelKey: `modules.pharma.links.${page.slug}`,
       href: `/apps/pharma/${page.slug}`,
+    })),
+  },
+  {
+    titleKey: "modules.freightForwarding.title",
+    accentClass: "text-blue-600",
+    underlineClass: "bg-blue-200",
+    links: freightPages.map((slug) => ({
+      labelKey: `modules.freightForwarding.links.${slug}`,
+      href: freightHref(slug),
     })),
   },
   {

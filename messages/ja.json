@@ -749,6 +749,73 @@
             "college-settings": "大学設定"
           }
         },
+        "freightForwarding": {
+          "title": "フォワーディング",
+          "links": {
+            "freight-jobs": "輸送案件",
+            "masters": "マスタ管理",
+            "freight-reports": "輸送レポート",
+            "airline-agency": "航空代理店業務",
+            "warehouse": "倉庫",
+            "trucking": "トラック輸送",
+            "removals": "引越し・移転",
+            "freight-setup": "輸送設定"
+          },
+          "headlines": {
+            "freight-jobs": "予約から配達まで、<em>輸送状況を把握。</em>",
+            "masters": "輸送に必要な情報を<em>一か所に。</em>",
+            "freight-reports": "案件ごとの利益を<em>ひと目で確認。</em>",
+            "airline-agency": "運航予定から<em>航空運送状まで。</em>",
+            "warehouse": "倉庫内の保管場所を<em>すぐに確認。</em>",
+            "trucking": "集荷に合わせて<em>車両を手配。</em>",
+            "removals": "梱包を始める前に<em>移転計画を。</em>",
+            "freight-setup": "輸送業務のルールを<em>まとめて設定。</em>"
+          },
+          "checklist": "デモ用チェックリスト",
+          "reset": "リセット",
+          "steps": {
+            "freight-jobs": [
+              "ブッキング",
+              "輸送書類",
+              "配達完了証明"
+            ],
+            "masters": [
+              "顧客",
+              "運送会社",
+              "港湾"
+            ],
+            "freight-reports": [
+              "取扱貨物量",
+              "輸送費",
+              "案件別採算"
+            ],
+            "airline-agency": [
+              "フライトスケジュール",
+              "貨物搭載枠",
+              "航空運送状"
+            ],
+            "warehouse": [
+              "入庫",
+              "保管場所",
+              "出庫"
+            ],
+            "trucking": [
+              "車両",
+              "ドライバー",
+              "集荷ルート"
+            ],
+            "removals": [
+              "現地調査",
+              "梱包明細書",
+              "移転日"
+            ],
+            "freight-setup": [
+              "案件番号の採番",
+              "既定通貨",
+              "料金コード"
+            ]
+          }
+        },
         "pharma": {
           "title": "医薬品管理",
           "links": {

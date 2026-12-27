@@ -749,6 +749,73 @@
             "college-settings": "College Settings"
           }
         },
+        "freightForwarding": {
+          "title": "Freight Forwarding",
+          "links": {
+            "freight-jobs": "Freight Jobs",
+            "masters": "Masters",
+            "freight-reports": "Freight Reports",
+            "airline-agency": "Airline Agency",
+            "warehouse": "Warehouse",
+            "trucking": "Trucking",
+            "removals": "Removals",
+            "freight-setup": "Freight Setup"
+          },
+          "headlines": {
+            "freight-jobs": "Every shipment,<em>from booking to delivery.</em>",
+            "masters": "One directory for<em>every shipment.</em>",
+            "freight-reports": "See what each job<em>really earns.</em>",
+            "airline-agency": "From flight schedules<em>to air waybills.</em>",
+            "warehouse": "Know where your<em>cargo belongs.</em>",
+            "trucking": "The right truck<em>for every pickup.</em>",
+            "removals": "Plan the move<em>before packing starts.</em>",
+            "freight-setup": "Set the rules<em>for every freight job.</em>"
+          },
+          "checklist": "Demo checklist",
+          "reset": "Reset",
+          "steps": {
+            "freight-jobs": [
+              "Booking",
+              "Shipping documents",
+              "Proof of delivery"
+            ],
+            "masters": [
+              "Customers",
+              "Carriers",
+              "Ports"
+            ],
+            "freight-reports": [
+              "Shipment volume",
+              "Freight costs",
+              "Job profitability"
+            ],
+            "airline-agency": [
+              "Flight schedule",
+              "Cargo capacity",
+              "Air waybill"
+            ],
+            "warehouse": [
+              "Goods receipt",
+              "Storage location",
+              "Dispatch"
+            ],
+            "trucking": [
+              "Vehicle",
+              "Driver",
+              "Pickup route"
+            ],
+            "removals": [
+              "Site survey",
+              "Packing list",
+              "Move date"
+            ],
+            "freight-setup": [
+              "Job numbering",
+              "Default currency",
+              "Charge codes"
+            ]
+          }
+        },
         "pharma": {
           "title": "Pharma",
           "links": {
