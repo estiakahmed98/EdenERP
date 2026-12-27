@@ -976,6 +976,12 @@
           "reset": "Sıfırla"
         },
         "freightForwarding": {
+          "search": "Kayıt ara",
+          "byJob": "İş bazında kayıtlar",
+          "compare": "Aylık karşılaştırma",
+          "weekly": "Haftalık döküm",
+          "margin": "Kâr marjı",
+          "empty": "Eşleşen kayıt yok",
           "periods": ["Mayıs 2026","Haziran 2026"],
           "vendor": "Tedarikçi",
           "vendorDetail": "Hizmet sağlayıcıyı taşıyıcı ve limanla birlikte işe bağlayın.",

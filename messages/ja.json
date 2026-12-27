@@ -975,6 +975,12 @@
           "reset": "リセット"
         },
         "freightForwarding": {
+          "search": "レコード検索",
+          "byJob": "案件別の登録情報",
+          "compare": "月別比較",
+          "weekly": "週別内訳",
+          "margin": "利益率",
+          "empty": "該当するデータがありません",
           "periods": ["2026年5月","2026年6月"],
           "vendor": "仕入先",
           "vendorDetail": "運送会社や港とともにサービス提供者を案件に紐付けます。",

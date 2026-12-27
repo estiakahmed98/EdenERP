@@ -975,6 +975,12 @@
           "reset": "Đặt lại"
         },
         "freightForwarding": {
+          "search": "Tìm hồ sơ",
+          "byJob": "Hồ sơ theo lô hàng",
+          "compare": "So sánh theo tháng",
+          "weekly": "Chi tiết từng tuần",
+          "margin": "Tỷ suất lợi nhuận",
+          "empty": "Không có kết quả",
           "periods": ["Tháng 5 2026","Tháng 6 2026"],
           "vendor": "Nhà cung cấp",
           "vendorDetail": "Liên kết nhà cung cấp dịch vụ với lô hàng cùng hãng vận chuyển và cảng.",

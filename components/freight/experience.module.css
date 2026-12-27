@@ -48,26 +48,26 @@
 .destination p {margin-inline:auto}
 
 /* Master records */
-.directory {background:#f5f2fc; color:#221d42; display:grid; grid-template-columns:1fr 1.2fr; padding:var(--space); gap:40px; margin-top:0; border-radius:8px}
-.directory em {display:block; font:italic 1.06em/1.1 Georgia,serif; color:#6c41be}
+.directory {background:var(--tint); color:var(--foreground); display:grid; grid-template-columns:1fr 1.2fr; padding:var(--space); gap:40px; margin-top:0; border-radius:8px}
+.directory em {display:block;  color:var(--ink)}
 .directory h1 {margin-top:24px}
 .directory h2 {font-size:1.7rem; margin-bottom:24px}
-.directory article button {display:flex; justify-content:space-between; width:100%; padding:16px 0; border-top:1px solid #ccc6df; font-weight:600; font-size:1.15rem}
-.directory article button[aria-expanded=true] {color:#6940bc}
+.directory article button {display:flex; justify-content:space-between; width:100%; padding:16px 0; border-top:1px solid var(--border); font-weight:600; font-size:1.15rem}
+.directory article button[aria-expanded=true] {color:var(--ink)}
 .graph {position:relative; aspect-ratio:1; grid-area:1/2/3/3; align-self:center; direction:ltr}
-.graph>svg {position:absolute; width:100%; color:#745bb5}
+.graph>svg {position:absolute; width:100%; color:var(--ink)}
 .graph path {stroke-dasharray:6 5; animation:sync 2s linear 2}
-.graph path[stroke="#754be3"] {animation:sync 1s linear 3}
-.graph button,.graph div {position:absolute; display:grid; justify-items:center; gap:7px; padding:14px 8px; border-radius:16px; background:white; box-shadow:0 10px 30px #38207915; font-weight:500; font-size:.9rem}
+.graph path[opacity="1"] {animation:sync 1s linear 3}
+.graph button,.graph div {position:absolute; display:grid; justify-items:center; gap:7px; padding:14px 8px; border-radius:16px; background:var(--card); box-shadow:0 10px 30px #38207915; font-weight:500; font-size:.9rem}
 .graph button {translate:-50% -50%; left:50%; top:12%; max-width:29%; width:fit-content; grid-template-columns:minmax(0,1fr)}
 .graph button:nth-of-type(2) {left:86%;top:50%}
 .graph button:nth-of-type(3) {top:88%}
 .graph button:nth-of-type(4) {left:14%;top:50%}
-.graph button[aria-pressed=true] {background:#5c37ad;color:white}
-.graph div {width:35%;left:50%;top:50%;translate:-50% -50%; text-align:center; box-shadow:0 6px #cac1f0,0 12px #ded7fa; animation:paper .45s}
+.graph button[aria-pressed=true] {background:var(--solid);color:white}
+.graph div {width:35%;left:50%;top:50%;translate:-50% -50%; text-align:center; box-shadow:0 6px var(--border),0 12px var(--border); animation:paper .45s}
 .graph small {position:absolute; top:104%; width:100%; text-align:center; font-size:.72rem}
 .editorial,.release,.terminal footer {display:flex; gap:32px; align-items:center; justify-content:space-between}
-.editorial {border-inline-start:5px solid #916bee; padding-inline-start:var(--space)}
+.editorial {border-inline-start:5px solid var(--primary); padding-inline-start:var(--space)}
 
 /* Ledger */
 .analytics {display:grid; grid-template-columns:1.5fr 1fr; gap:var(--space); margin-top:24px}
@@ -75,17 +75,17 @@
 .analytics h1 {font-size:clamp(42px,6.5vw,110px); margin-top:16px}
 .analytics em {color:var(--primary)}
 .analytics aside article {padding-top:22px; border-top:1px solid var(--border); margin-top:26px}
-.finance {background:#cefae6; color:#063b38; padding:clamp(18px,3vw,48px); align-self:start; position:sticky; top:110px; border-radius:5px}
+.finance {background:var(--tint); color:var(--foreground); padding:clamp(18px,3vw,48px); align-self:start; position:sticky; top:110px; border-radius:5px}
 .finance>div:first-child,.metrics,.sheet div {display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px}
-.finance select {padding:8px; border:1px solid #589a89; border-radius:6px; background:#cefae6}
+.finance select {padding:8px; border:1px solid var(--border); border-radius:6px; background:var(--card);color:var(--foreground)}
 .finance output {display:block; font-size:clamp(34px,5vw,84px); letter-spacing:-.05em; font-weight:600; font-variant-numeric:tabular-nums; animation:roll .45s}
-.plot {height:260px; display:flex; justify-content:space-evenly; background:repeating-linear-gradient(#12624f22 0 1px,transparent 1px 50px); margin-block:24px}
+.plot {height:260px; display:flex; justify-content:space-evenly; background:repeating-linear-gradient(var(--border) 0 1px,transparent 1px 50px); margin-block:24px}
 .plot button {width:19%; display:flex; flex-direction:column; justify-content:end; gap:10px; font-size:.8rem}
-.plot span {background:#10806a; width:100%; border-radius:6px 6px 0 0; transform-origin:bottom; animation:grow .65s both}
-.plot button:is(:hover,[aria-pressed=true]) span {background:#072e36}
+.plot span {background:var(--primary); width:100%; border-radius:6px 6px 0 0; transform-origin:bottom; animation:grow .65s both}
+.plot button:is(:hover,[aria-pressed=true]) span {background:var(--ink)}
 .metrics {justify-content:start; font-size:.9rem}
 .metrics button {padding:7px 10px; border-radius:6px}
-.metrics button[aria-pressed=true] {background:#073e34; color:white}
+.metrics button[aria-pressed=true] {background:var(--solid); color:white}
 .generate {display:flex; gap:12px; width:100%; padding:22px; background:var(--muted); font-weight:600}
 .sheet div {padding:20px; border-bottom:1px solid var(--border); animation:roll .5s both}
 .sheet div:nth-child(even) {animation-delay:.15s}
@@ -217,3 +217,67 @@
   .page *, .page *::before {animation:none!important; transition:none!important; scroll-behavior:auto!important}
 }
 
+
+/* Freight directory and reports */
+.workspace {
+  --tint:color-mix(in srgb,var(--primary) 7%,var(--card));
+  --ink:color-mix(in srgb,var(--primary) 45%,var(--foreground));
+  --solid:color-mix(in srgb,var(--primary) 72%, #021f43);
+  --wash:var(--tint);
+  --line:1px solid var(--border);
+}
+.workspace :is(.directory,.analytics) {
+  background:radial-gradient(ellipse at 85% 10%,var(--tint),var(--card) 80%);
+  border:var(--line);
+  border-radius:26px;
+  padding:clamp(18px,4vw,58px);
+  margin-top:0;
+  gap:clamp(24px,3vw,44px);
+}
+.workspace h1 {font-size:clamp(34px,4.4vw,66px)}
+.workspace em,.workspace small,.workspace .next {color:var(--ink)}
+.workspace small {font-family:inherit;letter-spacing:normal;margin-bottom:10px}
+.workspace h3 {line-height:1.45;font-size:1.16rem}
+.workspace .graph {margin-bottom:46px;background:radial-gradient(var(--border) 1px,transparent 1px) 0 0/16px 16px}
+.workspace .graph button,.workspace .graph div,.workspace .finance,.workspace .generate {border:var(--line);border-radius:16px}
+.workspace .finance {background:var(--tint);padding:clamp(14px,2vw,30px)}
+.workspace .plot span {background:linear-gradient(var(--primary),var(--solid));border-radius:12px 12px 0 0}
+.workspace .metrics {margin-block:20px 4px}
+.workspace .metrics button {border:var(--line);border-radius:24px;padding:8px 16px}
+.panel + .panel {margin-top:var(--space)}
+.panel h2 {margin-bottom:26px}
+.search,.records button,.weeks dl div {display:flex;align-items:center;gap:14px}
+.search {background:var(--card);padding:16px;border:var(--line);border-radius:14px;color:var(--ink)}
+.search input {width:100%;min-width:0}
+.records {display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
+.records button {padding:14px;text-align:start;border:var(--line);border-radius:12px;background:var(--card);font-size:.86rem}
+.records button:is([aria-pressed=true],:hover) {background:var(--tint);border-color:var(--primary)}
+.records svg,.cards svg,.weeks strong {color:var(--ink);flex:none}
+.records b,.bar b {display:block;font-weight:600}
+.records button>b {margin-inline-start:auto;white-space:nowrap;color:var(--ink)}
+.cards,.weeks {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:24px}
+.cards>div,.weeks article {border:var(--line);border-radius:18px;background:var(--card);padding:clamp(16px,1.65vw,26px)}
+.cards dt,.bar,.weeks dl {color:var(--muted-foreground);margin-top:20px;font-size:.9rem}
+.cards dd,.bar b {font-size:1.18rem;color:var(--foreground);font-weight:600;margin-top:6px}
+.bar span {height:9px;border-radius:10px;display:block;background:var(--primary);margin-top:8px;transform-origin:left}
+.bar:first-of-type span {opacity:.5}
+.weeks dl div {justify-content:space-between;flex-wrap:wrap;gap:4px;padding:10px 0;border-top:var(--line)}
+.weeks dd {color:var(--foreground);font-weight:500}
+.weeks strong {display:block;background:var(--tint);border-radius:10px;padding:10px;margin-top:14px}
+@media(prefers-reduced-motion:no-preference){
+  .bar span {animation:fillBar .65s ease-out}
+  .weeks article,.cards>div {animation:roll .4s ease-out}
+  @keyframes fillBar {from{transform:scaleX(0)}}
+}
+@media(max-width:1100px){
+  .cards,.weeks,.records {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:640px){
+  .records,.weeks,.cards {grid-template-columns:1fr}
+  .workspace .graph {margin-bottom:34px}
+  .workspace .metrics {gap:6px}
+  .workspace .metrics button {padding:7px 10px;font-size:.8rem}
+  .workspace .plot button {font-size:.72rem;width:22%}
+}
+.workspace .plot button:is(:hover,[aria-pressed=true]) span {background:var(--ink)}
+.workspace .graph button {width:28%}

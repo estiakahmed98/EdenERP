@@ -975,6 +975,12 @@
           "reset": "Reset"
         },
         "freightForwarding": {
+          "search": "Search records",
+          "byJob": "Records by job",
+          "compare": "Monthly comparison",
+          "weekly": "Weekly breakdown",
+          "margin": "Margin",
+          "empty": "No matching records",
           "periods": ["May 2026","June 2026"],
           "vendor": "Vendor",
           "vendorDetail": "Connect the service provider to the job alongside its carrier and port.",

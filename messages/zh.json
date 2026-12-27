@@ -976,6 +976,12 @@
           "reset": "重置"
         },
         "freightForwarding": {
+          "search": "搜索记录",
+          "byJob": "各票货运资料",
+          "compare": "月度对比",
+          "weekly": "每周明细",
+          "margin": "利润率",
+          "empty": "没有匹配的记录",
           "periods": ["2026年5月","2026年6月"],
           "vendor": "供应商",
           "vendorDetail": "将服务商与承运人和港口一起关联到业务。",
