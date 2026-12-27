@@ -51,6 +51,11 @@
 .focusIndex svg{color:var(--story-accent)}
 .focusIndex h3{margin:0}.focusIndex span{color:var(--muted-foreground);font-size:.875rem}
 .page a:focus-visible{outline:3px solid var(--story-accent);outline-offset:5px}
+.page[data-hero=veterinary]{--story-accent:#239d79;--story-wash:color-mix(in srgb,#239d79 7%,var(--background))}
+.page[data-hero=veterinary] .heroGrid{grid-template-columns:1.1fr 1fr;gap:48px}
+.page[data-hero=veterinary] .hero h1{max-width:13ch}
+.page[data-focus=animalcare] .focusCards article{border-radius:24px;border-top:3px solid var(--story-accent)}
+.page[data-focus=animalcare] .focusCards article:nth-child(2){background:var(--story-wash)}
 .specTable a{color:var(--story-accent);text-decoration:underline;text-underline-offset:4px}
 .page[data-hero=engineering],.page[data-hero=safety]{--story-wash:color-mix(in srgb,var(--primary) 6%,var(--background))}
 .eyebrow,.visualTop{color:color-mix(in srgb,var(--story-accent) 65%,var(--foreground))}

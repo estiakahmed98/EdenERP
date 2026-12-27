@@ -8,7 +8,7 @@ const base = process.env.INDUSTRY_BASE_URL ?? "http://localhost:3000";
 const locales = process.env.INDUSTRY_LOCALES?.split(",") ?? ["en", "bn", "ar", "zh", "tr", "ja", "ne", "vi"];
 const routes = [
   "pharma", "pharma/core-medicine-systems",
-  ...["allopathic-pharmaceuticals", "homeopathic-medicine", "ayurvedic-medicine", "unani-medicine"].map(s => `pharma/${s}`),
+  ...["allopathic-pharmaceuticals", "homeopathic-medicine", "ayurvedic-medicine", "unani-medicine", "veterinary-animal-pharma"].map(s => `pharma/${s}`),
   "freight-forwarding",
   ...["rmg-textiles", "agro-frozen-food", "pharmaceuticals-healthcare", "leather-footwear", "infrastructure-heavy-machinery", "electronics-auto-fmcg", "ecommerce-cross-border", "chemicals-dangerous-goods"].map(s => `freight-forwarding/${s}`),
 ];
@@ -46,9 +46,9 @@ try {
         await page.screenshot({ path: join(evidence, locale + "-" + route.replaceAll("/", "-") + suffix + "-mobile.png"), fullPage: true });
       }
     }
-    console.log(`${locale}: all 15 designs, 3+ sections, translations, metadata and mobile passed`);
+    console.log(`${locale}: all ${routes.length} designs, 3+ sections, translations, metadata and mobile passed`);
   }
-  if (locales.includes("en")) assert.equal(new Set(signatures).size, 15, "Distinct page compositions");
+  if (locales.includes("en")) assert.equal(new Set(signatures).size, routes.length, "Distinct page compositions");
   await page.setViewport({ width: 1440, height: 1000 });
   await page.goto(base + "/en/industries/pharma", { waitUntil: "networkidle2" });
   await page.evaluate(() => [...document.querySelectorAll("header button")].find(button => button.textContent.trim() === "Industries").click());

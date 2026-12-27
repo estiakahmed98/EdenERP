@@ -1,0 +1,59 @@
+.page {
+  --logistics-accent: color-mix(in srgb, var(--primary) 65%, var(--foreground));
+  background: var(--background);
+  color: var(--foreground);
+}
+.wrap { width: min(1200px, calc(100% - 48px)); margin-inline: auto; }
+.hero {
+  background: radial-gradient(ellipse at 80% 100%, #164055, transparent 70%), #0b1727;
+  color: #eef6ff;
+  padding-block: 24px 68px;
+}
+.breadcrumb { display: flex; flex-wrap: wrap; gap: 12px; color: #afc4d9; font-size: .875rem; }
+.breadcrumb a:hover, .actions > a:hover { text-decoration: underline; }
+.heroGrid { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(28px, 5vw, 72px); margin-top: 48px; }
+.heroGrid > * { min-width: 0; }
+.kicker { display: flex; gap: 10px; align-items: center; color: #8ad9e1; font-size: .9rem; font-weight: 600; }
+.hero h1 { font-size: clamp(2.4rem, 5.3vw, 4.75rem); line-height: 1.12; margin-block: 18px; overflow-wrap: anywhere; }
+.lead { max-width: 57ch; color: #c4d6e8; line-height: 1.8; font-size: 1.05rem; }
+.actions { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin-top: 26px; }
+.actions > a { border: 1px solid #537088; border-radius: 10px; padding: 10px 15px; font-weight: 550; }
+.dispatch { position: relative; isolation: isolate; min-height: 350px; display: grid; align-items: end; overflow: hidden; border: 1px solid #4f7389; border-radius: 22px; }
+.dispatch img { z-index: -2; object-fit: cover; object-position: 38% center; }
+.dispatch::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(transparent 37%, #0b1727 100%); }
+.dispatchSteps { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; list-style: none; margin: 14px; padding: 0; }
+.dispatchSteps li { display: flex; align-items: center; gap: 9px; min-width: 0; padding: 12px; border: 1px solid #4b687d; background: #0d1b2cf0; border-radius: 9px; font-size: .875rem; }
+.dispatchSteps svg { flex-shrink: 0; color: #8ad9e1; }
+.section { padding-block: clamp(38px, 6vw, 75px); scroll-margin-top: 95px; }
+.section h2 { font-size: clamp(1.7rem, 3vw, 2.6rem); line-height: 1.2; margin: 0 0 25px; }
+.section h3 { font-size: 1.12rem; line-height: 1.45; margin-block: 12px 7px; }
+.section p, .workspace small { color: var(--muted-foreground); line-height: 1.7; margin: 0; font-size: .95rem; }
+.stages, .sectors, .workspace ul { list-style: none; padding: 0; margin: 0; }
+.stages, .sectors { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 14px; }
+.stages li, .workspace, .sectors a { background: var(--card); border: 1px solid var(--border); border-radius: 15px; padding: 22px; }
+.stages li { border-block-start: 3px solid var(--logistics-accent); }
+.stages svg, .workspace svg, .sectors svg { color: var(--logistics-accent); }
+.finance { background: color-mix(in srgb, var(--primary) 6%, var(--background)); border-block: 1px solid var(--border); }
+.workspaces { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; }
+.workspace h3 { margin: 0 0 12px; }
+.workspace a { display: grid; grid-template-columns: auto minmax(0,1fr) auto; gap: 12px; align-items: start; padding-block: 15px; border-block-start: 1px solid var(--border); }
+.workspace small { display: block; margin-top: 4px; }
+.sectors a { display: block; height: 100%; }
+.sectors a:hover { border-color: var(--logistics-accent); }
+.workspace a:hover strong { text-decoration: underline; }
+.closing { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; margin-top: 34px; padding: 26px; border-radius: 16px; background: var(--card); border: 1px solid var(--border); }
+.closing h2 { margin: 0; font-size: clamp(1.35rem, 3vw, 2rem); }
+@media (max-width: 950px) {
+  .stages, .sectors { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 800px) {
+  .heroGrid, .workspaces { grid-template-columns: minmax(0,1fr); }
+  .hero { padding-block-end: 38px; }
+  .heroGrid { margin-top: 28px; }
+  .dispatch { min-height: 280px; }
+}
+@media (max-width: 480px) {
+  .wrap { width: calc(100% - 32px); }
+  .stages, .sectors { grid-template-columns: minmax(0,1fr); }
+  .dispatchSteps li { padding: 8px; }
+}

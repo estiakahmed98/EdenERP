@@ -7,7 +7,7 @@ import LanguageSwitcher from "@/components/language-switcher";
 import ThemeSwitcher from "@/components/theme-switcher";
 import { Link, usePathname } from "@/i18n/navigation";
 import { appsMegaMenu, type MegaMenuColumn } from "@/lib/apps-menu";
-import { industriesMegaMenu } from "@/lib/industries-menu";
+import { industriesHeaderMenu, industriesMegaMenu } from "@/lib/industries-menu";
 import Image from "next/image";
 import { useSession } from "next-auth/react";
 
@@ -140,7 +140,7 @@ const navItems: NavItem[] = [
     labelKey: "nav.industries",
     href: "/industries",
     id: "industries",
-    megaMenu: industriesMegaMenu,
+    megaMenu: industriesHeaderMenu,
   },
   {
     labelKey: "nav.community",
@@ -540,7 +540,7 @@ export default function Header({
               {mobileOpenMenu === "industries" && (
                 <div className="mt-3 rounded-2xl border border-border bg-card p-4">
                   <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-                    {industriesMegaMenu.map((column) => (
+                    {industriesHeaderMenu.map((column) => (
                       <div
                         key={column.titleKey}
                         className={columnClass(column)}
