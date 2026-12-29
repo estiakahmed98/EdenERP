@@ -127,6 +127,10 @@ export const industriesMegaMenu: MegaMenuColumn[] = [
         labelKey: "modules.industries.links.agroRice",
         href: "/industries/agro-rice",
       },
+      {
+        labelKey: "modules.industries.links.feedMill",
+        href: "/industries/feed-mill",
+      },
     ],
   },
   {

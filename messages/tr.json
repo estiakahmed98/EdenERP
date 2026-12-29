@@ -359,6 +359,7 @@
             "ngo": "Sivil Toplum Kuruluşları",
             "realEstate": "Gayrimenkul",
             "agroRice": "Tarım (Pirinç)",
+            "feedMill": "Yem Fabrikası",
             "tv": "TV Kanalı",
             "steel": "Çelik"
           }
@@ -54965,6 +54966,7 @@
           "noItComparesTwoExampleOrder": "Hayır. İki örnek sipariş ağırlığını hesaplanan net ağırlıkla karşılaştırır. Ebat, kalite, fiziki kesim fizibilitesi veya stok durumunu kontrol etmez, rezervasyon oluşturmaz.",
           "canWeUseOurCoilAnd": "Bobin ve üretim sürecimizi demoda kullanabilir miyiz?",
           "agroRice": "Tarım - Pirinç",
+          "feedMill": "Yem Fabrikası",
           "adonErpAgroRiceMilling": "Adon ERP / AGRO ve RICE MILLING",
           "fromIncomingPaddy": "Gelen çeltikten",
           "toAClearerMillPicture": "daha net bir değirmen resmine.",

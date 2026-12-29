@@ -1,8 +1,9 @@
 "use client";
 import { useState } from "react";
 import { ArrowRight, RotateCcw } from "lucide-react";
-import { riceMassBalance, steelWeight } from "./calculations";
+import { feedBalance, riceMassBalance, steelWeight } from "./calculations";
 import {
+  feedExample,
   kg,
   pages,
   riceExample,
@@ -14,10 +15,12 @@ import { useTranslations } from "next-intl";
 function WeightInput({
   label,
   value,
+  whole = false,
   onChange,
 }: {
   label: string;
   value: string;
+  whole?: boolean;
   onChange: (value: string) => void;
 }) {
   return (
@@ -28,7 +31,7 @@ function WeightInput({
         inputMode="decimal"
         min="0"
         max="100000000"
-        step="0.001"
+        step={whole ? 1 : 0.001}
         value={value}
         onChange={(e) => onChange(e.target.value)}
       />
@@ -206,6 +209,72 @@ function SteelWorkspace() {
     </>
   );
 }
+function FeedWorkspace() {
+  const t = useTranslations("pages.industriesApp");
+  const initial = {
+    input: String(feedExample.input),
+    large: String(feedExample.large),
+    small: String(feedExample.small),
+    bulk: String(feedExample.bulk),
+  };
+  const [values, setValues] = useState(initial);
+  let result: ReturnType<typeof feedBalance> | undefined;
+  let error = "";
+  try {
+    result = feedBalance(numeric(values.input), numeric(values.large), numeric(values.small), numeric(values.bulk));
+  } catch (e) {
+    error = e instanceof Error ? e.message : t("manufacturing.workspaces.useValidExampleWeights");
+  }
+  const excess = result && result.unassigned < 0;
+  return (
+    <>
+      <div className={css.toolbar}>
+        <Badge>{feedExample.reference}</Badge>
+        <button className={css.button} type="button" onClick={() => setValues(initial)}>
+          <RotateCcw size={14} />
+          {t("manufacturing.workspaces.resetExample")}
+        </button>
+      </div>
+      <div className={css.riceWorkspace}>
+        <div>
+          <div className={css.paddyInput}>
+            <WeightInput label={t("manufacturing.feed.input")} value={values.input}
+              onChange={(input) => setValues({ ...values, input })} />
+          </div>
+          <div className={css.outputFields}>
+            {(["large", "small", "bulk"] as const).map((key, i) => (
+              <div key={key}>
+                <span>0{i + 1}</span>
+                <WeightInput
+                  whole={key !== "bulk"}
+                  label={t(`manufacturing.feed.${key === "bulk" ? "bulkInput" : key}`)}
+                  value={values[key]}
+                  onChange={(value) => setValues({ ...values, [key]: value })}
+                />
+              </div>
+            ))}
+          </div>
+          <Note>{t("manufacturing.feed.note")}</Note>
+        </div>
+        <section className={css.massPanel} aria-label={t("manufacturing.workspaces.localMassBalance")}>
+          <span>{t("manufacturing.workspaces.inputRecordedOutputs")}</span>
+          <h3>{t("manufacturing.workspaces.keepTheArithmeticVisible")}</h3>
+          <dl className={css.metrics} aria-live="polite">
+            <Metric label={t("manufacturing.feed.bagged")} value={result ? kg(result.bagged) : "—"} />
+            <Metric label={t("manufacturing.workspaces.recordedOutputs")} value={result ? kg(result.recorded) : "—"} />
+            <Metric
+              label={excess ? t("manufacturing.workspaces.outputsAboveInput") : t("manufacturing.workspaces.unassignedInputWeight")}
+              value={result ? kg(Math.abs(result.unassigned)) : "—"}
+            />
+          </dl>
+          <p className={css.feedback} data-warning={!!error || !!excess} role="status">
+            {error || (excess ? t("manufacturing.feed.excess") : t("manufacturing.workspaces.unassignedWeightIsAnArithmeticGap"))}
+          </p>
+        </section>
+      </div>
+    </>
+  );
+}
 function RiceWorkspace() {
   const t = useTranslations("pages.industriesApp");
   const [input, setInput] = useState(String(riceExample.input));
@@ -341,7 +410,7 @@ export default function IndustryWorkspace({ slug }: { slug: IndustrySlug }) {
           <Badge>{t("manufacturing.workspaces.localExampleNotConnected")}</Badge>
         </div>
         <div className={css.workspace}>
-          {slug === "steel" ? <SteelWorkspace /> : <RiceWorkspace />}
+          {slug === "steel" ? <SteelWorkspace /> : slug === "feed-mill" ? <FeedWorkspace /> : <RiceWorkspace />}
         </div>
       </div>
     </section>

@@ -358,6 +358,7 @@
             "ngo": "NGO",
             "realEstate": "不動産",
             "agroRice": "農業（米）",
+            "feedMill": "飼料工場",
             "tv": "TV",
             "steel": "鉄鋼"
           }
@@ -58006,6 +58007,7 @@
           "noItComparesTwoExampleOrder": "いいえ。2つの注文重量の例と計算された正味重量を比較します。寸法、グレード、物理的な切断の可能性、在庫状況は確認されず、予約も作成されません。",
           "canWeUseOurCoilAnd": "デモで当社のコイルと製造プロセスを使用できますか?",
           "agroRice": "農業（米）",
+          "feedMill": "飼料工場",
           "adonErpAgroRiceMilling": "Adon ERP / 農業および精米",
           "fromIncomingPaddy": "入ってくる籾から",
           "toAClearerMillPicture": "工場の画像をより鮮明に。",

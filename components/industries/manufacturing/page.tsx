@@ -4,11 +4,11 @@ import { Link } from "@/i18n/navigation";
 import { getLocaleAlternates } from "@/i18n/metadata";
 import LiveDemoButton from "@/components/live-demo-button";
 import DemoPreview from "@/components/manufacturing/demo-preview";
-import { riceMassBalance, steelWeight } from "./calculations";
+import { steelWeight } from "./calculations";
 import {
   kg,
   pages,
-  riceExample,
+  millRecords,
   steelExample,
   type IndustrySlug,
 } from "./data";
@@ -32,7 +32,7 @@ function ProductCanvas({ slug }: { slug: IndustrySlug }) {
     steelExample.tare,
     steelExample.orders.map((row) => row.weight),
   );
-  const rice = riceMassBalance(riceExample.input, riceExample);
+  const mill = millRecords(t, slug);
   return (
     <div className={css.productCanvas}>
       <header>
@@ -50,7 +50,7 @@ function ProductCanvas({ slug }: { slug: IndustrySlug }) {
               : t("manufacturing.page.inputLotAndRecordedOutputContext")}
           </h3>
           <span>
-            {slug === "steel" ? steelExample.reference : riceExample.reference}
+            {slug === "steel" ? steelExample.reference : mill.reference}
           </span>
         </div>
         <dl className={css.canvasMetrics}>
@@ -69,16 +69,16 @@ function ProductCanvas({ slug }: { slug: IndustrySlug }) {
           ) : (
             <>
               <Metric
-                label={t("manufacturing.page.examplePaddyInput")}
-                value={kg(riceExample.input)}
+                label={slug === "feed-mill" ? t("manufacturing.feed.batch") : t("manufacturing.page.examplePaddyInput")}
+                value={kg(mill.input)}
               />
               <Metric
                 label={t("manufacturing.page.exampleRecordedOutputs")}
-                value={kg(rice.recorded)}
+                value={kg(mill.recorded)}
               />
               <Metric
                 label={t("manufacturing.page.exampleUnassignedWeight")}
-                value={kg(rice.unassigned)}
+                value={kg(mill.unassigned)}
               />
             </>
           )}
@@ -125,17 +125,10 @@ function ProductCanvas({ slug }: { slug: IndustrySlug }) {
                       <td>{t("manufacturing.page.localIllustrationNotReserved")}</td>
                     </tr>
                   ))
-                : (
-                    [
-                      ["Head rice", riceExample.headRice],
-                      ["Broken rice", riceExample.brokenRice],
-                      ["Bran", riceExample.bran],
-                      ["Husk", riceExample.husk],
-                    ] as const
-                  ).map(([label, weight]) => (
+                : mill.rows.map(([label, weight]) => (
                     <tr key={label}>
                       <td>{label}</td>
-                      <td>{riceExample.reference}</td>
+                      <td>{mill.reference}</td>
                       <td>{kg(weight)}</td>
                       <td>{t("manufacturing.page.localIllustrationNotPosted")}</td>
                     </tr>
@@ -153,7 +146,7 @@ function ProductCanvas({ slug }: { slug: IndustrySlug }) {
 export function ManufacturingIndustryPage({ slug }: { slug: IndustrySlug }) {
   const t = useTranslations("pages.industriesApp");
   const p = pages(t)[slug];
-  const other = slug === "steel" ? "agro-rice" : "steel";
+  const other = slug !== "agro-rice" ? "agro-rice" : "steel";
   return (
     <main
       className={css.industry}

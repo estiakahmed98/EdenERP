@@ -358,6 +358,7 @@
             "ngo": "এনজিও",
             "realEstate": "রিয়েল এস্টেট",
             "agroRice": "অ্যাগ্রো রাইস",
+            "feedMill": "ফিড মিল",
             "tv": "টিভি চ্যানেল",
             "steel": "স্টিল"
           }
@@ -58796,6 +58797,7 @@
           "lookAtTheInspectionAndQuality": "পরিদর্শন ও মান নিয়ন্ত্রণ ওয়ার্কস্পেস দেখুন।",
           "steel": "স্টিল",
           "agroRice": "কৃষি ও চাল",
+          "feedMill": "ফিড মিল",
           "textileManufacturing": "টেক্সটাইল উৎপাদন",
           "garmentsTextile": "গার্মেন্টস ও টেক্সটাইল",
           "fromTheFirstThreadToThe": "প্রথম সুতো থেকে চূড়ান্ত ফিনিশিং পর্যন্ত",

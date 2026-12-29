@@ -358,6 +358,7 @@
             "ngo": "NGO",
             "realEstate": "Bất động sản",
             "agroRice": "Lúa gạo",
+            "feedMill": "Nhà máy thức ăn chăn nuôi",
             "tv": "TV",
             "steel": "Thép"
           }
@@ -58290,6 +58291,7 @@
           "noItComparesTwoExampleOrder": "Không. Ví dụ chỉ so sánh trọng lượng tịnh đã tính với trọng lượng của hai đơn hàng mẫu. Không kiểm tra kích thước, mác vật liệu hay tính khả thi của phương án cắt.",
           "canWeUseOurCoilAnd": "Chúng tôi có thể sử dụng cuộn dây và quy trình sản xuất của mình trong bản demo không?",
           "agroRice": "Lúa gạo",
+          "feedMill": "Nhà máy thức ăn chăn nuôi",
           "adonErpAgroRiceMilling": "Adon ERP / MÁY XAY NÔNG & GẠO",
           "fromIncomingPaddy": "Từ lúa đến",
           "toAClearerMillPicture": "để nắm rõ tình hình hoạt động của nhà máy.",

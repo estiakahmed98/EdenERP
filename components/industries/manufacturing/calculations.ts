@@ -41,3 +41,13 @@ export function riceMassBalance(
     ricePercent: ((head + broken) / intake) * 100,
   };
 }
+
+export function feedBalance(input: number, large: number, small: number, bulk: number) {
+  const batch = grams(input, "Batch");
+  if (!batch) throw new Error("Batch must be at least 0.001 kg.");
+  if (![large, small].every(count => Number.isInteger(count) && count >= 0 && count <= 100000000))
+    throw new Error("Enter whole bag counts from 0 to 100,000,000.");
+  const bagged = large * 50 + small * 25;
+  const recorded = bagged * 1000 + grams(bulk, "Bulk feed");
+  return { bagged, recorded: recorded / 1000, unassigned: (batch - recorded) / 1000 };
+}

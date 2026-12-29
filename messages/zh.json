@@ -359,6 +359,7 @@
             "ngo": "NGO",
             "realEstate": "房地产",
             "agroRice": "农业大米",
+            "feedMill": "饲料厂",
             "tv": "TV",
             "steel": "钢铁"
           }
@@ -59054,6 +59055,7 @@
           "noItComparesTwoExampleOrder": "不会。它会将两个示例订单重量与计算出的净重进行比较。它不检查尺寸、等级、物理切割可行性或库存可用性，并且不创建预订。",
           "canWeUseOurCoilAnd": "我们可以在演示中使用我们的线圈和生产流程吗？",
           "agroRice": "农业大米",
+          "feedMill": "饲料厂",
           "adonErpAgroRiceMilling": "Adon ERP / 农业和碾米",
           "fromIncomingPaddy": "来自传入的稻谷",
           "toAClearerMillPicture": "以获得更清晰的工厂图片。",

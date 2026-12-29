@@ -9,7 +9,8 @@
   color: var(--foreground);
   overflow: clip;
 }
-.industry[data-production-industry="agro-rice"] {
+.industry[data-production-industry="agro-rice"],
+.industry[data-production-industry="feed-mill"] {
   --industry-wash: color-mix(in srgb, #21a816 5%, var(--card));
 }
 :global(.dark) .industry {

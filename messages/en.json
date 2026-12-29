@@ -358,6 +358,7 @@
             "ngo": "NGO",
             "realEstate": "Real Estate",
             "agroRice": "Agro Rice",
+            "feedMill": "Feed Mill",
             "tv": "TV Channel",
             "steel": "Steel"
           }
@@ -58132,6 +58133,99 @@
         }
       },
       "manufacturing": {
+        "feed": {
+          "tools": {
+            "intake": {
+              "title": "Intake",
+              "body": "Review incoming grain weights and supplier details before storage."
+            },
+            "feeds-formulas": {
+              "title": "Feeds & Formulas",
+              "body": "See which ingredients and formula revision belong to each feed."
+            },
+            "batches": {
+              "title": "Batches",
+              "body": "Follow a production run from ingredient issues to finished feed."
+            },
+            "lots-trace": {
+              "title": "Lots & Trace",
+              "body": "Trace a finished batch back to the ingredient lots used in the mixer."
+            }
+          },
+          "eyebrow": "Adon ERP / Feed Mill",
+          "headline": "From grain intake",
+          "accent": "to finished feed.",
+          "description": "Follow ingredient lots into a feed batch, compare packed and bulk weights, and see which stock is ready for dispatch.",
+          "story": "Follow one batch through the feed mill.",
+          "demoTitle": "How much feed is left to pack?",
+          "demoDescription": "Enter the batch weight, bag counts and bulk weight to check the balance before dispatch.",
+          "intake": {
+            "label": "Receive",
+            "title": "Record incoming ingredients",
+            "body": "Match the weighbridge ticket to the supplier lot and storage bin before issuing grain to production.",
+            "firstLabel": "Ingredient",
+            "first": "Maize",
+            "secondLabel": "Supplier lot",
+            "second": "EX-MZ-14",
+            "thirdLabel": "Storage",
+            "third": "Silo 03"
+          },
+          "mix": {
+            "label": "Mix",
+            "title": "Link ingredients to the batch",
+            "body": "Keep the formula revision and ingredient lots together on the mixing record so the team can trace each run.",
+            "firstLabel": "Batch",
+            "first": "EX-FEED-01",
+            "secondLabel": "Formula",
+            "second": "Grower · Rev 2",
+            "thirdLabel": "Mixer",
+            "third": "Line 02"
+          },
+          "pack": {
+            "label": "Pack",
+            "title": "Count bags and weigh bulk feed",
+            "body": "Compare the weight of each bag size and the bulk load with the finished batch weight.",
+            "firstLabel": "50 kg bags",
+            "first": "60",
+            "secondLabel": "25 kg bags",
+            "second": "40",
+            "thirdLabel": "Bulk feed",
+            "third": "950 kg"
+          },
+          "ship": {
+            "label": "Dispatch",
+            "title": "Trace each shipment back to its batch",
+            "body": "Use the batch number to connect bagged stock and bulk loads to the delivery order.",
+            "firstLabel": "Batch",
+            "first": "EX-FEED-01",
+            "secondLabel": "Bagged stock",
+            "second": "4,000 kg",
+            "thirdLabel": "Loading bay",
+            "third": "Bay 04"
+          },
+          "faq1": {
+            "question": "How is packed weight calculated?",
+            "answer": "Each bag count is multiplied by its marked weight. The example adds those weights to the bulk feed weight and subtracts the total from the batch."
+          },
+          "faq2": {
+            "question": "Does a difference mean feed was lost?",
+            "answer": "A difference can include feed waiting to be packed or a missing entry. Check the packing records before recording a loss."
+          },
+          "faq3": {
+            "question": "Can we review our own packing process?",
+            "answer": "Bring your bag sizes, bulk loading records and batch references to the demo so we can walk through a typical run."
+          },
+          "large": "50 kg bags",
+          "small": "25 kg bags",
+          "bulk": "Bulk feed",
+          "batch": "Batch weight",
+          "input": "Finished batch · kg",
+          "bulkInput": "Bulk feed · kg",
+          "bagged": "Bagged weight",
+          "excess": "Packed and bulk weights exceed the batch weight.",
+          "note": "Enter whole bags. Weights are rounded to 0.001 kg. This example does not update stock.",
+          "caption": "Example batch · bag counts and bulk weights are illustrative"
+        },
         "data": {
           "steel": "Steel",
           "adonErpSteelManufacturing": " Adon ERP / STEEL MANUFACTURING",
@@ -58188,6 +58282,7 @@
           "noItComparesTwoExampleOrder": "No. It compares two example order weights with calculated net weight. It does not check dimensions, grade, physical cutting feasibility or stock availability, and it creates no reservation.",
           "canWeUseOurCoilAnd": "Can we use our coil and production process in the demo?",
           "agroRice": "Agro Rice",
+          "feedMill": "Feed Mill",
           "adonErpAgroRiceMilling": " Adon ERP / AGRO & RICE MILLING",
           "fromIncomingPaddy": "From incoming paddy",
           "toAClearerMillPicture": "to a clearer mill picture.",

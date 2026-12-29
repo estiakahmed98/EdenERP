@@ -12,13 +12,16 @@ function load(relative) {
     },
   ).outputText;
   const module = { exports: {} };
-  new Function("module", "exports", output)(module, module.exports);
+  new Function("module", "exports", "require", output)(module, module.exports, (id) => {
+    assert.equal(id, "@/lib/i18n/t-types");
+    return load("../lib/i18n/t-types.ts");
+  });
   return module.exports;
 }
-const { steelWeight, riceMassBalance } = load(
+const { steelWeight, riceMassBalance, feedBalance } = load(
   "../components/industries/manufacturing/calculations.ts",
 );
-const { industrySlugs, pages, steelExample, riceExample } = load(
+const { industrySlugs, pages: getPages, steelExample, riceExample } = load(
   "../components/industries/manufacturing/data.ts",
 );
 assert.deepEqual(steelWeight(18400, 8600, [4000, 3200]), {
@@ -79,7 +82,19 @@ assert.equal(
   ).net,
   9800,
 );
-assert.equal(industrySlugs.length, 2);
+assert.deepEqual(feedBalance(5000, 60, 40, 950), {
+  bagged: 4000, recorded: 4950, unassigned: 50,
+});
+assert.equal(feedBalance(100, 2, 1, 0).unassigned, -25);
+assert.throws(() => feedBalance(100, 1.5, 0, 0));
+assert.throws(() => feedBalance(100, 0, 0, -1));
+assert.deepEqual(industrySlugs, ["steel", "agro-rice", "feed-mill"]);
+const messages = JSON.parse(fs.readFileSync("messages/en.json", "utf8")).pages.industriesApp;
+const pages = getPages((key) => {
+  const value = key.split(".").reduce((obj, part) => obj?.[part], messages);
+  assert.equal(typeof value, "string", key);
+  return value;
+});
 for (const slug of industrySlugs) {
   const route = fs.readFileSync(
     `app/[locale]/industries/${slug}/page.tsx`,
@@ -99,5 +114,5 @@ for (const slug of industrySlugs) {
   }
 }
 console.log(
-  "PASS: steel gram-based weighment/allocation, rice mass-balance boundaries, both routes and implemented preview destinations.",
+  "PASS: steel gram-based weighment/allocation, rice mass-balance boundaries, feed packing, all three routes and implemented preview destinations.",
 );

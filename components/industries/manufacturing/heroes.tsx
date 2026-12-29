@@ -1,9 +1,9 @@
 import { ArrowRight, Box, Layers, Package, Scale, Wheat } from "lucide-react";
-import { riceMassBalance, steelWeight } from "./calculations";
+import { steelWeight } from "./calculations";
 import {
   kg,
   pages,
-  riceExample,
+  millRecords,
   steelExample,
   type IndustrySlug,
 } from "./data";
@@ -92,9 +92,14 @@ function SteelHero() {
     </section>
   );
 }
-function RiceHero() {
+function MillHero({ slug }: { slug: Exclude<IndustrySlug, "steel"> }) {
   const t = useTranslations("pages.industriesApp");
-  const balance = riceMassBalance(riceExample.input, riceExample);
+  const balance = millRecords(t, slug);
+  const feed = slug === "feed-mill";
+  const tickets = feed ? balance.rows : [
+    ...balance.rows.slice(0, 2),
+    [t("manufacturing.heroes.branHusk"), balance.rows[2][1] + balance.rows[3][1]] as const,
+  ];
   return (
     <section className={css.riceHero}>
       <div className={`${css.wrap} ${css.riceLayout}`}>
@@ -105,29 +110,24 @@ function RiceHero() {
               <Wheat size={19} />
               <span>{t("manufacturing.heroes.theLotThroughTheMill")}</span>
             </header>
-            <PaddyDrawing />
+            {feed ? <Wheat className={css.paddyDrawing} strokeWidth={0.6} aria-hidden /> : <PaddyDrawing />}
             <div className={css.lotReference}>
               <span>{t("manufacturing.heroes.illustrativeInputLot")}</span>
-              <b>{riceExample.reference}</b>
-              <strong>{kg(riceExample.input)}</strong>
+              <b>{balance.reference}</b>
+              <strong>{kg(balance.input)}</strong>
             </div>
           </div>
           <div className={css.outputTickets}>
-            <div>
-              <Box size={18} />
-              <span>{t("manufacturing.heroes.headRice")}</span>
-              <b>{kg(riceExample.headRice)}</b>
-            </div>
-            <div>
-              <Layers size={18} />
-              <span>{t("manufacturing.heroes.brokenRice")}</span>
-              <b>{kg(riceExample.brokenRice)}</b>
-            </div>
-            <div>
-              <Package size={18} />
-              <span>{t("manufacturing.heroes.branHusk")}</span>
-              <b>{kg(riceExample.bran + riceExample.husk)}</b>
-            </div>
+            {tickets.map(([label, weight], index) => {
+              const Icon = [Box, Layers, Package][index];
+              return (
+                <div key={label}>
+                  <Icon size={18} />
+                  <span>{label}</span>
+                  <b>{kg(weight)}</b>
+                </div>
+              );
+            })}
           </div>
           <div className={css.balanceNote}>
             <span>{t("manufacturing.heroes.recordedOutputs")}{" "}{kg(balance.recorded)}</span>
@@ -135,11 +135,11 @@ function RiceHero() {
             <b>{kg(balance.unassigned)}{" "}{t("manufacturing.heroes.unassigned")}</b>
           </div>
           <figcaption>
-            {t("manufacturing.heroes.exampleWeightsOnlyOutputFractionsAre")}
+            {feed ? t("manufacturing.feed.caption") : t("manufacturing.heroes.exampleWeightsOnlyOutputFractionsAre")}
           </figcaption>
         </figure>
         <div>
-          <Copy slug="agro-rice" />
+          <Copy slug={slug} />
           <Actions />
           <div className={css.ricePrinciples}>
             <span>
@@ -158,5 +158,5 @@ function RiceHero() {
   );
 }
 export default function IndustryHero({ slug }: { slug: IndustrySlug }) {
-  return slug === "steel" ? <SteelHero /> : <RiceHero />;
+  return slug === "steel" ? <SteelHero /> : <MillHero slug={slug} />;
 }
