@@ -122,7 +122,7 @@
     "browserslist": "4.29.0",
     "baseline-browser-mapping": "2.11.0",
     "valibot": "1.4.2",
-    "mysql2": "3.24.5",
+    "mysql2": "3.27.0",
     "next-auth": {
       "uuid": "11.1.1"
     },
@@ -137,9 +137,9 @@
     "chromium-bidi": {
       "zod": "$zod"
     },
-    "archiver-utils": {
-      "glob": "14.0.6"
-    }
+    "glob": "15.0.20",
+    "tar": "8.2.3",
+    "unzipper": "0.12.5"
   },
   "pnpm": {
     "overrides": {
