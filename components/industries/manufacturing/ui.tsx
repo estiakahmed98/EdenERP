@@ -2,8 +2,15 @@ import type { ReactNode } from "react";
 import { ArrowDown, FlaskConical, Info } from "lucide-react";
 import LiveDemoButton from "@/components/live-demo-button";
 import css from "./industry.module.css";
-import { useTranslations } from "next-intl";
+import { useFormatter, useTranslations } from "next-intl";
 export { css };
+
+export function useKilograms() {
+  const format = useFormatter();
+  return (value: number) => format.number(value, {
+    style: "unit", unit: "kilogram", unitDisplay: "short", maximumFractionDigits: 3,
+  });
+}
 export function Badge({ children }: { children?: ReactNode }) {
   const t = useTranslations("pages.industriesApp");
   return (

@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import ts from "typescript";
+import { parse } from "@formatjs/icu-messageformat-parser";
 function load(relative) {
   const output = ts.transpileModule(
     fs.readFileSync(new URL(relative, import.meta.url), "utf8"),
@@ -90,6 +91,31 @@ assert.throws(() => feedBalance(100, 1.5, 0, 0));
 assert.throws(() => feedBalance(100, 0, 0, -1));
 assert.deepEqual(industrySlugs, ["steel", "agro-rice", "feed-mill"]);
 const messages = JSON.parse(fs.readFileSync("messages/en.json", "utf8")).pages.industriesApp;
+// Read raw catalogues so the English fallback cannot mask a missing industry.
+function feedKeys(branch, prefix = "") {
+  return Object.entries(branch).flatMap(([key, value]) => {
+    if (typeof value !== "string") return feedKeys(value, prefix + key + ".");
+    assert.ok(value.trim(), prefix + key);
+    parse(value);
+    return [prefix + key];
+  }).sort();
+}
+const expectedKeys = feedKeys(messages.manufacturing.feed);
+for (const locale of ["en", "bn", "zh", "ja", "tr", "ar", "ne", "vi"]) {
+  const catalogue = JSON.parse(fs.readFileSync(`messages/${locale}.json`, "utf8"));
+  const { feed, data } = catalogue.pages.industriesApp.manufacturing;
+  assert.ok(feed && data.feedMill, locale);
+  assert.deepEqual(feedKeys(feed), expectedKeys, locale);
+  assert.equal(feed.mix.first, feed.ship.first, locale);
+  assert.equal(feed.mix.first, "EX-FEED-01", locale);
+  for (const [args, field] of [
+    [[0, 0, 0, 0], "minimum"],
+    [[100, 0.5, 0, 0], "invalidCount"],
+    [[100, 1, 0, -1], "invalidWeight"],
+  ]) {
+    assert.throws(() => feedBalance(...args, feed), { message: feed[field] });
+  }
+}
 const pages = getPages((key) => {
   const value = key.split(".").reduce((obj, part) => obj?.[part], messages);
   assert.equal(typeof value, "string", key);

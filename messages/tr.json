@@ -54910,6 +54910,121 @@
         }
       },
       "manufacturing": {
+        "feed": {
+          "tools": {
+            "intake": {
+              "title": "Mal Kabul",
+              "body": "Depolamadan önce gelen tahılın ağırlığını ve tedarikçi bilgilerini kontrol edin."
+            },
+            "feeds-formulas": {
+              "title": "Yemler ve Formüller",
+              "body": "Her yemde kullanılan hammaddeleri ve formül sürümünü görün."
+            },
+            "batches": {
+              "title": "Partiler",
+              "body": "Hammadde çıkışından hazır yeme kadar üretimi izleyin."
+            },
+            "lots-trace": {
+              "title": "Parti Takibi",
+              "body": "Bitmiş ürün partisinden miksere giren hammadde partilerine ulaşın."
+            }
+          },
+          "eyebrow": "AdonERP / Yem Fabrikası",
+          "headline": "Tahıl kabulünden",
+          "accent": "hazır yeme kadar.",
+          "description": "Her üretim partisinde kullanılan hammadde partilerini izleyin, çuvallı ve dökme yem ağırlıklarını karşılaştırın ve sevke hazır stokları görün.",
+          "story": "Bir yem partisinin tesisteki yolculuğunu izleyin.",
+          "demoTitle": "Çuvallanacak ne kadar yem kaldı?",
+          "demoDescription": "Sevkiyattan önce farkı kontrol etmek için parti ağırlığını, çuval sayılarını ve dökme yem ağırlığını girin.",
+          "intake": {
+            "label": "Kabul",
+            "title": "Gelen hammaddeleri kaydedin",
+            "body": "Tahılı üretime vermeden önce kantar fişini tedarikçi parti numarası ve depo gözüyle karşılaştırın.",
+            "firstLabel": "Hammadde",
+            "first": "Mısır",
+            "secondLabel": "Tedarikçi partisi",
+            "second": "EX-MZ-14",
+            "thirdLabel": "Depolama yeri",
+            "third": "Silo 03"
+          },
+          "mix": {
+            "label": "Karıştırma",
+            "title": "Hammaddeleri partiyle ilişkilendirin",
+            "body": "Her üretimi izleyebilmek için formül sürümünü ve hammadde partilerini aynı karıştırma kaydında tutun.",
+            "firstLabel": "Parti",
+            "first": "EX-FEED-01",
+            "secondLabel": "Formül",
+            "second": "Büyütme yemi · Sürüm 2",
+            "thirdLabel": "Mikser",
+            "third": "Hat 02"
+          },
+          "pack": {
+            "label": "Paketleme",
+            "title": "Çuvalları sayın, dökme yemi tartın",
+            "body": "Farklı boylardaki çuvalların toplam ağırlığına dökme yemi ekleyip sonucu parti ağırlığıyla karşılaştırın.",
+            "firstLabel": "50 kg’lık çuvallar",
+            "first": "60",
+            "secondLabel": "25 kg’lık çuvallar",
+            "second": "40",
+            "thirdLabel": "Dökme yem",
+            "third": "950 kg"
+          },
+          "ship": {
+            "label": "Sevkiyat",
+            "title": "Her sevkiyatın üretim partisini bulun",
+            "body": "Çuvallı stokları ve dökme yükleri parti numarasıyla sevk emrine bağlayın.",
+            "firstLabel": "Parti",
+            "first": "EX-FEED-01",
+            "secondLabel": "Çuvallı stok",
+            "second": "4.000 kg",
+            "thirdLabel": "Yükleme noktası",
+            "third": "Rampa 04"
+          },
+          "faq1": {
+            "question": "Çuvallı yem ağırlığı nasıl hesaplanır?",
+            "answer": "Her boy için çuval sayısı etiketteki ağırlıkla çarpılır. Örnekte bu ağırlıklar dökme yemle toplanıp parti ağırlığından çıkarılır."
+          },
+          "faq2": {
+            "question": "Ağırlık farkı fire anlamına mı gelir?",
+            "answer": "Henüz çuvallanmamış yem veya eksik bir kayıt fark yaratabilir. Fire kaydetmeden önce paketleme kayıtlarını kontrol edin."
+          },
+          "faq3": {
+            "question": "Kendi paketleme sürecimizi inceleyebilir miyiz?",
+            "answer": "Çuval boylarınızı, dökme yükleme kayıtlarınızı ve parti numaralarınızı demoya getirin. Bir üretim örneğini birlikte inceleyelim."
+          },
+          "large": "50 kg’lık çuvallar",
+          "small": "25 kg’lık çuvallar",
+          "bulk": "Dökme yem",
+          "batch": "Parti ağırlığı",
+          "input": "Hazır yem partisi (kg)",
+          "bulkInput": "Dökme yem (kg)",
+          "bagged": "Çuvallı yem ağırlığı",
+          "excess": "Çuvallı ve dökme yem toplamı parti ağırlığını aşıyor.",
+          "note": "Çuval sayısını tam sayı olarak girin. Ağırlıklar 0,001 kg hassasiyetle yuvarlanır. Bu örnek stokları güncellemez.",
+          "caption": "Örnek parti · Çuval sayıları ve dökme yem ağırlıkları örnek amaçlıdır",
+          "summary": "Parti ağırlık kontrolü",
+          "sample": "Örnek parti",
+          "total": "Kayıtlı toplam ağırlık",
+          "difference": "Ağırlık farkı",
+          "packing": "Parti ağırlığı ve paketleme detayları",
+          "type": "Ambalaj türü",
+          "table": "Örnek tabloyu yatay kaydırın.",
+          "snapshot": "Tablo başlangıç değerlerini gösterir. Yukarıdaki değişiklikler tabloya yansımaz.",
+          "required": "Tüm alanları doldurun.",
+          "invalidCount": "Çuval sayısı 0 ile 100.000.000 arasında bir tam sayı olmalıdır.",
+          "invalidWeight": "Ağırlık 0 ile 100.000.000 kg arasında olmalıdır.",
+          "minimum": "Parti ağırlığı en az 0,001 kg olmalıdır.",
+          "check": "Paketleme ağırlığını kontrol edin",
+          "over": "Fazla ağırlık",
+          "gap": "Ağırlık farkı otomatik olarak fire sayılmaz.",
+          "lots": "Hammadde partileri",
+          "weights": "Ağırlık kontrolü",
+          "stock": "Stok miktarı",
+          "preview": "Ürün önizlemesi",
+          "breakdown": "Her partide ne kadar yemin çuvallandığını ve ne kadarının dökme olarak sevk edildiğini görün.",
+          "consult": "Yem üretim sürecinizi bir danışmanla görüşün.",
+          "workflow": "Yem fabrikasının iş akışını inceleyin"
+        },
         "data": {
           "steel": "Çelik",
           "adonErpSteelManufacturing": "Adon ERP / STEEL MANUFACTURING",

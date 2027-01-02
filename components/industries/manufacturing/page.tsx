@@ -14,8 +14,8 @@ import {
 } from "./data";
 import IndustryHero from "./heroes";
 import IndustryWorkspace, { ProcessStory } from "./workspaces";
-import { Badge, Metric, css } from "./ui";
-import { useTranslations } from "next-intl";
+import { useKilograms, Badge, Metric, css } from "./ui";
+import { useLocale, useTranslations } from "next-intl";
 import { getTranslations } from "next-intl/server";
 export async function manufacturingIndustryMetadata(slug: IndustrySlug): Promise<Metadata> {
   const t = await getTranslations("pages.industriesApp");
@@ -32,6 +32,8 @@ function ProductCanvas({ slug }: { slug: IndustrySlug }) {
     steelExample.tare,
     steelExample.orders.map((row) => row.weight),
   );
+  const formatKg = useKilograms();
+  const weightLabel = slug === "feed-mill" ? formatKg : kg;
   const mill = millRecords(t, slug);
   return (
     <div className={css.productCanvas}>
@@ -39,7 +41,7 @@ function ProductCanvas({ slug }: { slug: IndustrySlug }) {
         <b>
           {t("manufacturing.page.eden")}<span>{t("manufacturing.page.erp")}</span>
         </b>
-        <span>/ {pages(t)[slug].title}{" "}{t("manufacturing.page.illustrativeQuantityCanvas")}</span>
+        <span>/ {pages(t)[slug].title}{" "}{slug === "feed-mill" ? `/ ${t("manufacturing.feed.summary")}` : t("manufacturing.page.illustrativeQuantityCanvas")}</span>
         <Badge>{t("manufacturing.page.exampleRecordsNotLiveErpData")}</Badge>
       </header>
       <div className={css.canvasBody}>
@@ -47,7 +49,7 @@ function ProductCanvas({ slug }: { slug: IndustrySlug }) {
           <h3>
             {slug === "steel"
               ? t("manufacturing.page.materialWeightAndOrderContext")
-              : t("manufacturing.page.inputLotAndRecordedOutputContext")}
+              : slug === "feed-mill" ? t("manufacturing.feed.packing") : t("manufacturing.page.inputLotAndRecordedOutputContext")}
           </h3>
           <span>
             {slug === "steel" ? steelExample.reference : mill.reference}
@@ -70,15 +72,15 @@ function ProductCanvas({ slug }: { slug: IndustrySlug }) {
             <>
               <Metric
                 label={slug === "feed-mill" ? t("manufacturing.feed.batch") : t("manufacturing.page.examplePaddyInput")}
-                value={kg(mill.input)}
+                value={weightLabel(mill.input)}
               />
               <Metric
-                label={t("manufacturing.page.exampleRecordedOutputs")}
-                value={kg(mill.recorded)}
+                label={slug === "feed-mill" ? t("manufacturing.feed.total") : t("manufacturing.page.exampleRecordedOutputs")}
+                value={weightLabel(mill.recorded)}
               />
               <Metric
-                label={t("manufacturing.page.exampleUnassignedWeight")}
-                value={kg(mill.unassigned)}
+                label={slug === "feed-mill" ? t("manufacturing.feed.difference") : t("manufacturing.page.exampleUnassignedWeight")}
+                value={weightLabel(mill.unassigned)}
               />
             </>
           )}
@@ -87,7 +89,7 @@ function ProductCanvas({ slug }: { slug: IndustrySlug }) {
           className={css.tableScroll}
           role="region"
           tabIndex={0}
-          aria-label={`${pages(t)[slug].title} example table, scroll horizontally`}
+          aria-label={slug === "feed-mill" ? t("manufacturing.feed.table") : `${pages(t)[slug].title} example table, scroll horizontally`}
         >
           <table>
             <caption className={css.srOnly}>
@@ -103,8 +105,8 @@ function ProductCanvas({ slug }: { slug: IndustrySlug }) {
                       t("manufacturing.page.recordContext"),
                     ]
                   : [
-                      t("manufacturing.page.exampleOutput"),
-                      t("manufacturing.page.inputLot"),
+                      slug === "feed-mill" ? t("manufacturing.feed.type") : t("manufacturing.page.exampleOutput"),
+                      slug === "feed-mill" ? t("manufacturing.feed.mix.firstLabel") : t("manufacturing.page.inputLot"),
                       t("manufacturing.page.recordedWeight"),
                       t("manufacturing.page.recordContext"),
                     ]
@@ -129,7 +131,7 @@ function ProductCanvas({ slug }: { slug: IndustrySlug }) {
                     <tr key={label}>
                       <td>{label}</td>
                       <td>{mill.reference}</td>
-                      <td>{kg(weight)}</td>
+                      <td>{weightLabel(weight)}</td>
                       <td>{t("manufacturing.page.localIllustrationNotPosted")}</td>
                     </tr>
                   ))}
@@ -137,7 +139,7 @@ function ProductCanvas({ slug }: { slug: IndustrySlug }) {
           </table>
         </div>
         <p className={css.canvasNote}>
-          {t("manufacturing.page.staticConceptCanvasBasedOnThe")}
+          {slug === "feed-mill" ? t("manufacturing.feed.snapshot") : t("manufacturing.page.staticConceptCanvasBasedOnThe")}
         </p>
       </div>
     </div>
@@ -145,13 +147,14 @@ function ProductCanvas({ slug }: { slug: IndustrySlug }) {
 }
 export function ManufacturingIndustryPage({ slug }: { slug: IndustrySlug }) {
   const t = useTranslations("pages.industriesApp");
+  const locale = useLocale();
   const p = pages(t)[slug];
   const other = slug !== "agro-rice" ? "agro-rice" : "steel";
   return (
     <main
       className={css.industry}
-      lang="en"
-      dir="ltr"
+      lang={locale}
+      dir={locale === "ar" ? "rtl" : "ltr"}
       data-production-industry={slug}
     >
       <div className={css.wrap}>
@@ -182,7 +185,7 @@ export function ManufacturingIndustryPage({ slug }: { slug: IndustrySlug }) {
           <div className={css.moduleGrid}>
             {p.tools.map((tool, i) => (
               <Link key={tool.href} href={tool.href}>
-                <span>0{i + 1}{" "}{t("manufacturing.page.productPresentation")}</span>
+                <span>0{i + 1}{" "}{slug === "feed-mill" ? `/ ${t("manufacturing.feed.preview")}` : t("manufacturing.page.productPresentation")}</span>
                 <h3>
                   {tool.title}
                   <ArrowRight size={17} aria-hidden="true" />
@@ -201,14 +204,19 @@ export function ManufacturingIndustryPage({ slug }: { slug: IndustrySlug }) {
               <p className={css.eyebrow}>{t("manufacturing.page.seeTheQuantityAndTheContext")}</p>
               <h2>{t("manufacturing.page.aCloserLookAtTheWorkspace")}</h2>
               <p>
-                {t("manufacturing.page.illustrativeRecordsWithTheFullWorkflow")}
+                {slug === "feed-mill" ? t("manufacturing.feed.breakdown") : t("manufacturing.page.illustrativeRecordsWithTheFullWorkflow")}
               </p>
             </div>
             <Badge />
           </div>
           <DemoPreview
-            title={`${p.title} workflow`}
-            description={t("manufacturing.page.exploreYourIntakeProductionAndInventory")}
+            title={slug === "feed-mill" ? t("manufacturing.feed.workflow") : `${p.title} workflow`}
+            invitation={slug === "feed-mill" ? {
+              regionLabel: t("manufacturing.feed.workflow"),
+              eyebrow: p.title,
+              heading: t("manufacturing.feed.workflow"),
+            } : undefined}
+            description={slug === "feed-mill" ? t("manufacturing.feed.consult") : t("manufacturing.page.exploreYourIntakeProductionAndInventory")}
           >
             <ProductCanvas slug={slug} />
           </DemoPreview>
@@ -241,7 +249,7 @@ export function ManufacturingIndustryPage({ slug }: { slug: IndustrySlug }) {
         <div className={css.wrap}>
           <div>
             <p className={css.eyebrow}>{t("manufacturing.page.yourOperationYourProcess")}</p>
-            <h2>{t("manufacturing.page.bringYourProductionStoryToThe")}</h2>
+            <h2>{slug === "feed-mill" ? t("manufacturing.feed.workflow") : t("manufacturing.page.bringYourProductionStoryToThe")}</h2>
             <p>
               {t("manufacturing.page.discussYourMaterialWeightQualityAnd")}
             </p>

@@ -58235,6 +58235,121 @@
         }
       },
       "manufacturing": {
+        "feed": {
+          "tools": {
+            "intake": {
+              "title": "Tiếp nhận",
+              "body": "Kiểm tra khối lượng ngũ cốc và thông tin nhà cung cấp trước khi nhập kho."
+            },
+            "feeds-formulas": {
+              "title": "Thức ăn và công thức",
+              "body": "Xem nguyên liệu và phiên bản công thức của từng loại thức ăn."
+            },
+            "batches": {
+              "title": "Mẻ sản xuất",
+              "body": "Theo dõi từ khi xuất nguyên liệu đến khi có thành phẩm."
+            },
+            "lots-trace": {
+              "title": "Truy xuất lô",
+              "body": "Từ mẻ thành phẩm, truy xuất các lô nguyên liệu đã đưa vào máy trộn."
+            }
+          },
+          "eyebrow": "AdonERP / Nhà máy thức ăn chăn nuôi",
+          "headline": "Từ tiếp nhận ngũ cốc",
+          "accent": "đến thức ăn thành phẩm.",
+          "description": "Truy xuất các lô nguyên liệu của từng mẻ, đối chiếu khối lượng hàng đóng bao và hàng rời để xem lượng hàng sẵn sàng xuất kho.",
+          "story": "Theo dõi một mẻ thức ăn qua từng công đoạn.",
+          "demoTitle": "Còn bao nhiêu thức ăn cần đóng bao?",
+          "demoDescription": "Nhập khối lượng mẻ, số bao và khối lượng hàng rời để kiểm tra chênh lệch trước khi xuất hàng.",
+          "intake": {
+            "label": "Tiếp nhận",
+            "title": "Ghi nhận nguyên liệu đầu vào",
+            "body": "Đối chiếu phiếu cân xe với mã lô của nhà cung cấp và vị trí lưu kho trước khi cấp ngũ cốc cho sản xuất.",
+            "firstLabel": "Nguyên liệu",
+            "first": "Ngô",
+            "secondLabel": "Lô của nhà cung cấp",
+            "second": "EX-MZ-14",
+            "thirdLabel": "Vị trí lưu kho",
+            "third": "Silo 03"
+          },
+          "mix": {
+            "label": "Phối trộn",
+            "title": "Liên kết nguyên liệu với mẻ sản xuất",
+            "body": "Lưu phiên bản công thức và mã lô nguyên liệu trên cùng phiếu phối trộn để truy xuất từng mẻ.",
+            "firstLabel": "Mẻ",
+            "first": "EX-FEED-01",
+            "secondLabel": "Công thức",
+            "second": "Giai đoạn tăng trưởng · Bản 2",
+            "thirdLabel": "Máy trộn",
+            "third": "Dây chuyền 02"
+          },
+          "pack": {
+            "label": "Đóng bao",
+            "title": "Đếm số bao và cân hàng rời",
+            "body": "Cộng khối lượng từng loại bao với hàng rời rồi đối chiếu với khối lượng mẻ thành phẩm.",
+            "firstLabel": "Bao 50 kg",
+            "first": "60",
+            "secondLabel": "Bao 25 kg",
+            "second": "40",
+            "thirdLabel": "Thức ăn dạng rời",
+            "third": "950 kg"
+          },
+          "ship": {
+            "label": "Xuất hàng",
+            "title": "Truy xuất mẻ sản xuất từ từng chuyến hàng",
+            "body": "Dùng mã mẻ để liên kết hàng đóng bao và hàng rời với lệnh giao hàng.",
+            "firstLabel": "Mẻ",
+            "first": "EX-FEED-01",
+            "secondLabel": "Tồn kho đóng bao",
+            "second": "4.000 kg",
+            "thirdLabel": "Khu bốc hàng",
+            "third": "Cửa 04"
+          },
+          "faq1": {
+            "question": "Khối lượng đóng bao được tính thế nào?",
+            "answer": "Nhân số bao từng loại với khối lượng ghi trên bao. Trong ví dụ này, cộng các kết quả với khối lượng hàng rời rồi lấy khối lượng mẻ trừ đi tổng đó."
+          },
+          "faq2": {
+            "question": "Chênh lệch có đồng nghĩa với hao hụt không?",
+            "answer": "Có thể vẫn còn hàng chờ đóng bao hoặc có số liệu chưa nhập. Hãy kiểm tra phiếu đóng bao trước khi ghi nhận hao hụt."
+          },
+          "faq3": {
+            "question": "Có thể xem thử quy trình đóng bao của chúng tôi không?",
+            "answer": "Hãy chuẩn bị quy cách bao, phiếu xuất hàng rời và mã mẻ để cùng xem lại một mẻ điển hình trong buổi trình diễn."
+          },
+          "large": "Bao 50 kg",
+          "small": "Bao 25 kg",
+          "bulk": "Thức ăn dạng rời",
+          "batch": "Khối lượng mẻ",
+          "input": "Mẻ thành phẩm (kg)",
+          "bulkInput": "Hàng rời (kg)",
+          "bagged": "Khối lượng đóng bao",
+          "excess": "Tổng khối lượng hàng đóng bao và hàng rời vượt khối lượng mẻ.",
+          "note": "Nhập số bao nguyên. Khối lượng được làm tròn đến 0,001 kg. Ví dụ này không cập nhật tồn kho.",
+          "caption": "Mẻ minh họa · Số bao và khối lượng hàng rời chỉ là ví dụ",
+          "summary": "Đối chiếu khối lượng mẻ",
+          "sample": "Mẻ minh họa",
+          "total": "Tổng khối lượng đã ghi nhận",
+          "difference": "Chênh lệch khối lượng",
+          "packing": "Khối lượng mẻ và chi tiết đóng gói",
+          "type": "Quy cách đóng gói",
+          "table": "Cuộn ngang để xem bảng minh họa.",
+          "snapshot": "Bảng hiển thị số liệu ban đầu và không thay đổi theo dữ liệu nhập ở trên.",
+          "required": "Vui lòng điền đầy đủ các trường.",
+          "invalidCount": "Số bao phải là số nguyên từ 0 đến 100.000.000.",
+          "invalidWeight": "Khối lượng phải từ 0 đến 100.000.000 kg.",
+          "minimum": "Khối lượng mẻ tối thiểu là 0,001 kg.",
+          "check": "Đối chiếu khối lượng đóng gói",
+          "over": "Khối lượng vượt mức",
+          "gap": "Chênh lệch không tự động được tính là hao hụt.",
+          "lots": "Lô nguyên liệu",
+          "weights": "Kiểm tra khối lượng",
+          "stock": "Lượng tồn kho",
+          "preview": "Xem trước tính năng",
+          "breakdown": "Xem khối lượng hàng đóng bao và hàng rời của từng mẻ.",
+          "consult": "Trao đổi với chuyên viên tư vấn về quy trình sản xuất thức ăn của bạn.",
+          "workflow": "Xem quy trình sản xuất thức ăn chăn nuôi"
+        },
         "data": {
           "steel": "Thép",
           "adonErpSteelManufacturing": "Adon ERP / SẢN XUẤT THÉP",

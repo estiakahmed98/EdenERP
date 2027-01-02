@@ -10,7 +10,7 @@ import {
   steelExample,
   type IndustrySlug,
 } from "./data";
-import { Badge, Metric, Note, css } from "./ui";
+import { useKilograms, Badge, Metric, Note, css } from "./ui";
 import { useTranslations } from "next-intl";
 function WeightInput({
   label,
@@ -211,6 +211,7 @@ function SteelWorkspace() {
 }
 function FeedWorkspace() {
   const t = useTranslations("pages.industriesApp");
+  const formatKg = useKilograms();
   const initial = {
     input: String(feedExample.input),
     large: String(feedExample.large),
@@ -221,7 +222,17 @@ function FeedWorkspace() {
   let result: ReturnType<typeof feedBalance> | undefined;
   let error = "";
   try {
-    result = feedBalance(numeric(values.input), numeric(values.large), numeric(values.small), numeric(values.bulk));
+    if (Object.values(values).some(value => !value.trim())) {
+      throw new Error(t("manufacturing.feed.required"));
+    }
+    result = feedBalance(
+      Number(values.input), Number(values.large), Number(values.small), Number(values.bulk),
+      {
+        invalidWeight: t("manufacturing.feed.invalidWeight"),
+        minimum: t("manufacturing.feed.minimum"),
+        invalidCount: t("manufacturing.feed.invalidCount"),
+      },
+    );
   } catch (e) {
     error = e instanceof Error ? e.message : t("manufacturing.workspaces.useValidExampleWeights");
   }
@@ -256,19 +267,19 @@ function FeedWorkspace() {
           </div>
           <Note>{t("manufacturing.feed.note")}</Note>
         </div>
-        <section className={css.massPanel} aria-label={t("manufacturing.workspaces.localMassBalance")}>
-          <span>{t("manufacturing.workspaces.inputRecordedOutputs")}</span>
-          <h3>{t("manufacturing.workspaces.keepTheArithmeticVisible")}</h3>
+        <section className={css.massPanel} aria-label={t("manufacturing.feed.summary")}>
+          <span>{t("manufacturing.feed.packing")}</span>
+          <h3>{t("manufacturing.feed.check")}</h3>
           <dl className={css.metrics} aria-live="polite">
-            <Metric label={t("manufacturing.feed.bagged")} value={result ? kg(result.bagged) : "—"} />
-            <Metric label={t("manufacturing.workspaces.recordedOutputs")} value={result ? kg(result.recorded) : "—"} />
+            <Metric label={t("manufacturing.feed.bagged")} value={result ? formatKg(result.bagged) : "—"} />
+            <Metric label={t("manufacturing.feed.total")} value={result ? formatKg(result.recorded) : "—"} />
             <Metric
-              label={excess ? t("manufacturing.workspaces.outputsAboveInput") : t("manufacturing.workspaces.unassignedInputWeight")}
-              value={result ? kg(Math.abs(result.unassigned)) : "—"}
+              label={excess ? t("manufacturing.feed.over") : t("manufacturing.feed.difference")}
+              value={result ? formatKg(Math.abs(result.unassigned)) : "—"}
             />
           </dl>
           <p className={css.feedback} data-warning={!!error || !!excess} role="status">
-            {error || (excess ? t("manufacturing.feed.excess") : t("manufacturing.workspaces.unassignedWeightIsAnArithmeticGap"))}
+            {error || (excess ? t("manufacturing.feed.excess") : t("manufacturing.feed.gap"))}
           </p>
         </section>
       </div>
@@ -403,7 +414,7 @@ export default function IndustryWorkspace({ slug }: { slug: IndustrySlug }) {
       <div className={css.wrap}>
         <div className={css.sectionHeading}>
           <div>
-            <p className={css.eyebrow}>{t("manufacturing.workspaces.exploreTheQuantityConversation")}</p>
+            <p className={css.eyebrow}>{slug === "feed-mill" ? t("manufacturing.feed.summary") : t("manufacturing.workspaces.exploreTheQuantityConversation")}</p>
             <h2>{p.demoTitle}</h2>
             <p>{p.demoDescription}</p>
           </div>

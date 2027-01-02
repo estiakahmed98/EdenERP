@@ -1665,3 +1665,12 @@
     scroll-behavior: auto !important;
   }
 }
+
+.industry[data-production-industry="feed-mill"]:is(:lang(bn), :lang(ne), :lang(ar)) :is(h1, h2, .eyebrow, .outputTickets b) {
+  letter-spacing: normal;
+  line-height: 1.4;
+}
+.industry[dir="rtl"] .breadcrumb svg,
+.industry[dir="rtl"] .stageButtons svg {
+  transform: scaleX(-1);
+}

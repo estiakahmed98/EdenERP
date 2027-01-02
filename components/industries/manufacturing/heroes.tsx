@@ -7,7 +7,7 @@ import {
   steelExample,
   type IndustrySlug,
 } from "./data";
-import { Actions, Badge, CoilDrawing, PaddyDrawing, css } from "./ui";
+import { useKilograms, Actions, Badge, CoilDrawing, PaddyDrawing, css } from "./ui";
 import { useTranslations } from "next-intl";
 function Copy({ slug }: { slug: IndustrySlug }) {
   const t = useTranslations("pages.industriesApp");
@@ -94,8 +94,10 @@ function SteelHero() {
 }
 function MillHero({ slug }: { slug: Exclude<IndustrySlug, "steel"> }) {
   const t = useTranslations("pages.industriesApp");
+  const formatKg = useKilograms();
   const balance = millRecords(t, slug);
   const feed = slug === "feed-mill";
+  const weightLabel = feed ? formatKg : kg;
   const tickets = feed ? balance.rows : [
     ...balance.rows.slice(0, 2),
     [t("manufacturing.heroes.branHusk"), balance.rows[2][1] + balance.rows[3][1]] as const,
@@ -108,13 +110,13 @@ function MillHero({ slug }: { slug: Exclude<IndustrySlug, "steel"> }) {
           <div className={css.paddySheet}>
             <header>
               <Wheat size={19} />
-              <span>{t("manufacturing.heroes.theLotThroughTheMill")}</span>
+              <span>{feed ? t("manufacturing.feed.summary") : t("manufacturing.heroes.theLotThroughTheMill")}</span>
             </header>
             {feed ? <Wheat className={css.paddyDrawing} strokeWidth={0.6} aria-hidden /> : <PaddyDrawing />}
             <div className={css.lotReference}>
-              <span>{t("manufacturing.heroes.illustrativeInputLot")}</span>
+              <span>{feed ? t("manufacturing.feed.sample") : t("manufacturing.heroes.illustrativeInputLot")}</span>
               <b>{balance.reference}</b>
-              <strong>{kg(balance.input)}</strong>
+              <strong>{weightLabel(balance.input)}</strong>
             </div>
           </div>
           <div className={css.outputTickets}>
@@ -124,15 +126,15 @@ function MillHero({ slug }: { slug: Exclude<IndustrySlug, "steel"> }) {
                 <div key={label}>
                   <Icon size={18} />
                   <span>{label}</span>
-                  <b>{kg(weight)}</b>
+                  <b>{weightLabel(weight)}</b>
                 </div>
               );
             })}
           </div>
           <div className={css.balanceNote}>
-            <span>{t("manufacturing.heroes.recordedOutputs")}{" "}{kg(balance.recorded)}</span>
+            <span>{feed ? t("manufacturing.feed.total") : t("manufacturing.heroes.recordedOutputs")}{" "}{weightLabel(balance.recorded)}</span>
             <ArrowRight size={14} />
-            <b>{kg(balance.unassigned)}{" "}{t("manufacturing.heroes.unassigned")}</b>
+            <b>{weightLabel(balance.unassigned)}{" "}{feed ? t("manufacturing.feed.difference") : t("manufacturing.heroes.unassigned")}</b>
           </div>
           <figcaption>
             {feed ? t("manufacturing.feed.caption") : t("manufacturing.heroes.exampleWeightsOnlyOutputFractionsAre")}
@@ -143,13 +145,13 @@ function MillHero({ slug }: { slug: Exclude<IndustrySlug, "steel"> }) {
           <Actions />
           <div className={css.ricePrinciples}>
             <span>
-              <Wheat size={15} />{" "}{t("manufacturing.heroes.lotContext")}
+              <Wheat size={15} />{" "}{feed ? t("manufacturing.feed.lots") : t("manufacturing.heroes.lotContext")}
             </span>
             <span>
-              <Scale size={15} />{" "}{t("manufacturing.heroes.weightContext")}
+              <Scale size={15} />{" "}{feed ? t("manufacturing.feed.weights") : t("manufacturing.heroes.weightContext")}
             </span>
             <span>
-              <Package size={15} />{" "}{t("manufacturing.heroes.stockContext")}
+              <Package size={15} />{" "}{feed ? t("manufacturing.feed.stock") : t("manufacturing.heroes.stockContext")}
             </span>
           </div>
         </div>

@@ -58999,6 +58999,121 @@
         }
       },
       "manufacturing": {
+        "feed": {
+          "tools": {
+            "intake": {
+              "title": "原料接收",
+              "body": "入库前核对原粮重量和供应商信息。"
+            },
+            "feeds-formulas": {
+              "title": "饲料与配方",
+              "body": "查看每种饲料所用的原料和配方版本。"
+            },
+            "batches": {
+              "title": "生产批次",
+              "body": "跟踪从原料领用到成品生产的各个环节。"
+            },
+            "lots-trace": {
+              "title": "批次追溯",
+              "body": "从成品批次追溯投入混合机的原料批次。"
+            }
+          },
+          "eyebrow": "AdonERP / 饲料厂",
+          "headline": "从原粮入厂",
+          "accent": "到成品饲料出库",
+          "description": "追溯每批饲料所用的原料批次，核对袋装和散装重量，查看哪些库存可以发货。",
+          "story": "了解一批饲料从入厂到发货的全过程。",
+          "demoTitle": "还有多少饲料待包装？",
+          "demoDescription": "输入批次总重量、袋数和散装重量，在发货前核对差额。",
+          "intake": {
+            "label": "收料",
+            "title": "登记到货原料",
+            "body": "原粮领用前，核对地磅单、供应商批号和存放仓位。",
+            "firstLabel": "原料",
+            "first": "玉米",
+            "secondLabel": "供应商批号",
+            "second": "EX-MZ-14",
+            "thirdLabel": "存放位置",
+            "third": "03 号筒仓"
+          },
+          "mix": {
+            "label": "混合",
+            "title": "关联原料与生产批次",
+            "body": "在混合记录中同时保存配方版本和原料批号，方便追溯每次生产。",
+            "firstLabel": "批次",
+            "first": "EX-FEED-01",
+            "secondLabel": "配方",
+            "second": "生长期饲料 · 第 2 版",
+            "thirdLabel": "混合机",
+            "third": "02 号线"
+          },
+          "pack": {
+            "label": "包装",
+            "title": "清点袋数，称量散装饲料",
+            "body": "汇总各规格袋装饲料和散装饲料的重量，与成品批次总重量核对。",
+            "firstLabel": "50 公斤装",
+            "first": "60",
+            "secondLabel": "25 公斤装",
+            "second": "40",
+            "thirdLabel": "散装饲料",
+            "third": "950 公斤"
+          },
+          "ship": {
+            "label": "发货",
+            "title": "按发货单追溯生产批次",
+            "body": "通过批号将袋装库存和散装货物关联到发货单。",
+            "firstLabel": "批次",
+            "first": "EX-FEED-01",
+            "secondLabel": "袋装库存",
+            "second": "4,000 公斤",
+            "thirdLabel": "装货区",
+            "third": "04 号月台"
+          },
+          "faq1": {
+            "question": "袋装重量如何计算？",
+            "answer": "将各规格的袋数乘以每袋标示重量，合计后加上散装重量，再从批次总重量中扣除，得出差额。"
+          },
+          "faq2": {
+            "question": "有差额就代表饲料损耗吗？",
+            "answer": "差额可能来自尚未包装的饲料或漏记的数据。请先核对包装记录，再登记损耗。"
+          },
+          "faq3": {
+            "question": "能用我们自己的包装流程演示吗？",
+            "answer": "请准备好包装规格、散装装货记录和批号，我们可以一起演示一个典型批次的处理过程。"
+          },
+          "large": "50 公斤装",
+          "small": "25 公斤装",
+          "bulk": "散装饲料",
+          "batch": "批次总重量",
+          "input": "成品批次重量（公斤）",
+          "bulkInput": "散装饲料（公斤）",
+          "bagged": "袋装重量",
+          "excess": "袋装与散装重量之和超过批次总重量。",
+          "note": "袋数请输入整数。重量四舍五入至 0.001 公斤。此示例不会更新库存。",
+          "caption": "示例批次 · 袋数和散装重量仅供演示",
+          "summary": "批次重量核对",
+          "sample": "示例批次",
+          "total": "已登记总重量",
+          "difference": "重量差额",
+          "packing": "批次重量与包装明细",
+          "type": "包装形式",
+          "table": "左右滚动查看示例表格。",
+          "snapshot": "此表显示初始示例数据，不随上方输入值变化。",
+          "required": "请填写所有字段。",
+          "invalidCount": "袋数须为 0 至 100,000,000 之间的整数。",
+          "invalidWeight": "重量须在 0 至 100,000,000 公斤之间。",
+          "minimum": "批次重量至少为 0.001 公斤。",
+          "check": "核对包装重量",
+          "over": "超出批次的重量",
+          "gap": "重量差额不会自动计为损耗。",
+          "lots": "原料批次",
+          "weights": "重量核对",
+          "stock": "库存数量",
+          "preview": "产品预览",
+          "breakdown": "查看每批饲料中袋装与散装的重量明细。",
+          "consult": "与顾问讨论您的饲料生产流程。",
+          "workflow": "查看饲料厂作业流程"
+        },
         "data": {
           "steel": "钢铁",
           "adonErpSteelManufacturing": "Adon ERP / 钢铁制造",
